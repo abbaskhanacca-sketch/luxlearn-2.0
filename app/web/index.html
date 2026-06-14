@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lëtzebuergesch Tutor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">🇱🇺 <span>Sproochentest Tutor</span></div>
+  <div class="badges">
+    <span class="badge" id="badge-speak" title="Speaking (target A2)">🗣️ A1→A2</span>
+    <span class="badge" id="badge-listen" title="Listening (target B1)">👂 A1→B1</span>
+  </div>
+</header>
+
+<main>
+  <!-- CONVERSE -->
+  <section id="view-converse" class="view active">
+    <div class="bar">
+      <select id="conv-theme"><option value="">🎲 Random theme</option></select>
+      <button id="conv-start" class="primary">Start conversation</button>
+      <button id="conv-end" class="ghost" hidden>End &amp; debrief</button>
+    </div>
+    <div id="chat" class="chat"></div>
+    <div id="conv-input" class="composer" hidden>
+      <button id="mic" class="mic" title="Push to talk">🎙️</button>
+      <input id="typed" type="text" placeholder="…or type your Luxembourgish here">
+      <button id="send" class="primary">Send</button>
+    </div>
+    <div id="conv-hint" class="hint">Pick a theme and press <b>Start</b>. Then tap 🎙️ to speak (tap again to stop), or type.</div>
+  </section>
+
+  <!-- LISTEN -->
+  <section id="view-listen" class="view">
+    <div class="bar">
+      <select id="lis-theme"><option value="">🎲 Random theme</option></select>
+      <select id="lis-genre">
+        <option value="">🎲 Random genre</option>
+        <option value="radio message">Radio message</option>
+        <option value="everyday conversation">Everyday conversation</option>
+        <option value="topic presentation">Topic presentation</option>
+      </select>
+      <button id="lis-new" class="primary">New listening drill</button>
+    </div>
+    <div id="listen-area" class="card-area"><div class="hint">Generate a B1 listening drill, play the audio, then answer.</div></div>
+  </section>
+
+  <!-- LEARN (vocab SRS) -->
+  <section id="view-learn" class="view">
+    <div class="bar"><span id="srs-count" class="pill">…</span><button id="srs-refresh" class="ghost">Refresh</button></div>
+    <div id="srs-area" class="card-area"></div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="view-progress" class="view">
+    <div id="progress-area" class="card-area"></div>
+    <div class="card settings">
+      <h3>Settings</h3>
+      <label>Correction style
+        <select id="set-mode">
+          <option value="immersion">Immersion (no correction)</option>
+          <option value="gentle" selected>Gentle (after each turn)</option>
+          <option value="strict">Strict (everything)</option>
+        </select>
+      </label>
+      <label>Luxembourgish in tutor replies: <span id="ratio-val">25%</span>
+        <input id="set-ratio" type="range" min="0" max="100" step="5" value="25">
+      </label>
+      <label>Speaking level
+        <select id="set-speak"><option>A1</option><option>A2</option><option>B1</option></select></label>
+      <label>Listening level
+        <select id="set-listen"><option>A1</option><option>A2</option><option>B1</option></select></label>
+      <button id="set-save" class="primary">Save</button>
+      <p id="set-status" class="hint"></p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-view="converse" class="tab active">💬<span>Converse</span></button>
+  <button data-view="listen" class="tab">👂<span>Listen</span></button>
+  <button data-view="learn" class="tab">🃏<span>Learn</span></button>
+  <button data-view="progress" class="tab">📊<span>Progress</span></button>
+</nav>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

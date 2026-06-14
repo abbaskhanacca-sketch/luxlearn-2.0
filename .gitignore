@@ -1,0 +1,68 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets & AI engine artifacts (never commit)
+.env
+poc/.venv/
+poc/.hf_cache/
+app/luxtutor.db
+app/**/__pycache__/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Secrets — never commit
+.env
+.env.local
+*.env
+!.env.example
+
+# fish-speech TTS
+app/tts_cache/
+app/tts_worker.log
+bakeoff/fish-speech/.venv/
+
+# === Large / regenerable / third-party — never upload to GitHub ===
+# These are gigabytes of model weights, build artifacts, backups, and
+# copyrighted course/YouTube media. Several exceed GitHub's 100MB file limit
+# and would block the push; the rest is regenerable or not ours to publish.
+Combined backips/
+youtube-learning/
+bakeoff/
+release/
+# Media & model binaries (anywhere in the tree)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.pth
+*.ckpt
+*.safetensors
+*.dmg
+*.AppImage
+# Stray macOS metadata
+**/.DS_Store
+
+# Local runtime databases (app + Headroom cache) — runtime state, not source
+*.db
+# Claude Code local overrides (keep launch.json, drop machine-specific settings)
+.claude/settings.local.json

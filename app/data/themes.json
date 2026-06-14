@@ -1,0 +1,363 @@
+[
+  {
+    "id": "kaddoen",
+    "title_en": "Gifts & presents",
+    "title_lb": "Kaddoen",
+    "module4_topic": 1,
+    "prompts": [
+      "Where you buy gifts.",
+      "Personal vs impersonal presents.",
+      "The last gift you received."
+    ],
+    "questions": [
+      {"lb": "Wou kaaft Dir Kaddoen?", "en": "Where do you buy gifts?", "follow_ups": ["Firwat?", "Wéi oft?"]},
+      {"lb": "Schenkt Dir léiwer perséinlech oder léiwer onperséinlech Kaddoen?", "en": "Do you prefer to give personal or impersonal gifts?", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat schenkt Dir gewéinlech? (Ärem Partner / Ärer Famill / Äre Frënn)", "en": "What do you usually give? (your partner / your family / your friends)", "follow_ups": ["Mat wiem?"]},
+      {"lb": "Wéini schenkt Dir engem eppes? (Gebuertsdag, Chrëschtdag …)", "en": "When do you give someone something? (birthday, Christmas …)", "follow_ups": ["Wéi oft?"]},
+      {"lb": "Wat ass fir Iech en ideale Kaddo?", "en": "What is an ideal gift for you?", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat fir Kaddoen hutt Dir gär?", "en": "What kind of gifts do you like?", "follow_ups": []},
+      {"lb": "Wat fir Kaddoen maachen Iech keng Freed / hutt Dir net gär?", "en": "What kind of gifts give you no joy / do you not like?", "follow_ups": ["Firwat net?"]},
+      {"lb": "Wéini hutt Dir fir d'lescht e Kaddo kritt? Wéi huet Iech de Kaddo gefall?", "en": "When did you last receive a gift? How did you like it?", "follow_ups": ["Gefält Iech dat?"]},
+      {"lb": "Wat mengt Dir: muss e Kaddo ëmmer deier sinn?", "en": "What do you think: does a gift always have to be expensive?", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat maacht Dir, wann Dir e Kaddo kritt, deen Iech net gefält?", "en": "What do you do when you receive a gift you don't like?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "gesondheet",
+    "title_en": "Health & healthy living",
+    "title_lb": "Gesondheet",
+    "module4_topic": 2,
+    "prompts": [
+      "What healthy living means to you.",
+      "How to stay fit.",
+      "Going to the doctor."
+    ],
+    "questions": [
+      {"lb": "Gesond liewen: Wat heescht dat fir Iech?", "en": "Healthy living: what does that mean to you?", "follow_ups": []},
+      {"lb": "Wat maacht Dir fir fit ze bleiwen?", "en": "What do you do to stay fit?", "follow_ups": ["Wéi oft?"]},
+      {"lb": "Wat iesst an drénkt Dir fir gesond ze bleiwen?", "en": "What do you eat and drink to stay healthy?", "follow_ups": []},
+      {"lb": "Maacht Dir Sport?", "en": "Do you do sport?", "follow_ups": ["Wéi ee Sport?", "Wéi oft a wéini?", "Firwat maacht Dir dëse Sport?", "Firwat net?"]},
+      {"lb": "Wéi vill Stonne schlooft Dir gewéinlech? Ass e gudde Schlof wichteg fir Iech?", "en": "How many hours do you usually sleep? Is good sleep important to you?", "follow_ups": []},
+      {"lb": "Wéi informéiert Dir Iech iwwer d'Gesondheet?", "en": "How do you inform yourself about health?", "follow_ups": []},
+      {"lb": "Iesst Dir Fastfood?", "en": "Do you eat fast food?", "follow_ups": ["Wéini hutt Dir d'lescht Fastfood giess?", "Wéi oft?"]},
+      {"lb": "Hausdéieren doheem hunn — ass dat gesond? Wat mengt Dir?", "en": "Having pets at home — is that healthy? What do you think?", "follow_ups": []},
+      {"lb": "Gitt Dir reegelméisseg bei den Dokter?", "en": "Do you go to the doctor regularly?", "follow_ups": ["Hutt Dir heiansdo eppes wéi?"]}
+    ]
+  },
+  {
+    "id": "hobbyen",
+    "title_en": "Hobbies, free time & creativity",
+    "title_lb": "Hobbyen / Fräizäit / Kreativitéit",
+    "module4_topic": 3,
+    "prompts": [
+      "What you do after work.",
+      "Who you spend free time with.",
+      "Your favourite hobbies."
+    ],
+    "questions": [
+      {"lb": "Wat maacht Dir gär an der Woch no der Aarbecht?", "en": "What do you like to do during the week after work?", "follow_ups": []},
+      {"lb": "Wat fir Aktivitéiten maacht Dir gär am Summer dobaussen?", "en": "What activities do you like to do outdoors in summer?", "follow_ups": []},
+      {"lb": "Mat wiem verbréngt Dir Är Fräizäit? (eleng, mat menger Famill, mat Frënn…)", "en": "Who do you spend your free time with? (alone, with my family, with friends…)", "follow_ups": ["Mat wiem?"]},
+      {"lb": "Wat maacht Dir gär de Weekend?", "en": "What do you like to do at the weekend?", "follow_ups": []},
+      {"lb": "Wat sinn Är Hobbyen doheem?", "en": "What are your hobbies at home?", "follow_ups": []},
+      {"lb": "Maacht Dir Sport?", "en": "Do you do sport?", "follow_ups": ["Wat fir e Sport?", "Wéini?", "Wéi oft?", "Mat wiem?"]},
+      {"lb": "Wéi oft maacht Dir dat? (oft, heiansdo, all Weekend, sonndes moies …)", "en": "How often do you do that? (often, sometimes, every weekend, Sunday mornings …)", "follow_ups": []},
+      {"lb": "Sidd Dir e Member an engem Veräin / Club?", "en": "Are you a member of an association / club?", "follow_ups": ["Säit wéini?"]},
+      {"lb": "Wat maacht Dir am léifsten an Ärer Fräizäit? Wat sinn Är Liiblingshobbyen?", "en": "What do you most like to do in your free time? What are your favourite hobbies?", "follow_ups": ["Firwat?"]}
+    ]
+  },
+  {
+    "id": "medien",
+    "title_en": "Media, technology & TV",
+    "title_lb": "Medien / Technologien / Tëlee",
+    "module4_topic": 4,
+    "prompts": [
+      "Which media you use regularly.",
+      "What you watch on TV.",
+      "What you read."
+    ],
+    "questions": [
+      {"lb": "Wat fir Medie kennt Dir?", "en": "What media do you know?", "follow_ups": []},
+      {"lb": "Wat fir Medie benotzt Dir reegelméisseg?", "en": "Which media do you use regularly?", "follow_ups": ["Wéi oft?"]},
+      {"lb": "Lauschtert Dir de Radio? Wéi oft? Wéini? (am Auto, um Büro, owes doheem …)", "en": "Do you listen to the radio? How often? When? (in the car, at the office, in the evening at home …)", "follow_ups": []},
+      {"lb": "Wat lauschtert Dir? (Musek op Eldoradio, d'Noriichten op rtl.lu …)", "en": "What do you listen to? (music on Eldoradio, the news on rtl.lu …)", "follow_ups": []},
+      {"lb": "Benotzt Dir Medie fir Lëtzebuergesch ze léieren?", "en": "Do you use media to learn Luxembourgish?", "follow_ups": []},
+      {"lb": "Kuckt Dir d'Tëlee? Wat? (Filmer, Documentairen, Noriichten, Serien …)", "en": "Do you watch TV? What? (films, documentaries, news, series …)", "follow_ups": []},
+      {"lb": "Wéini kuckt Dir Tëlee? Mat wiem? Op wat fir enger Sprooch?", "en": "When do you watch TV? With whom? In what language?", "follow_ups": []},
+      {"lb": "Gitt Dir an de Kino?", "en": "Do you go to the cinema?", "follow_ups": ["Wéi oft?"]},
+      {"lb": "Wat fir Genre Filmer kuckt Dir gär?", "en": "What genre of films do you like to watch?", "follow_ups": []},
+      {"lb": "Wéi laang pro Dag surft Dir am Internet?", "en": "How long per day do you surf the internet?", "follow_ups": []},
+      {"lb": "Firwat surft Dir am Internet? (eng Vakanz buchen, Kleeder/Bicher kafen, fir Iech z'informéieren …)", "en": "Why do you surf the internet? (book a holiday, buy clothes/books, to inform yourself …)", "follow_ups": []},
+      {"lb": "Sidd Dir aktiv op den sozialen Netzwierker? (Facebook, Twitter …)", "en": "Are you active on social networks? (Facebook, Twitter …)", "follow_ups": []},
+      {"lb": "Wat maacht Dir mat Ärem Handy?", "en": "What do you do with your phone?", "follow_ups": []},
+      {"lb": "Wat liest Dir gär? (Bicher, Zeitungen, Zäitschrëften …)", "en": "What do you like to read? (books, newspapers, magazines …)", "follow_ups": []},
+      {"lb": "Wat fir Genre Bicher / Zeitungen liest Dir gär?", "en": "What genre of books / newspapers do you like to read?", "follow_ups": []},
+      {"lb": "Wéini liest Dir? (all Dag, an der Vakanz, de Weekend …)", "en": "When do you read? (every day, on holiday, at the weekend …)", "follow_ups": []},
+      {"lb": "Op wat fir enger Sprooch / wat fir Sproochen liest Dir?", "en": "In what language / what languages do you read?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "moud_kleeder",
+    "title_en": "Fashion & clothes",
+    "title_lb": "Moud & Kleeder",
+    "module4_topic": 5,
+    "needs_review": true,
+    "note": "Source folder was empty in topics.md; these questions are reconstructed from standard Sproochentest practice, NOT verbatim official material. Replace once real exam materials are sourced; do not treat as exam-trustworthy.",
+    "prompts": [
+      "Clothes you like to wear.",
+      "Where you buy clothes.",
+      "Whether fashion matters to you."
+    ],
+    "questions": [
+      {"lb": "Wat fir Kleeder dot Dir gär un?", "en": "What clothes do you like to wear?", "follow_ups": []},
+      {"lb": "Wou kaaft Dir Är Kleeder? (am Geschäft / online)", "en": "Where do you buy your clothes? (in a shop / online)", "follow_ups": []},
+      {"lb": "Wéi oft kaaft Dir nei Kleeder?", "en": "How often do you buy new clothes?", "follow_ups": []},
+      {"lb": "Ass Moud wichteg fir Iech?", "en": "Is fashion important to you?", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat dot Dir un fir op d'Aarbecht ze goen? An de Weekend?", "en": "What do you wear to go to work? At the weekend?", "follow_ups": []},
+      {"lb": "Wat fir eng Faarwen hutt Dir gär?", "en": "What colours do you like?", "follow_ups": []},
+      {"lb": "Kaaft Dir léiwer bëlleg oder Markekleeder?", "en": "Do you prefer to buy cheap clothes or brand-name clothes?", "follow_ups": []},
+      {"lb": "Wat dot Dir un, wann et kal / waarm ass?", "en": "What do you wear when it is cold / warm?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "reesen",
+    "title_en": "Travel & holidays",
+    "title_lb": "Reesen / Vakanz",
+    "module4_topic": 6,
+    "prompts": [
+      "Where you like to travel.",
+      "How you usually go on holiday.",
+      "Where you last went on holiday."
+    ],
+    "questions": [
+      {"lb": "Wouhi reest Dir gär?", "en": "Where do you like to travel?", "follow_ups": []},
+      {"lb": "Wéi gitt Dir gewéinlech an d'Vakanz? (Auto, Fliger, Zuch, Bus …)", "en": "How do you usually go on holiday? (car, plane, train, bus …)", "follow_ups": []},
+      {"lb": "Wéi oft d'Joer reest Dir?", "en": "How often a year do you travel?", "follow_ups": []},
+      {"lb": "Wéini reest Dir?", "en": "When do you travel?", "follow_ups": []},
+      {"lb": "Wéi laang bleift Dir an der Vakanz?", "en": "How long do you stay on holiday?", "follow_ups": []},
+      {"lb": "Wéini reest Dir am léifsten? (Summer, Wanter …)", "en": "When do you most like to travel? (summer, winter …)", "follow_ups": ["Firwat?"]},
+      {"lb": "Mat wiem gitt Dir meeschtens an d'Vakanz? (eleng, mat menger Famill, mat Frënn …)", "en": "Who do you mostly go on holiday with? (alone, with my family, with friends …)", "follow_ups": ["Mat wiem?"]},
+      {"lb": "Wat fir Aktivitéite maacht Dir an der Vakanz? (Sport, spadséiere goen, Plazen & Stied besichtegen, raschten an entspanen …)", "en": "What activities do you do on holiday? (sport, going for walks, visiting places & cities, resting and relaxing …)", "follow_ups": []},
+      {"lb": "Wat ass Är Inspiratioun fir ze reesen?", "en": "What is your inspiration for travelling?", "follow_ups": []},
+      {"lb": "Gitt Dir och an de Wantersport?", "en": "Do you also go in for winter sports?", "follow_ups": []},
+      {"lb": "Wou waart Dir fir d'lescht an d'Vakanz?", "en": "Where did you last go on holiday?", "follow_ups": ["Beschreift…!", "Wéi war et?"]}
+    ]
+  },
+  {
+    "id": "sport",
+    "title_en": "Sport",
+    "title_lb": "Sport",
+    "module4_topic": 7,
+    "needs_review": true,
+    "note": "topics.md had questions only (no model text/vocab sheet) for this topic. The verbatim examiner questions below ARE from the official Froen sheet and are exam-trustworthy; only the model answers were synthesised. Flag retained because the topic folder is thin.",
+    "prompts": [
+      "Whether you do sport in your free time.",
+      "Watching sport on TV.",
+      "Sport alone vs in a club."
+    ],
+    "questions": [
+      {"lb": "Maacht Dir gär Sport an Ärer Fräizäit?", "en": "Do you like doing sport in your free time?", "follow_ups": ["Firwat maacht Dir Sport? (Wat ass Är Motivatioun?)", "Wat fir ee Sport maacht Dir?", "Säit wéini? Wéi laang schonn?", "Mat wiem?", "Wou maacht Dir Sport?", "Wéi oft?", "Firwat net?"]},
+      {"lb": "Kuckt Dir Sport op der Tëlee?", "en": "Do you watch sport on TV?", "follow_ups": []},
+      {"lb": "Sidd Dir an engem Sportsveräin / Sportsclub?", "en": "Are you in a sports association / sports club?", "follow_ups": ["Firwat?", "Säit wéini?"]},
+      {"lb": "Maacht Dir Sport doheem?", "en": "Do you do sport at home?", "follow_ups": ["Firwat?", "Firwat net?"]},
+      {"lb": "Maacht Dir léiwer Sport eleng oder léiwer an engem Club?", "en": "Do you prefer doing sport alone or in a club?", "follow_ups": ["Firwat?"]}
+    ]
+  },
+  {
+    "id": "sproochen",
+    "title_en": "Languages",
+    "title_lb": "Sproochen",
+    "module4_topic": 8,
+    "needs_review": true,
+    "note": "The official Sproochen folder in topics.md was mis-filed (it contained Reesen/Travel duplicates). The questions below are reconstructed from standard Sproochentest practice, NOT verbatim official material. Replace once real Languages materials are sourced; do not treat as exam-trustworthy.",
+    "prompts": [
+      "Which languages you speak.",
+      "How you learn Luxembourgish.",
+      "What is hard or easy about Luxembourgish."
+    ],
+    "questions": [
+      {"lb": "Wat fir Sprooche schwätzt Dir?", "en": "Which languages do you speak?", "follow_ups": []},
+      {"lb": "Wat ass Är Mammesprooch?", "en": "What is your mother tongue?", "follow_ups": []},
+      {"lb": "Säit wéini léiert Dir Lëtzebuergesch? Firwat?", "en": "Since when have you been learning Luxembourgish? Why?", "follow_ups": []},
+      {"lb": "Wéi léiert Dir Lëtzebuergesch? (am Cours, mat enger App, mat Frënn …)", "en": "How do you learn Luxembourgish? (in a course, with an app, with friends …)", "follow_ups": []},
+      {"lb": "Wat ass schwéier / einfach um Lëtzebuergeschen?", "en": "What is difficult / easy about Luxembourgish?", "follow_ups": []},
+      {"lb": "Wou / mat wiem schwätzt Dir Lëtzebuergesch?", "en": "Where / with whom do you speak Luxembourgish?", "follow_ups": []},
+      {"lb": "Wat fir Sprooche schwätzt Dir op der Aarbecht / doheem?", "en": "Which languages do you speak at work / at home?", "follow_ups": []},
+      {"lb": "Wëllt Dir nach aner Sprooche léieren?", "en": "Do you want to learn other languages?", "follow_ups": ["Firwat?"]}
+    ]
+  },
+  {
+    "id": "stot_akafen",
+    "title_en": "Housework & shopping",
+    "title_lb": "Stot Maachen / Akafen",
+    "module4_topic": 9,
+    "prompts": [
+      "Who helps you with the housework.",
+      "What housework you do.",
+      "Where you go shopping."
+    ],
+    "questions": [
+      {"lb": "Mat wiem wunnt Dir?", "en": "Who do you live with?", "follow_ups": []},
+      {"lb": "Wien hëlleft Iech de Stot ze maachen?", "en": "Who helps you do the housework?", "follow_ups": []},
+      {"lb": "Wéi dacks maacht Dir de Stot?", "en": "How often do you do the housework?", "follow_ups": []},
+      {"lb": "Wat fir Hausaarbechte maacht Dir?", "en": "What housework do you do?", "follow_ups": []},
+      {"lb": "Maacht Dir gär de Stot?", "en": "Do you like doing the housework?", "follow_ups": ["Wat fir eng Hausaarbecht maacht Dir gär / net gär?", "Firwat?"]},
+      {"lb": "Hutt Dir eng Spullmaschinn? Wie raumt se an / aus?", "en": "Do you have a dishwasher? Who loads / unloads it?", "follow_ups": []},
+      {"lb": "Wéi dacks maacht Dir d'Wäsch?", "en": "How often do you do the laundry?", "follow_ups": []},
+      {"lb": "Streckt Dir? Wéi dacks? Streckt Dir gär?", "en": "Do you iron? How often? Do you like ironing?", "follow_ups": []},
+      {"lb": "Wéi oft staubsaugt Dir d'Wunneng?", "en": "How often do you vacuum the flat?", "follow_ups": []},
+      {"lb": "Hutt Dir eng Botzfra? Wat mécht si alles?", "en": "Do you have a cleaning lady? What all does she do?", "follow_ups": []},
+      {"lb": "Wéi oft & wéini gitt Dir Kommissioune maachen?", "en": "How often & when do you go grocery shopping?", "follow_ups": []},
+      {"lb": "Wuer gitt Dir Kommissioune maachen?", "en": "Where do you go grocery shopping?", "follow_ups": []},
+      {"lb": "Wat kaaft Dir do?", "en": "What do you buy there?", "follow_ups": []},
+      {"lb": "Gitt Dir gär akafen?", "en": "Do you like going shopping?", "follow_ups": ["Firwat?"]},
+      {"lb": "Mat wiem gitt Dir normalerweis akafen?", "en": "Who do you normally go shopping with?", "follow_ups": ["Mat wiem?"]},
+      {"lb": "Kaaft Dir och Saachen op Internet?", "en": "Do you also buy things on the internet?", "follow_ups": ["Wat ass de Virdeel dovun?", "Firwat net?"]},
+      {"lb": "Hutt Dir Är Akafsgewunnechten zanter 2020 changéiert / geännert?", "en": "Have you changed your shopping habits since 2020?", "follow_ups": []},
+      {"lb": "Gitt Dir och op de Maart akafen?", "en": "Do you also go shopping at the market?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "summer_wanter",
+    "title_en": "Summer & winter",
+    "title_lb": "Summer / Wanter",
+    "module4_topic": 10,
+    "prompts": [
+      "Summer/winter in your home country.",
+      "What you do here in summer/winter.",
+      "How you like the seasons in Luxembourg."
+    ],
+    "questions": [
+      {"lb": "Vu wou kommt Dir? Zënter wéini wunnt Dir zu Lëtzebuerg?", "en": "Where are you from? Since when have you lived in Luxembourg?", "follow_ups": []},
+      {"lb": "Wéi ass de Summer / de Wanter an Ärem Heemechtsland?", "en": "What is summer / winter like in your home country?", "follow_ups": []},
+      {"lb": "Wat fir Aktivitéiten kann een am Summer / am Wanter an Ärem Heemechtsland maachen?", "en": "What activities can you do in summer / winter in your home country?", "follow_ups": []},
+      {"lb": "Wat fir Aktivitéiten maacht Dir hei zu Lëtzebuerg am Summer / am Wanter?", "en": "What activities do you do here in Luxembourg in summer / winter?", "follow_ups": []},
+      {"lb": "Wat maacht Dir net gär am Summer / am Wanter?", "en": "What do you not like doing in summer / winter?", "follow_ups": []},
+      {"lb": "Waart Dir de leschte Summer / de leschte Wanter hei zu Lëtzebuerg?", "en": "Were you here in Luxembourg last summer / last winter?", "follow_ups": ["Wéi war d'Wieder?", "Wat hutt Dir gemaach?"]},
+      {"lb": "Wéi gefält Iech de Summer / de Wanter zu Lëtzebuerg?", "en": "How do you like summer / winter in Luxembourg?", "follow_ups": ["Firwat?"]},
+      {"lb": "Kënnt Dir vergläichen: de Wanter zu Lëtzebuerg mam Hierscht an Ärem Heemechtsland?", "en": "Can you compare: winter in Luxembourg with autumn in your home country?", "follow_ups": []},
+      {"lb": "Wat fir e Sport maacht Dir am Summer / am Wanter?", "en": "What sport do you do in summer / winter?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "transportmettelen",
+    "title_en": "Means of transport",
+    "title_lb": "Transportmëttelen",
+    "module4_topic": 11,
+    "prompts": [
+      "How you get to work.",
+      "Whether you have a car.",
+      "Public transport in Luxembourg."
+    ],
+    "questions": [
+      {"lb": "Vu wou kommt Dir elo?", "en": "Where have you come from just now?", "follow_ups": []},
+      {"lb": "Wéi sidd Dir haut an den INL komm?", "en": "How did you get to the INL today?", "follow_ups": []},
+      {"lb": "Hutt Dir en Auto? Beschreift Ären Auto!", "en": "Do you have a car? Describe your car!", "follow_ups": ["Beschreift…!"]},
+      {"lb": "Wat fir Transportmëttele benotzt Dir fir schaffen ze goen?", "en": "What means of transport do you use to go to work?", "follow_ups": []},
+      {"lb": "Wéi gitt Dir normalerweis an d'Vakanz?", "en": "How do you normally go on holiday?", "follow_ups": []},
+      {"lb": "Wat fir Transportmëttele benotzt Dir an Ärer Fräizäit? (de Weekend, fir akafen ze goen, fir an d'Ausland ze fueren …)", "en": "What means of transport do you use in your free time? (at the weekend, to go shopping, to travel abroad …)", "follow_ups": []},
+      {"lb": "Hutt Dir e Vëlo? Benotzt Dir de \"bloe\" Vëlo vun der Stad Lëtzebuerg?", "en": "Do you have a bike? Do you use the \"blue\" bike of the City of Luxembourg?", "follow_ups": []},
+      {"lb": "Wat fir Transportmëttele benotzt Dir nach?", "en": "What other means of transport do you use?", "follow_ups": []},
+      {"lb": "Wat fir Virdeeler huet de Fliger / den Tram?", "en": "What advantages does the plane / the tram have?", "follow_ups": []},
+      {"lb": "Gitt Dir och heiansdo zu Fouss?", "en": "Do you also sometimes go on foot?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "wunnen",
+    "title_en": "Living & place of residence",
+    "title_lb": "Wunnen / Mäi Wunnuert",
+    "module4_topic": 12,
+    "needs_review": true,
+    "note": "topics.md had questions only (no model text/vocab sheet) for this topic. The verbatim examiner questions below ARE from the official Froen sheet and are exam-trustworthy; only the model answers were synthesised. Flag retained because the topic folder is thin.",
+    "prompts": [
+      "Where you live and describe it.",
+      "What you can do in your neighbourhood.",
+      "How you like your area."
+    ],
+    "questions": [
+      {"lb": "Wou wunnt Dir? Säit wéini?", "en": "Where do you live? Since when?", "follow_ups": []},
+      {"lb": "Wou hutt Dir virdru gewunnt?", "en": "Where did you live before?", "follow_ups": []},
+      {"lb": "Wat fir eng Zort Wunneng ass et?", "en": "What kind of dwelling is it?", "follow_ups": []},
+      {"lb": "Beschreift Är Wunneng!", "en": "Describe your home!", "follow_ups": ["Beschreift…!"]},
+      {"lb": "Hutt Dir Hausdéieren?", "en": "Do you have pets?", "follow_ups": ["Firwat net?"]},
+      {"lb": "Wat kann een an Ärem Quartier / Duerf maachen? Wat fir Aktivitéiten?", "en": "What can you do in your neighbourhood / village? What activities?", "follow_ups": []},
+      {"lb": "Gëtt et do och e Veräin oder e Club?", "en": "Is there also an association or a club there?", "follow_ups": []},
+      {"lb": "Wat fir Butteker / Geschäfter ginn et do?", "en": "What shops are there?", "follow_ups": []},
+      {"lb": "Wat kann ee mat Kanner an Ärem Quartier / Duerf maachen?", "en": "What can you do with children in your neighbourhood / village?", "follow_ups": []},
+      {"lb": "Wéi gefält Iech Äre Quartier / Äert Duerf?", "en": "How do you like your neighbourhood / village?", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat gefält Iech net sou gutt do?", "en": "What do you not like so much there?", "follow_ups": []},
+      {"lb": "Wéi sinn d'Verbindunge vun Ärem Wunnuert op d'Aarbecht / an d'Stad?", "en": "What are the connections from your place of residence to work / to town?", "follow_ups": []},
+      {"lb": "Kennt Dir Är Noperen? Wéi si si?", "en": "Do you know your neighbours? What are they like?", "follow_ups": []},
+      {"lb": "Vill Quartieren / Gemengen organiséieren d'Nopeschfest. Fannt Dir dat eng gutt Initiative?", "en": "Many neighbourhoods / municipalities organise the neighbours' party. Do you find that a good initiative?", "follow_ups": []},
+      {"lb": "Wou parkt Dir Ären Auto? Gëtt et genuch Plaz fir ze parken?", "en": "Where do you park your car? Is there enough room to park?", "follow_ups": []},
+      {"lb": "Gëtt et vill Trafic?", "en": "Is there a lot of traffic?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "meng_aarbecht",
+    "title_en": "My job & work",
+    "title_lb": "Meng Aarbecht",
+    "module4_topic": 13,
+    "prompts": [
+      "What you do for work.",
+      "Describe a typical workday.",
+      "How you find your job."
+    ],
+    "questions": [
+      {"lb": "Wat sidd Dir vu Beruff? / Wat schafft Dir?", "en": "What is your profession? / What do you work as?", "follow_ups": []},
+      {"lb": "Wou schafft Dir am Moment?", "en": "Where do you work at the moment?", "follow_ups": []},
+      {"lb": "Zënter / Säit wéini schafft Dir do?", "en": "Since when have you worked there?", "follow_ups": ["Säit wéini?"]},
+      {"lb": "Wéi gitt Dir op d'Aarbecht?", "en": "How do you get to work?", "follow_ups": []},
+      {"lb": "Wéi laang braucht Dir fir op d'Aarbecht ze kommen?", "en": "How long do you need to get to work?", "follow_ups": []},
+      {"lb": "Um wéi vill Auer fänkt Dir un / haalt Dir op mat schaffen?", "en": "At what time do you start / stop working?", "follow_ups": []},
+      {"lb": "Wat maacht Dir op Ärer Aarbechtsplaz? (Beschreift en typeschen Dag!)", "en": "What do you do at your workplace? (Describe a typical day!)", "follow_ups": ["Beschreift…!"]},
+      {"lb": "Wéi fannt Dir Är Aarbecht? (interessant, stresseg, langweileg …)", "en": "How do you find your job? (interesting, stressful, boring …)", "follow_ups": ["Firwat?"]},
+      {"lb": "Wat mécht Är Firma?", "en": "What does your company do?", "follow_ups": []},
+      {"lb": "Musst Dir reegelméisseg an d'Ausland fueren fir Är Aarbecht?", "en": "Do you have to travel abroad regularly for your work?", "follow_ups": []},
+      {"lb": "Wéi ass d'Stëmmung op der Aarbecht?", "en": "What is the atmosphere like at work?", "follow_ups": []},
+      {"lb": "Wéi laang dauert Är Mëttespaus?", "en": "How long is your lunch break?", "follow_ups": []},
+      {"lb": "Musst Dir heiansdo Iwwerstonne schaffen?", "en": "Do you sometimes have to work overtime?", "follow_ups": []},
+      {"lb": "Wat fir Kleeder dot Dir un fir schaffen ze goen?", "en": "What clothes do you wear to go to work?", "follow_ups": []}
+    ]
+  },
+  {
+    "id": "meng_famill",
+    "title_en": "My family",
+    "title_lb": "Meng Famill",
+    "module4_topic": 14,
+    "prompts": [
+      "Introduce your partner.",
+      "Talk about your children.",
+      "Talk about your parents and siblings."
+    ],
+    "questions": [
+      {"lb": "Sidd Dir bestuet?", "en": "Are you married?", "follow_ups": ["presentéiert Äre Partner — Numm", "Alter", "Wat ass hatt/hie vu Beruff?", "Seng Nationalitéit"]},
+      {"lb": "Hutt Dir Kanner?", "en": "Do you have children?", "follow_ups": ["stellt Äert Kand / Är Kanner vir — Numm", "Alter", "Schoul / Crèche / Beruff"]},
+      {"lb": "Schwätzt iwwer Är Elteren:", "en": "Talk about your parents:", "follow_ups": ["Wou wunne si?", "Wat si si vu Beruff?", "Wéi oft besicht Dir Är Elteren / Är Famill?", "Wéini besicht Dir si?", "Wéi oft kommen si op Lëtzebuerg?"]},
+      {"lb": "Hutt Dir Geschwëster?", "en": "Do you have siblings?", "follow_ups": ["stellt se vir — Numm", "Wou wunne si?", "Familljesituatioun", "Wat si si vu Beruff"]},
+      {"lb": "Hutt Dir Tattaen a Monnien?", "en": "Do you have aunts and uncles?", "follow_ups": ["wéi vill?"]},
+      {"lb": "Hutt Dir nach Famill hei zu Lëtzebuerg?", "en": "Do you still have family here in Luxembourg?", "follow_ups": ["stellt se vir!"]}
+    ]
+  },
+  {
+    "id": "sozial_kontakter",
+    "title_en": "Social contacts",
+    "title_lb": "Sozial Kontakter",
+    "module4_topic": 15,
+    "prompts": [
+      "Contact with people in your area.",
+      "What you do with friends at the weekend.",
+      "Events you go to."
+    ],
+    "questions": [
+      {"lb": "Vu wou kommt Dir?", "en": "Where are you from?", "follow_ups": []},
+      {"lb": "Säit wéini wunnt Dir hei zu Lëtzebuerg?", "en": "Since when have you lived here in Luxembourg?", "follow_ups": []},
+      {"lb": "Hutt Dir Kontakt mat Leit aus Ärem Duerf / Quartier?", "en": "Do you have contact with people from your village / neighbourhood?", "follow_ups": []},
+      {"lb": "Sidd Dir an engem Veräin / Klub?", "en": "Are you in an association / club?", "follow_ups": []},
+      {"lb": "Wat fir Aktivitéiten maacht Dir / maachen Är Kanner?", "en": "What activities do you / your children do?", "follow_ups": []},
+      {"lb": "Wat maacht Dir mat Frënn de Weekend?", "en": "What do you do with friends at the weekend?", "follow_ups": []},
+      {"lb": "Gitt Dir op Evenementer? (Musekfestival, Concert, Theater, Kulturevenement …)", "en": "Do you go to events? (music festival, concert, theatre, cultural event …)", "follow_ups": []},
+      {"lb": "Sidd Dir a Kontakt mat anere Leit hei zu Lëtzebuerg? Wat maacht Dir zesummen? (Noperen, Aarbechtskolleegen, Frënn …)", "en": "Are you in contact with other people here in Luxembourg? What do you do together? (neighbours, work colleagues, friends …)", "follow_ups": []}
+    ]
+  }
+]

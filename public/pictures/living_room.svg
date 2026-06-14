@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="A man reading a newspaper on a sofa in a living room on a summer day">
+  <!-- wall -->
+  <rect width="800" height="600" fill="#f3ede2"/>
+  <!-- wooden floor -->
+  <rect x="0" y="430" width="800" height="170" fill="#d8b483"/>
+  <g stroke="#c19a64" stroke-width="3">
+    <line x1="0" y1="470" x2="800" y2="470"/><line x1="0" y1="520" x2="800" y2="520"/><line x1="0" y1="570" x2="800" y2="570"/>
+  </g>
+  <!-- big window in the background, OPEN, showing green trees + blue summer sky -->
+  <g>
+    <rect x="470" y="70" width="280" height="220" rx="6" fill="#bfe6fb" stroke="#9aa6b6" stroke-width="8"/>
+    <rect x="470" y="180" width="280" height="110" fill="#cfeefe"/> <!-- lower pane -->
+    <line x1="610" y1="70" x2="610" y2="290" stroke="#9aa6b6" stroke-width="6"/>
+    <line x1="470" y1="180" x2="750" y2="180" stroke="#9aa6b6" stroke-width="6"/>
+    <!-- sun + green trees outside (it is summer) -->
+    <circle cx="700" cy="115" r="22" fill="#ffc800"/>
+    <circle cx="520" cy="200" r="34" fill="#58cc02"/><circle cx="560" cy="210" r="28" fill="#46a302"/>
+    <!-- one pane swung open -->
+    <rect x="600" y="74" width="14" height="100" fill="#ffffff" opacity="0.6"/>
+  </g>
+  <!-- framed picture on the wall, left -->
+  <rect x="120" y="110" width="120" height="90" rx="4" fill="#ffffff" stroke="#7a5230" stroke-width="6"/>
+  <path d="M132 190 l30 -40 24 24 20 -28 22 44 z" fill="#58cc02"/>
+  <circle cx="160" cy="135" r="12" fill="#ffc800"/>
+  <!-- standing lamp on the LEFT of the sofa -->
+  <g>
+    <rect x="86" y="300" width="10" height="150" fill="#6b7685"/>
+    <path d="M61 300 l60 0 -12 -50 -36 0 z" fill="#ffc800"/>
+    <ellipse cx="91" cy="452" rx="34" ry="8" fill="#11364a"/>
+  </g>
+  <!-- sofa in the middle/foreground -->
+  <g>
+    <ellipse cx="400" cy="540" rx="240" ry="20" fill="#000000" opacity="0.08"/>
+    <rect x="170" y="380" width="380" height="90" rx="22" fill="#1cb0f6"/> <!-- back -->
+    <rect x="160" y="440" width="400" height="90" rx="20" fill="#1390d4"/> <!-- seat -->
+    <rect x="150" y="430" width="40" height="100" rx="16" fill="#1cb0f6"/> <!-- left arm -->
+    <rect x="530" y="430" width="40" height="100" rx="16" fill="#1cb0f6"/> <!-- right arm -->
+    <!-- cushions -->
+    <rect x="205" y="392" width="70" height="60" rx="12" fill="#ffc800"/>
+    <rect x="450" y="392" width="70" height="60" rx="12" fill="#ff9600"/>
+  </g>
+  <!-- coffee table IN FRONT OF the sofa with a cup on it -->
+  <g>
+    <ellipse cx="400" cy="580" rx="120" ry="16" fill="#000000" opacity="0.08"/>
+    <rect x="300" y="548" width="200" height="18" rx="6" fill="#7a5230"/>
+    <rect x="312" y="566" width="12" height="26" fill="#5e3f22"/><rect x="476" y="566" width="12" height="26" fill="#5e3f22"/>
+    <rect x="380" y="528" width="26" height="22" rx="3" fill="#ffffff"/> <!-- cup -->
+    <rect x="404" y="534" width="10" height="10" rx="5" fill="none" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <!-- potted plant on the RIGHT of the sofa -->
+  <g>
+    <rect x="640" y="430" width="44" height="50" rx="6" fill="#ff9600"/>
+    <path d="M662 430 q-40 -70 -20 -120 q14 60 20 120" fill="#58cc02"/>
+    <path d="M662 430 q40 -70 20 -120 q-14 60 -20 120" fill="#46a302"/>
+    <path d="M662 430 q0 -90 0 -130 q6 70 0 130" fill="#58cc02"/>
+  </g>
+  <!-- PERSON: a man sitting on the sofa reading a newspaper (the action) -->
+  <g>
+    <!-- legs -->
+    <rect x="356" y="500" width="34" height="40" rx="8" fill="#11364a"/>
+    <rect x="410" y="500" width="34" height="40" rx="8" fill="#11364a"/>
+    <!-- torso, green shirt, seated -->
+    <rect x="350" y="400" width="100" height="110" rx="18" fill="#58cc02"/>
+    <!-- head, grey hair -->
+    <circle cx="400" cy="382" r="24" fill="#e8b58a"/>
+    <path d="M376 380 a24 24 0 0 1 48 0 q-24 -16 -48 0" fill="#cbd3df"/>
+    <!-- arms holding an open newspaper in front -->
+    <rect x="338" y="430" width="30" height="70" rx="10" fill="#58cc02"/>
+    <rect x="432" y="430" width="30" height="70" rx="10" fill="#58cc02"/>
+    <g>
+      <rect x="344" y="430" width="112" height="80" rx="4" fill="#ffffff" stroke="#9aa6b6" stroke-width="2"/>
+      <line x1="400" y1="432" x2="400" y2="508" stroke="#cbd3df" stroke-width="2"/>
+      <g stroke="#cbd3df" stroke-width="3">
+        <line x1="352" y1="446" x2="392" y2="446"/><line x1="352" y1="460" x2="392" y2="460"/><line x1="352" y1="474" x2="392" y2="474"/><line x1="352" y1="488" x2="392" y2="488"/>
+        <line x1="408" y1="446" x2="448" y2="446"/><line x1="408" y1="460" x2="448" y2="460"/><line x1="408" y1="474" x2="448" y2="474"/><line x1="408" y1="488" x2="448" y2="488"/>
+      </g>
+    </g>
+  </g>
+</svg>

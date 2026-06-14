@@ -1,0 +1,3677 @@
+[
+  {
+    "id": "meng_famill_1",
+    "topic": "meng_famill",
+    "file": "/pictures/meng_famill/meng_famill_1.jpg",
+    "title_en": "Mother and young son eating at the kitchen table",
+    "scene_tags": [
+      "mother",
+      "toddler",
+      "kitchen",
+      "meal",
+      "soup bowl",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman (mother) and a small blond boy (her son)"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a home kitchen at a wooden table with cupboards and a fridge"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, warm artificial lighting (evening / mealtime)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The boy sits next to the woman; the bowl is on the table in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The mother spoons soup from a bread bowl while feeding the child"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably dinner time and they may be a parent and child eating together"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether the family scene looks cosy and pleasant to you"
+      }
+    ],
+    "credit": {
+      "author": "tristanf",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/89056504@N00/5874036626"
+    }
+  },
+  {
+    "id": "meng_famill_2",
+    "topic": "meng_famill",
+    "file": "/pictures/meng_famill/meng_famill_2.jpg",
+    "title_en": "Family looking at a photo album in the living room",
+    "scene_tags": [
+      "family",
+      "living room",
+      "photo album",
+      "armchair",
+      "piano",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Three people (a father, a girl and an older boy) together"
+      },
+      {
+        "key": "setting",
+        "label_en": "A living room with patterned wallpaper, an armchair, a piano and a lamp"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, daytime room lighting (black-and-white photo)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The man and girl sit in the armchair; the boy stands behind by the piano"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are looking through and pointing at a photo album / book together"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They might be a father with his children sharing memories at home"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like spending time with family this way"
+      }
+    ],
+    "credit": {
+      "author": "Seattle Municipal Archives",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/24256351@N04/3619076431"
+    }
+  },
+  {
+    "id": "meng_famill_3",
+    "topic": "meng_famill",
+    "file": "/pictures/meng_famill/meng_famill_3.jpg",
+    "title_en": "Couple at home holding their pets",
+    "scene_tags": [
+      "couple",
+      "pets",
+      "cats",
+      "dogs",
+      "living room",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman and a man (a couple) sitting and smiling"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a home with a small serving cart, bottles and family photos"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, warm indoor lighting (evening)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The cats and dogs are on their laps and on the floor between them"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are posing happily and holding their cats while dogs stand nearby"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be a couple celebrating with their pets as part of the family"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you think pets count as family members"
+      }
+    ],
+    "credit": {
+      "author": "djwtwo",
+      "license": "CC BY-NC-SA 2.0",
+      "source": "https://www.flickr.com/photos/40761412@N00/6278089961"
+    }
+  },
+  {
+    "id": "meng_famill_4",
+    "topic": "meng_famill",
+    "file": "/pictures/meng_famill/meng_famill_4.jpg",
+    "title_en": "Young boy playing football on the grass",
+    "scene_tags": [
+      "boy",
+      "child",
+      "football",
+      "jersey",
+      "sports field",
+      "outdoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young blond boy in an orange sports jersey"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoors on a green grass football / sports field"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny, bright daylight outdoors"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The boy is running across the middle of the grass pitch"
+      },
+      {
+        "key": "actions",
+        "label_en": "He is running and playing in a football match"
+      },
+      {
+        "key": "speculation",
+        "label_en": "His parents are probably watching him play on a weekend"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether doing sport together is good for a family"
+      }
+    ],
+    "credit": {
+      "author": "USAG-Humphreys",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/31687107@N07/6205526559"
+    }
+  },
+  {
+    "id": "meng_famill_5",
+    "topic": "meng_famill",
+    "file": "/pictures/meng_famill/meng_famill_5.jpg",
+    "title_en": "Three young sisters standing in front of a house",
+    "scene_tags": [
+      "sisters",
+      "children",
+      "girls",
+      "house",
+      "garden",
+      "outdoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Three young girls (sisters) in white dresses"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outside in front of a wooden house and a smaller outbuilding"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime outdoors, bright sky (black-and-white photo)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The youngest girl stands in front, between the two taller girls"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are standing close together and posing for the photo"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably sisters photographed at their family home"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would like to have brothers or sisters"
+      }
+    ],
+    "credit": {
+      "author": "anyjazz65",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/49024304@N00/535118343"
+    }
+  },
+  {
+    "id": "meng_aarbecht_1",
+    "topic": "meng_aarbecht",
+    "file": "/pictures/meng_aarbecht/meng_aarbecht_1.jpg",
+    "title_en": "Office colleagues laughing during a meeting at a table",
+    "scene_tags": [
+      "office meeting",
+      "colleagues",
+      "laptop",
+      "shirts and ties",
+      "round table",
+      "teamwork"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Six smartly dressed colleagues (men and women) sitting around the table"
+      },
+      {
+        "key": "setting",
+        "label_en": "A bright office meeting room with white walls and large windows"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, daylight coming through the windows"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Around the table, the laptop in the middle, people facing each other"
+      },
+      {
+        "key": "actions",
+        "label_en": "Talking, laughing, working on a laptop, having a discussion"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They probably enjoy their job; maybe celebrating good news or a relaxed team meeting"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would like working in such a friendly office team"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/5094186943"
+    }
+  },
+  {
+    "id": "meng_aarbecht_2",
+    "topic": "meng_aarbecht",
+    "file": "/pictures/meng_aarbecht/meng_aarbecht_2.jpg",
+    "title_en": "Three people in business suits reviewing documents at a desk",
+    "scene_tags": [
+      "business meeting",
+      "paperwork",
+      "folders",
+      "glasses",
+      "office desk",
+      "discussion"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two women and one man in dark suits sitting at a desk"
+      },
+      {
+        "key": "setting",
+        "label_en": "A plain office or meeting room with light-coloured walls"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, neutral artificial lighting / daytime"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Sitting at the desk, the red folder in front of them, papers on the table"
+      },
+      {
+        "key": "actions",
+        "label_en": "Reading, going through documents, pointing at papers, discussing"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Maybe a job interview, a meeting or signing a contract; they look serious"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you find this kind of office paperwork interesting or boring"
+      }
+    ],
+    "credit": {
+      "author": "Alan Cleaver",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/11121568@N06/4320245924"
+    }
+  },
+  {
+    "id": "meng_aarbecht_3",
+    "topic": "meng_aarbecht",
+    "file": "/pictures/meng_aarbecht/meng_aarbecht_3.jpg",
+    "title_en": "Construction workers in hard hats on a building site by the water",
+    "scene_tags": [
+      "construction site",
+      "hard hats",
+      "builders",
+      "crane",
+      "reinforcement bars",
+      "outdoor work"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Four workers wearing blue hard hats and work clothes"
+      },
+      {
+        "key": "setting",
+        "label_en": "An open-air construction site near water, with a yellow crane"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny day with a blue sky and a few white clouds"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the building site, behind the metal bars, the crane on the right"
+      },
+      {
+        "key": "actions",
+        "label_en": "Working, standing on the structure, building, lifting and carrying materials"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably building a house or a wall; the work looks hard and physical"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you could imagine doing physical outdoor work like this"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/7826368726"
+    }
+  },
+  {
+    "id": "meng_aarbecht_4",
+    "topic": "meng_aarbecht",
+    "file": "/pictures/meng_aarbecht/meng_aarbecht_4.jpg",
+    "title_en": "Workers in hi-vis vests sorting timber on a worksite in the mountains",
+    "scene_tags": [
+      "manual labour",
+      "high-visibility vests",
+      "wood planks",
+      "hard hats",
+      "outdoor work",
+      "mountains"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several men in yellow vests and hard hats, plus a man watching at the back"
+      },
+      {
+        "key": "setting",
+        "label_en": "An outdoor worksite on a dirt road with green mountains behind"
+      },
+      {
+        "key": "weather",
+        "label_en": "Bright, sunny summer day with a clear sky"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the ground, the pile of wood in front, a van and mountains in the background"
+      },
+      {
+        "key": "actions",
+        "label_en": "Carrying and stacking wooden planks, bending down, working with their hands"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Maybe they are building or dismantling something; it looks like tiring teamwork"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would prefer working outdoors or in an office"
+      }
+    ],
+    "credit": {
+      "author": "DFID - UK Department for International Development",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/14214150@N02/8756741875"
+    }
+  },
+  {
+    "id": "meng_aarbecht_5",
+    "topic": "meng_aarbecht",
+    "file": "/pictures/meng_aarbecht/meng_aarbecht_5.jpg",
+    "title_en": "Two shop assistants in aprons working at a cheese shop counter",
+    "scene_tags": [
+      "cheese shop",
+      "shop assistants",
+      "aprons",
+      "serving counter",
+      "retail work",
+      "wheels of cheese"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two young male shop assistants wearing aprons and caps"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a cheese shop with shelves of cheese and warm lighting"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, dim warm lighting from round lamps"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Behind the counter, the cheeses on the shelves, a big cheese wheel in front"
+      },
+      {
+        "key": "actions",
+        "label_en": "Serving, weighing and handling cheese, working behind the counter"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They probably work in a delicatessen or market; one looks busy serving a customer"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would enjoy working in a shop with customers"
+      }
+    ],
+    "credit": {
+      "author": "garryknight",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/8176740@N05/4427310426"
+    }
+  },
+  {
+    "id": "gesondheet_1",
+    "topic": "gesondheet",
+    "file": "/pictures/gesondheet/gesondheet_1.jpg",
+    "title_en": "Doctor examining a boy's ear with an otoscope",
+    "scene_tags": [
+      "doctor",
+      "child patient",
+      "ear examination",
+      "otoscope",
+      "checkup",
+      "clinic"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "The doctor (in white) and the young boy being examined"
+      },
+      {
+        "key": "setting",
+        "label_en": "A clinic / doctor's examination room with a plain pink wall"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The doctor leans next to the boy; the otoscope is in/at his ear"
+      },
+      {
+        "key": "actions",
+        "label_en": "The doctor looks into the boy's ear with an instrument"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Maybe the boy has an earache or it is a routine check-up"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you find going to the doctor stressful as a child?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/3962721177"
+    }
+  },
+  {
+    "id": "gesondheet_2",
+    "topic": "gesondheet",
+    "file": "/pictures/gesondheet/gesondheet_2.jpg",
+    "title_en": "Doctor measuring an elderly patient's blood pressure",
+    "scene_tags": [
+      "doctor",
+      "elderly patient",
+      "blood pressure",
+      "stethoscope",
+      "checkup",
+      "consultation"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A doctor in a white coat and a seated elderly woman patient"
+      },
+      {
+        "key": "setting",
+        "label_en": "A simple consultation room with a poster on the wall"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor daylight (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The patient sits on the left; the doctor sits across from her, the cuff on her arm"
+      },
+      {
+        "key": "actions",
+        "label_en": "The doctor takes her blood pressure with a cuff and stethoscope"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Perhaps it is a routine health check or she feels unwell"
+      },
+      {
+        "key": "opinion",
+        "label_en": "How often should people have a health check-up?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/7556636900"
+    }
+  },
+  {
+    "id": "gesondheet_3",
+    "topic": "gesondheet",
+    "file": "/pictures/gesondheet/gesondheet_3.jpg",
+    "title_en": "Nurse taking a blood sample from an older man",
+    "scene_tags": [
+      "nurse",
+      "blood test",
+      "older patient",
+      "gloves",
+      "clinic",
+      "window"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "An older man seated and a masked nurse in a white coat with gloves"
+      },
+      {
+        "key": "setting",
+        "label_en": "A clinic room with a window and birch trees outside"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cold / wintry weather visible through the window (snow, bare trees)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The man sits on the left with his arm on the table; the nurse stands at the right"
+      },
+      {
+        "key": "actions",
+        "label_en": "The nurse prepares to take a blood sample from the man's arm"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Maybe it is a blood test for a routine examination"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Are you afraid of needles or blood tests?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/6836397097"
+    }
+  },
+  {
+    "id": "gesondheet_4",
+    "topic": "gesondheet",
+    "file": "/pictures/gesondheet/gesondheet_4.jpg",
+    "title_en": "Medical staff treating a patient in a hospital ward",
+    "scene_tags": [
+      "hospital",
+      "nurse",
+      "doctor",
+      "IV drip",
+      "patient in bed",
+      "treatment"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two masked medical workers in scrubs and a patient lying on a bed"
+      },
+      {
+        "key": "setting",
+        "label_en": "A hospital ward with blue walls and a patient bed"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor hospital lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The patient lies on the bed; staff stand beside him, the IV bag hangs above"
+      },
+      {
+        "key": "actions",
+        "label_en": "The staff treat the patient and adjust an IV drip"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Perhaps the patient is injured or recovering after an operation"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you trust hospital care if you were seriously ill?"
+      }
+    ],
+    "credit": {
+      "author": "DFID - UK Department for International Development",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/14214150@N02/22172470763"
+    }
+  },
+  {
+    "id": "gesondheet_5",
+    "topic": "gesondheet",
+    "file": "/pictures/gesondheet/gesondheet_5.jpg",
+    "title_en": "Street health screening at an outdoor table",
+    "scene_tags": [
+      "health screening",
+      "outdoor stall",
+      "laptop",
+      "blood pressure",
+      "street",
+      "people registering"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A health worker in white at a laptop, a person registering, and others standing"
+      },
+      {
+        "key": "setting",
+        "label_en": "A street-side health screening stall outside a shop"
+      },
+      {
+        "key": "weather",
+        "label_en": "Outdoors, daytime (black-and-white photo, dry weather)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "People sit at a table on the pavement; others stand behind it"
+      },
+      {
+        "key": "actions",
+        "label_en": "They register people and offer free blood-pressure measurement"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Maybe it is a free public health campaign or check-up day"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you think free street health checks are a good idea?"
+      }
+    ],
+    "credit": {
+      "author": "Go-tea 郭天",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/131814204@N04/26437762697"
+    }
+  },
+  {
+    "id": "wunnen_1",
+    "topic": "wunnen",
+    "file": "/pictures/wunnen/wunnen_1.jpg",
+    "title_en": "Two women working in a home kitchen",
+    "scene_tags": [
+      "kitchen",
+      "two women",
+      "cooking",
+      "countertop",
+      "retro interior",
+      "home"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two women, one in a blue dress at the island, one in red at the stove"
+      },
+      {
+        "key": "setting",
+        "label_en": "A fitted domestic kitchen with cabinets, an oven and an island"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene lit by ceiling lights (time of day not visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "One woman stands at the island in the middle, the other at the counter on the right"
+      },
+      {
+        "key": "actions",
+        "label_en": "Preparing food and working at the worktop/stove"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be cooking a meal together or sharing kitchen chores"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would like cooking in a kitchen like this"
+      }
+    ],
+    "credit": {
+      "author": "Seattle Municipal Archives",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/24256351@N04/7420955944"
+    }
+  },
+  {
+    "id": "wunnen_2",
+    "topic": "wunnen",
+    "file": "/pictures/wunnen/wunnen_2.jpg",
+    "title_en": "Woman cooking flatbread at home",
+    "scene_tags": [
+      "cooking",
+      "woman",
+      "flatbread",
+      "flour",
+      "home kitchen",
+      "open fire"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "One woman in a patterned dress crouching on the floor"
+      },
+      {
+        "key": "setting",
+        "label_en": "A simple home cooking area with pots, plates and a small fire"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene; daylight not clearly visible"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The woman is on the left, with bowls and pans laid out on the floor around her"
+      },
+      {
+        "key": "actions",
+        "label_en": "Kneading dough and shaping flatbread by hand"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She is probably preparing food for the family meal"
+      },
+      {
+        "key": "opinion",
+        "label_en": "What you think about cooking traditional food this way"
+      }
+    ],
+    "credit": {
+      "author": "CIMMYT",
+      "license": "CC BY-NC-SA 2.0",
+      "source": "https://www.flickr.com/photos/44760652@N05/6889113893"
+    }
+  },
+  {
+    "id": "wunnen_3",
+    "topic": "wunnen",
+    "file": "/pictures/wunnen/wunnen_3.jpg",
+    "title_en": "Man moving house with boxes",
+    "scene_tags": [
+      "moving house",
+      "man",
+      "cardboard boxes",
+      "furniture",
+      "hallway",
+      "removal"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "One man in a bright yellow shirt and shorts"
+      },
+      {
+        "key": "setting",
+        "label_en": "The hallway of a flat with blue walls and a wooden floor"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoors; bright daylight comes through the open front door"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Boxes stacked on the left, the man bent over in front of a cabinet"
+      },
+      {
+        "key": "actions",
+        "label_en": "Packing or unpacking a cabinet while moving house"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He is probably moving into or out of the apartment"
+      },
+      {
+        "key": "opinion",
+        "label_en": "How you feel about moving home and packing boxes"
+      }
+    ],
+    "credit": {
+      "author": "sunset_removals",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/128772241@N07/15575376551"
+    }
+  },
+  {
+    "id": "wunnen_4",
+    "topic": "wunnen",
+    "file": "/pictures/wunnen/wunnen_4.jpg",
+    "title_en": "Couple making the bed in the bedroom",
+    "scene_tags": [
+      "bedroom",
+      "couple",
+      "making the bed",
+      "pillows",
+      "pyjamas",
+      "home"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young man in white and a woman in pink pyjamas"
+      },
+      {
+        "key": "setting",
+        "label_en": "A bright, tidy bedroom with a large white bed and a dresser"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor morning scene with soft, bright lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Both stand behind the bed, the woman holding a pillow on the right"
+      },
+      {
+        "key": "actions",
+        "label_en": "Making the bed and arranging the pillows together"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably morning and they are tidying up before the day"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether sharing housework like this is a good idea"
+      }
+    ],
+    "credit": {
+      "author": "Living Together",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/couple-bed-R0VS5LDDMD"
+    }
+  },
+  {
+    "id": "wunnen_5",
+    "topic": "wunnen",
+    "file": "/pictures/wunnen/wunnen_5.jpg",
+    "title_en": "Woman cleaning the fridge at home",
+    "scene_tags": [
+      "cleaning",
+      "woman",
+      "refrigerator",
+      "housework",
+      "rubber gloves",
+      "home"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "One woman kneeling, wearing yellow rubber gloves"
+      },
+      {
+        "key": "setting",
+        "label_en": "A home utility area with an open empty fridge and a concrete floor"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene; lighting is dim, time of day not visible"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The woman crouches in front of the open fridge, cleaning spray and paper roll on the floor beside her"
+      },
+      {
+        "key": "actions",
+        "label_en": "Wiping and cleaning the inside of the refrigerator"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She is probably doing a deep clean or preparing to defrost it"
+      },
+      {
+        "key": "opinion",
+        "label_en": "How you feel about household cleaning chores"
+      }
+    ],
+    "credit": {
+      "author": "cbb4104",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/68552389@N00/429324294"
+    }
+  },
+  {
+    "id": "stot_akafen_1",
+    "topic": "stot_akafen",
+    "file": "/pictures/stot_akafen/stot_akafen_1.jpg",
+    "title_en": "Family at the supermarket checkout with a cashier",
+    "scene_tags": [
+      "supermarket",
+      "checkout",
+      "cashier",
+      "shopping bags",
+      "mother and children",
+      "groceries"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A mother with two young children, and a cashier bagging the groceries"
+      },
+      {
+        "key": "setting",
+        "label_en": "At the checkout counter inside a large supermarket"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, bright artificial ceiling lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The cashier stands behind the till, the bags are on the counter, the family waits in front of it"
+      },
+      {
+        "key": "actions",
+        "label_en": "The cashier is packing items into bags while the mother pays and the children wait by the cart"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They have probably just finished the weekly grocery shopping for the household"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you find supermarket shopping with children easy or stressful"
+      }
+    ],
+    "credit": {
+      "author": "Walmart Corporate",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/50128414@N05/5684838910"
+    }
+  },
+  {
+    "id": "stot_akafen_2",
+    "topic": "stot_akafen",
+    "file": "/pictures/stot_akafen/stot_akafen_2.jpg",
+    "title_en": "Shoppers in a small indoor produce market",
+    "scene_tags": [
+      "indoor market",
+      "fruit and vegetables",
+      "shopper with bag",
+      "vendor",
+      "eggs",
+      "dog"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two customers walking through the aisle, a vendor at the stall, plus a dog in the foreground"
+      },
+      {
+        "key": "setting",
+        "label_en": "A narrow indoor grocery market with stacked fruit, vegetables and eggs"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, daylight coming through; warm tiled interior"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Produce is piled on the stand to the left, the shoppers walk down the middle of the tiled aisle, the dog lies in front"
+      },
+      {
+        "key": "actions",
+        "label_en": "A woman with a shopping bag is browsing while another customer talks to the vendor"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably buying fresh fruit and vegetables for the household"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you prefer shopping at a small market like this or at a big supermarket"
+      }
+    ],
+    "credit": {
+      "author": "Wonderlane",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/71401718@N00/3434128324"
+    }
+  },
+  {
+    "id": "stot_akafen_3",
+    "topic": "stot_akafen",
+    "file": "/pictures/stot_akafen/stot_akafen_3.jpg",
+    "title_en": "Vendor selling vegetables at an outdoor market stall",
+    "scene_tags": [
+      "outdoor market",
+      "vegetable stall",
+      "vendor",
+      "leafy greens",
+      "colourful umbrellas",
+      "shoppers"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young male vendor handling vegetables, with other people shopping in the background"
+      },
+      {
+        "key": "setting",
+        "label_en": "An open-air street market with stalls under bright umbrellas"
+      },
+      {
+        "key": "weather",
+        "label_en": "Outdoors, daytime; sunny weather suggested by the shade umbrellas"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Greens are piled in front of the vendor, the umbrellas are above, buildings stand behind the stalls"
+      },
+      {
+        "key": "actions",
+        "label_en": "The vendor is sorting and holding up bunches of leafy vegetables for sale"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He is probably a market trader preparing the produce so customers can buy it"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you like buying fresh produce at outdoor markets and why"
+      }
+    ],
+    "credit": {
+      "author": "kevinpoh",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/7679455@N03/11630633115"
+    }
+  },
+  {
+    "id": "stot_akafen_4",
+    "topic": "stot_akafen",
+    "file": "/pictures/stot_akafen/stot_akafen_4.jpg",
+    "title_en": "Woman selling peppers and herbs at a market stall",
+    "scene_tags": [
+      "market stall",
+      "woman vendor",
+      "conical hat",
+      "peppers",
+      "herbs",
+      "weighing scale"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman vendor wearing a conical hat sitting at her stall, with shoppers passing behind"
+      },
+      {
+        "key": "setting",
+        "label_en": "An outdoor/covered market stall loaded with fresh vegetables and herbs"
+      },
+      {
+        "key": "weather",
+        "label_en": "Outdoors under a canopy, overcast daytime light"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Peppers and greens are spread in front of her, a scale sits on the left, people walk behind the stall"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is arranging the vegetables and waiting to serve customers"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She is probably a market seller who set up the stall early in the morning"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether the produce looks fresh and whether you would buy from this stall"
+      }
+    ],
+    "credit": {
+      "author": "Johnragai-Moment Catcher",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/40642065@N06/13254871653"
+    }
+  },
+  {
+    "id": "stot_akafen_5",
+    "topic": "stot_akafen",
+    "file": "/pictures/stot_akafen/stot_akafen_5.jpg",
+    "title_en": "Man shopping in a supermarket aisle",
+    "scene_tags": [
+      "supermarket",
+      "aisle",
+      "shelves",
+      "older man",
+      "shoppers",
+      "groceries"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "An older man standing in the aisle, with other shoppers further down the store"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a supermarket, between long shelves full of products"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor scene, dim warm artificial lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The man stands in the middle of the aisle, products are on the shelves on both sides, other customers are in the background"
+      },
+      {
+        "key": "actions",
+        "label_en": "He is looking at the shelves, deciding what to buy"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He is probably doing his grocery shopping for the household"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you find it easy or difficult to find what you need in a big supermarket"
+      }
+    ],
+    "credit": {
+      "author": "Nicola since 1972",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/15216811@N06/9346328949"
+    }
+  },
+  {
+    "id": "reesen_1",
+    "topic": "reesen",
+    "file": "/pictures/reesen/reesen_1.jpg",
+    "title_en": "Woman walking through airport with a suitcase, looking at her phone",
+    "scene_tags": [
+      "airport",
+      "woman",
+      "rolling suitcase",
+      "smartphone",
+      "payphones",
+      "terminal corridor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman in a patterned dress; a person with a child in a stroller in the background"
+      },
+      {
+        "key": "setting",
+        "label_en": "An airport terminal corridor with a row of payphones on the wall"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor artificial lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The suitcase is in front of her; the phones are on the wall; she walks along the corridor"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is pulling a red suitcase and looking at her smartphone while walking"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be on her way to a gate or has just arrived from a flight"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you find travelling through airports stressful or exciting?"
+      }
+    ],
+    "credit": {
+      "author": "MattHurst",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/22937701@N00/8107134068"
+    }
+  },
+  {
+    "id": "reesen_2",
+    "topic": "reesen",
+    "file": "/pictures/reesen/reesen_2.jpg",
+    "title_en": "Two children pulling rolling suitcases toward airport check-in",
+    "scene_tags": [
+      "airport",
+      "children",
+      "rolling suitcases",
+      "check-in queue",
+      "family travel",
+      "baggage signs"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A boy in a red hoodie and a girl in a yellow hoodie, with other travellers and adults nearby"
+      },
+      {
+        "key": "setting",
+        "label_en": "An airport check-in / baggage area with overhead 'Parking / Oversized Baggage' signs"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor lighting with bright daylight through doors (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The children walk toward the counters; queue barriers are behind them; suitcases are beside them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The two children are walking and pulling their own wheeled suitcases"
+      },
+      {
+        "key": "speculation",
+        "label_en": "The family is probably about to check in for a holiday flight"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you think it is a good idea to let children carry their own luggage?"
+      }
+    ],
+    "credit": {
+      "author": "fechi fajardo",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/37078205@N06/4445841442"
+    }
+  },
+  {
+    "id": "reesen_3",
+    "topic": "reesen",
+    "file": "/pictures/reesen/reesen_3.jpg",
+    "title_en": "Passengers walking along a train platform beside a train",
+    "scene_tags": [
+      "train station",
+      "platform",
+      "passengers",
+      "handbags",
+      "shopping bag",
+      "high-speed train"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several passengers: a man in a grey suit, a young woman in a red jacket, a girl in yellow, others with bags"
+      },
+      {
+        "key": "setting",
+        "label_en": "A modern train station platform next to a parked train with open doors"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime under a covered platform (sheltered, no direct weather)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The people walk along the platform; the train is on the right; bags are in their hands"
+      },
+      {
+        "key": "actions",
+        "label_en": "The passengers are walking along the platform, carrying bags, having just left the train"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They have probably just arrived and are heading toward the exit"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you prefer travelling by train or by plane, and why?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/6892090337"
+    }
+  },
+  {
+    "id": "reesen_4",
+    "topic": "reesen",
+    "file": "/pictures/reesen/reesen_4.jpg",
+    "title_en": "Family walking on the beach toward the sea",
+    "scene_tags": [
+      "beach",
+      "family",
+      "child",
+      "sea",
+      "sand",
+      "summer holiday"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two adults and a small child, dressed in white and light clothes, seen from behind"
+      },
+      {
+        "key": "setting",
+        "label_en": "A sandy beach beside a calm turquoise sea on a sunny day"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny and warm, clear bright sky over the water"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The family walks toward the sea; the child is between the two adults; the water is in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The family is walking along the beach; the child is holding a bucket"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably on a summer holiday and about to play at the water's edge"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you enjoy a beach holiday like this, or do you prefer other destinations?"
+      }
+    ],
+    "credit": {
+      "author": "rawpixel",
+      "license": "CC0 1.0",
+      "source": "https://www.rawpixel.com/image/6035106/photo-image-public-domain-kid-people"
+    }
+  },
+  {
+    "id": "reesen_5",
+    "topic": "reesen",
+    "file": "/pictures/reesen/reesen_5.jpg",
+    "title_en": "Commuters on a busy train station platform with a train",
+    "scene_tags": [
+      "train station",
+      "busy platform",
+      "commuters",
+      "red and white train",
+      "luggage",
+      "railway tracks"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Many commuters walking on the platform, mostly men in shirts, some carrying bags and cases"
+      },
+      {
+        "key": "setting",
+        "label_en": "A busy, open-air train station with a red-and-white train and informal buildings behind"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny daytime with strong light and shadows"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "People walk on the platform; the train is behind them; the tracks run in the foreground"
+      },
+      {
+        "key": "actions",
+        "label_en": "Commuters are walking, hurrying along the platform and crossing toward the train"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably rush hour and they are on their way to work or home"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you think crowded public transport like this is stressful?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/3492664290"
+    }
+  },
+  {
+    "id": "transportmettelen_1",
+    "topic": "transportmettelen",
+    "file": "/pictures/transportmettelen/transportmettelen_1.jpg",
+    "title_en": "Passengers boarding a green train at a station platform",
+    "scene_tags": [
+      "train",
+      "railway platform",
+      "boarding",
+      "passengers",
+      "luggage",
+      "station"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several travellers, one climbing into the carriage, others standing with bags"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoor railway station platform beside a green passenger train"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime, bright overcast daylight, dry"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the platform, in front of the train, climbing up into the doorway"
+      },
+      {
+        "key": "actions",
+        "label_en": "Boarding the train, carrying bags, walking along the platform"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be commuters or travellers about to depart on a journey"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you prefer travelling by train? Why or why not?"
+      }
+    ],
+    "credit": {
+      "author": "Santiago LLobet",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=10771914"
+    }
+  },
+  {
+    "id": "transportmettelen_2",
+    "topic": "transportmettelen",
+    "file": "/pictures/transportmettelen/transportmettelen_2.jpg",
+    "title_en": "Group of men standing in an open train doorway",
+    "scene_tags": [
+      "train",
+      "passengers",
+      "doorway",
+      "men",
+      "railway",
+      "travel"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Five men crowded together in the open doorway of a train carriage"
+      },
+      {
+        "key": "setting",
+        "label_en": "Side of a blue passenger train, the doorway framing the group"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime, warm bright daylight outdoors"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "In the doorway, on the train, behind one another"
+      },
+      {
+        "key": "actions",
+        "label_en": "Standing, posing, one man waving with a raised hand"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They might be travelling together, perhaps waiting for the train to leave"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you feel comfortable on such a crowded train?"
+      }
+    ],
+    "credit": {
+      "author": "Adam Jones, Ph.D. - Global Photo Archive",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/41000732@N04/12850574273"
+    }
+  },
+  {
+    "id": "transportmettelen_3",
+    "topic": "transportmettelen",
+    "file": "/pictures/transportmettelen/transportmettelen_3.jpg",
+    "title_en": "Woman with umbrella waiting at a bus stop in the rain",
+    "scene_tags": [
+      "bus stop",
+      "umbrella",
+      "waiting",
+      "rain",
+      "city street",
+      "timetable"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A single woman in a black coat holding a grey umbrella"
+      },
+      {
+        "key": "setting",
+        "label_en": "City pavement beside a bus-stop timetable column and a wet road"
+      },
+      {
+        "key": "weather",
+        "label_en": "Rainy, grey, wet ground reflecting the light"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "At the bus stop, next to the timetable, on the pavement, by the road"
+      },
+      {
+        "key": "actions",
+        "label_en": "Waiting for the bus, holding the umbrella, carrying a handbag"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be on her way to work and the bus is late"
+      },
+      {
+        "key": "opinion",
+        "label_en": "How do you feel about waiting for the bus in bad weather?"
+      }
+    ],
+    "credit": {
+      "author": "Gareth1953 All Right Now",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/40837632@N05/6555411625"
+    }
+  },
+  {
+    "id": "transportmettelen_4",
+    "topic": "transportmettelen",
+    "file": "/pictures/transportmettelen/transportmettelen_4.jpg",
+    "title_en": "Cyclists riding in a city bike lane",
+    "scene_tags": [
+      "cycling",
+      "bike lane",
+      "city street",
+      "helmets",
+      "commuters",
+      "pedestrians"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several cyclists riding bikes plus pedestrians walking on the pavement"
+      },
+      {
+        "key": "setting",
+        "label_en": "Green-marked separated bike lane on a busy city street with tall buildings"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny summer day, green leafy trees, clear light"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "In the bike lane, on the street, along the pavement, between the cars and the kerb"
+      },
+      {
+        "key": "actions",
+        "label_en": "Cycling, wearing helmets, riding towards and away from the camera, walking"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be commuting to work or running errands by bike"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Is cycling a good way to get around the city? Why?"
+      }
+    ],
+    "credit": {
+      "author": "Paul Krueger",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/30604571@N00/5862685992"
+    }
+  },
+  {
+    "id": "transportmettelen_5",
+    "topic": "transportmettelen",
+    "file": "/pictures/transportmettelen/transportmettelen_5.jpg",
+    "title_en": "Smiling couple riding shared city bikes on a street",
+    "scene_tags": [
+      "cycling",
+      "shared bikes",
+      "couple",
+      "city street",
+      "summer",
+      "smiling"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young woman and man on shared rental bikes, plus another cyclist behind"
+      },
+      {
+        "key": "setting",
+        "label_en": "Wide city road in front of shops and buildings, trees lining the street"
+      },
+      {
+        "key": "weather",
+        "label_en": "Warm sunny summer day, bright light and shadows"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the road, side by side, in front of the shops, behind them another rider"
+      },
+      {
+        "key": "actions",
+        "label_en": "Cycling together, smiling and looking at the camera, a bag in the basket"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They might be tourists or friends out for a relaxed ride together"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you use a public bike-sharing scheme? Why or why not?"
+      }
+    ],
+    "credit": {
+      "author": "malias",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/62752875@N00/821755467"
+    }
+  },
+  {
+    "id": "sport_1",
+    "topic": "sport",
+    "file": "/pictures/sport/sport_1.jpg",
+    "title_en": "Professional soccer players fighting for the ball in a stadium",
+    "scene_tags": [
+      "soccer match",
+      "stadium",
+      "players",
+      "crowd",
+      "competition",
+      "outdoor pitch"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two opposing players in light-blue and dark kits, plus a teammate and crowd behind"
+      },
+      {
+        "key": "setting",
+        "label_en": "A floodlit football stadium with a packed grandstand of spectators"
+      },
+      {
+        "key": "weather",
+        "label_en": "Evening match under floodlights / artificial stadium lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The ball is to the right of the players, the goal net behind them, fans in the stands above"
+      },
+      {
+        "key": "actions",
+        "label_en": "The players are running and tackling, reaching for the ball with arms out for balance"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It may be a league match; the player in blue probably wants to win the ball before the striker shoots"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you enjoy watching football and which team sport you prefer"
+      }
+    ],
+    "credit": {
+      "author": "ryanknapp",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/30062916@N03/5855460653"
+    }
+  },
+  {
+    "id": "sport_2",
+    "topic": "sport",
+    "file": "/pictures/sport/sport_2.jpg",
+    "title_en": "Two women jogging together in a park on a sunny day",
+    "scene_tags": [
+      "jogging",
+      "two women",
+      "park",
+      "running",
+      "water bottles",
+      "exercise"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two young women in sportswear, each holding a water bottle while running"
+      },
+      {
+        "key": "setting",
+        "label_en": "A wide sandy park path lined with green trees, other walkers in the distance"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny, warm summer day with bright light and short sleeves"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The women run side by side along the path, with trees on both sides and people behind them"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are jogging forward, swinging their arms and carrying drinks; one wears pink trainers"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They might be friends exercising together; they probably stay fit by running regularly"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you like running and how you keep yourself fit"
+      }
+    ],
+    "credit": {
+      "author": "Waterford_Man",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/47121377@N00/39662741910"
+    }
+  },
+  {
+    "id": "sport_3",
+    "topic": "sport",
+    "file": "/pictures/sport/sport_3.jpg",
+    "title_en": "Indoor spinning class with people on exercise bikes",
+    "scene_tags": [
+      "spinning class",
+      "gym",
+      "exercise bikes",
+      "group fitness",
+      "indoor",
+      "workout"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A group of men and women in workout clothes pedalling on yellow stationary bikes"
+      },
+      {
+        "key": "setting",
+        "label_en": "An indoor gym or sports hall with a wooden floor and rows of spin bikes"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoors; bright artificial hall lighting, no weather visible"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The participants sit on the bikes in rows, water bottles and towels on the handlebars in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "Everyone is pedalling and leaning over the handlebars during a group cycling workout"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It looks like a fitness class led by an instructor; they are probably training to stay healthy"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you go to the gym and what kind of exercise you enjoy"
+      }
+    ],
+    "credit": {
+      "author": "USAG-Humphreys",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/31687107@N07/7239650798"
+    }
+  },
+  {
+    "id": "sport_4",
+    "topic": "sport",
+    "file": "/pictures/sport/sport_4.jpg",
+    "title_en": "Young boy dribbling a soccer ball on a green field",
+    "scene_tags": [
+      "child",
+      "soccer",
+      "football field",
+      "dribbling",
+      "purple jersey",
+      "youth sport"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young blond boy in a purple jersey and black shorts playing alone with the ball"
+      },
+      {
+        "key": "setting",
+        "label_en": "A green football pitch with white painted lines and short grass"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny day with strong light and clear shadows on the grass"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The boy is on the left running toward the yellow ball lying on the line to his right"
+      },
+      {
+        "key": "actions",
+        "label_en": "He is running and dribbling, about to kick the soccer ball forward"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He may be at football practice or a youth match; he probably plays for a local club"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether you played sport as a child and whether children should do more sport"
+      }
+    ],
+    "credit": {
+      "author": "USAG-Humphreys",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/31687107@N07/6206026676"
+    }
+  },
+  {
+    "id": "sport_5",
+    "topic": "sport",
+    "file": "/pictures/sport/sport_5.jpg",
+    "title_en": "Children playing a soccer match outdoors",
+    "scene_tags": [
+      "children",
+      "soccer match",
+      "football pitch",
+      "team kits",
+      "ball",
+      "youth sport"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several boys in navy and white kits competing, with other children sitting on the sideline"
+      },
+      {
+        "key": "setting",
+        "label_en": "A grassy football pitch with a goal and bare autumn trees in the background"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cool, overcast autumn day; the trees have lost their leaves"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The ball is between the two central players, the goal on the left and a substitute drinking on the right"
+      },
+      {
+        "key": "actions",
+        "label_en": "The boys are running and kicking the ball, one player drinking water on the bench"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably a weekend youth match; the boy in white seems to be attacking toward the goal"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether team sports are good for children and which sport you would choose"
+      }
+    ],
+    "credit": {
+      "author": "woodleywonderworks",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/73645804@N00/8664670425"
+    }
+  },
+  {
+    "id": "hobbyen_1",
+    "topic": "hobbyen",
+    "file": "/pictures/hobbyen/hobbyen_1.jpg",
+    "title_en": "Man playing acoustic guitar at home with a laptop",
+    "scene_tags": [
+      "acoustic guitar",
+      "man",
+      "laptop",
+      "living room",
+      "learning music",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "One man sitting and playing the guitar"
+      },
+      {
+        "key": "setting",
+        "label_en": "At home, sitting on a sofa/couch indoors"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / indoor lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The guitar is on his lap; the laptop is in front of him on the seat"
+      },
+      {
+        "key": "actions",
+        "label_en": "He is playing the guitar and looking at the laptop, probably following a lesson"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He is maybe learning a new song or practising a hobby in his free time"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you have a musical hobby? Would you like to learn an instrument?"
+      }
+    ],
+    "credit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=189822850"
+    }
+  },
+  {
+    "id": "hobbyen_2",
+    "topic": "hobbyen",
+    "file": "/pictures/hobbyen/hobbyen_2.jpg",
+    "title_en": "Two people preparing sushi together in a kitchen",
+    "scene_tags": [
+      "cooking",
+      "sushi",
+      "kitchen",
+      "two people",
+      "vegetables",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young woman and a young man (and others) cooking together"
+      },
+      {
+        "key": "setting",
+        "label_en": "Indoors in a kitchen / cooking class"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / indoor lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Carrots, rice and bowls are on the table in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The woman is rolling sushi with her hands while the others watch and help"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are maybe in a cooking class or making dinner together with friends"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you like cooking? Is cooking together a nice free-time activity?"
+      }
+    ],
+    "credit": {
+      "author": "USAG-Humphreys",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/31687107@N07/8160453602"
+    }
+  },
+  {
+    "id": "hobbyen_3",
+    "topic": "hobbyen",
+    "file": "/pictures/hobbyen/hobbyen_3.jpg",
+    "title_en": "Street musician playing acoustic guitar outdoors",
+    "scene_tags": [
+      "busker",
+      "acoustic guitar",
+      "street",
+      "man",
+      "black and white",
+      "outdoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "One young man wearing a cap and a checked shirt"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoors on a street, sitting on a stone wall by a fence"
+      },
+      {
+        "key": "weather",
+        "label_en": "Outdoor daytime; dry weather (black-and-white photo)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "He sits on the wall; the guitar case lies open on the pavement in front of him"
+      },
+      {
+        "key": "actions",
+        "label_en": "He is playing the guitar, busking on the street"
+      },
+      {
+        "key": "speculation",
+        "label_en": "He is maybe earning money or just enjoying music as a hobby"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you enjoy live street music? Would you ever play in public?"
+      }
+    ],
+    "credit": {
+      "author": "Ian Sane",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/31246066@N04/15189050839"
+    }
+  },
+  {
+    "id": "hobbyen_4",
+    "topic": "hobbyen",
+    "file": "/pictures/hobbyen/hobbyen_4.jpg",
+    "title_en": "Two chefs presenting their plated dishes in a kitchen",
+    "scene_tags": [
+      "chefs",
+      "cooking",
+      "kitchen",
+      "plated food",
+      "two men",
+      "indoor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two men in white chef jackets and caps, smiling"
+      },
+      {
+        "key": "setting",
+        "label_en": "Indoors in a professional kitchen"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor lighting (no weather visible)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Pots and ladles hang above them; each holds a white plate in front of him"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are showing off the dishes they cooked, presenting plates to the camera"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are maybe at a cooking competition or proud of a meal they prepared"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you enjoy cooking as a hobby? Which dish looks good to you?"
+      }
+    ],
+    "credit": {
+      "author": "US Army Africa",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/36281822@N08/4149857219"
+    }
+  },
+  {
+    "id": "hobbyen_5",
+    "topic": "hobbyen",
+    "file": "/pictures/hobbyen/hobbyen_5.jpg",
+    "title_en": "Child gardening and planting flowers outdoors",
+    "scene_tags": [
+      "gardening",
+      "child",
+      "flowers",
+      "plants",
+      "outdoor",
+      "hobby"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A child with long blond hair crouching down"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoors in a garden / planting area"
+      },
+      {
+        "key": "weather",
+        "label_en": "Outdoor daytime; looks dry and mild"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The child is bent over the flower bed; plants and a bin are behind/beside them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The child is gardening, tending or planting flowers among the plants"
+      },
+      {
+        "key": "speculation",
+        "label_en": "The child is maybe helping in a community garden or doing gardening as a hobby"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you like gardening? Is it a good free-time activity for children?"
+      }
+    ],
+    "credit": {
+      "author": "Tony Fischer Photography",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/22714323@N06/6278911492"
+    }
+  },
+  {
+    "id": "medien_1",
+    "topic": "medien",
+    "file": "/pictures/medien/medien_1.jpg",
+    "title_en": "Family watching television together on the sofa",
+    "scene_tags": [
+      "family",
+      "living room",
+      "sofa",
+      "TV remote",
+      "children",
+      "smiling"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "two parents and two children sitting close together"
+      },
+      {
+        "key": "setting",
+        "label_en": "cosy living room with bookshelf and framed photo"
+      },
+      {
+        "key": "weather",
+        "label_en": "indoor evening / warm artificial lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "the boy sits between the others; the remote is in his hand"
+      },
+      {
+        "key": "actions",
+        "label_en": "watching TV, holding the remote control, smiling"
+      },
+      {
+        "key": "speculation",
+        "label_en": "they may be choosing a programme to watch together"
+      },
+      {
+        "key": "opinion",
+        "label_en": "do you think watching TV as a family is good quality time?"
+      }
+    ],
+    "credit": {
+      "author": "somebaudy",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/43671133107@N01/15090461410"
+    }
+  },
+  {
+    "id": "medien_2",
+    "topic": "medien",
+    "file": "/pictures/medien/medien_2.jpg",
+    "title_en": "Young children absorbed in watching TV on the couch",
+    "scene_tags": [
+      "children",
+      "couch",
+      "watching TV",
+      "blankets",
+      "living room",
+      "window blinds"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "several young children sitting on a couch"
+      },
+      {
+        "key": "setting",
+        "label_en": "living room with green sofa, curtains and blinds"
+      },
+      {
+        "key": "weather",
+        "label_en": "indoor daytime / soft light through the blinds"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "the children sit on the sofa, wrapped in blankets"
+      },
+      {
+        "key": "actions",
+        "label_en": "staring at the television, looking concentrated"
+      },
+      {
+        "key": "speculation",
+        "label_en": "they may be watching a cartoon or an exciting film"
+      },
+      {
+        "key": "opinion",
+        "label_en": "how much screen time should young children have?"
+      }
+    ],
+    "credit": {
+      "author": "r.nial.bradshaw",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/33227787@N05/12917608104"
+    }
+  },
+  {
+    "id": "medien_3",
+    "topic": "medien",
+    "file": "/pictures/medien/medien_3.jpg",
+    "title_en": "Group of people standing by a window using their smartphones",
+    "scene_tags": [
+      "smartphones",
+      "diverse group",
+      "standing",
+      "window",
+      "indoors",
+      "texting"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "four adults standing side by side"
+      },
+      {
+        "key": "setting",
+        "label_en": "indoors in front of a large window, office-like space"
+      },
+      {
+        "key": "weather",
+        "label_en": "daylight coming through the window behind them"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "they stand next to each other in front of the window"
+      },
+      {
+        "key": "actions",
+        "label_en": "looking at and typing on their smartphones"
+      },
+      {
+        "key": "speculation",
+        "label_en": "they may be on a break, checking messages or social media"
+      },
+      {
+        "key": "opinion",
+        "label_en": "do smartphones make people less social in groups?"
+      }
+    ],
+    "credit": {
+      "author": "Rawpixel Ltd",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/147875007@N03/45789229881"
+    }
+  },
+  {
+    "id": "medien_4",
+    "topic": "medien",
+    "file": "/pictures/medien/medien_4.jpg",
+    "title_en": "Commuters using smartphones on a train platform",
+    "scene_tags": [
+      "smartphones",
+      "train platform",
+      "commuters",
+      "waiting",
+      "station",
+      "outdoors"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "three adults standing on a station platform"
+      },
+      {
+        "key": "setting",
+        "label_en": "a train/metro platform with tracks and signage"
+      },
+      {
+        "key": "weather",
+        "label_en": "daytime, bright outdoor light at the station"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "they stand on the platform, beside the railway tracks"
+      },
+      {
+        "key": "actions",
+        "label_en": "waiting for a train while looking at their phones"
+      },
+      {
+        "key": "speculation",
+        "label_en": "they may be checking train times or reading the news"
+      },
+      {
+        "key": "opinion",
+        "label_en": "is it normal now to spend waiting time on your phone?"
+      }
+    ],
+    "credit": {
+      "author": "Rawpixel Ltd",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/147875007@N03/45789227971"
+    }
+  },
+  {
+    "id": "medien_5",
+    "topic": "medien",
+    "file": "/pictures/medien/medien_5.jpg",
+    "title_en": "Young man working on a laptop at a coding event",
+    "scene_tags": [
+      "laptop",
+      "young man",
+      "typing",
+      "coding",
+      "hackathon",
+      "indoors"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "a young man in a yellow shirt, others nearby"
+      },
+      {
+        "key": "setting",
+        "label_en": "an indoor room with sofas and a wooden floor"
+      },
+      {
+        "key": "weather",
+        "label_en": "indoor lighting, daytime working session"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "the laptop is on his lap; people sit around him"
+      },
+      {
+        "key": "actions",
+        "label_en": "typing on the keyboard, looking at the screen"
+      },
+      {
+        "key": "speculation",
+        "label_en": "he may be programming or working at a hackathon"
+      },
+      {
+        "key": "opinion",
+        "label_en": "how important are computer skills for jobs today?"
+      }
+    ],
+    "credit": {
+      "author": "hackNY",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/61623410@N08/6203301144"
+    }
+  },
+  {
+    "id": "moud_kleeder_1",
+    "topic": "moud_kleeder",
+    "file": "/pictures/moud_kleeder/moud_kleeder_1.jpg",
+    "title_en": "Customer at a clothing and accessories market stall",
+    "scene_tags": [
+      "clothing stall",
+      "scarves",
+      "caps",
+      "vendor",
+      "customer",
+      "shopping bag"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A male stall vendor and a female customer with a handbag"
+      },
+      {
+        "key": "setting",
+        "label_en": "A cramped clothes and accessories stall in an indoor market"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor lighting and warm artificial light in the stall"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Scarves hanging on both sides, caps behind the counter, customer in front"
+      },
+      {
+        "key": "actions",
+        "label_en": "The vendor serves the customer who is browsing/buying"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be choosing a scarf or paying for clothes"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like shopping in small colourful market stalls"
+      }
+    ],
+    "credit": {
+      "author": "objectfox",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/44124372247@N01/742440807"
+    }
+  },
+  {
+    "id": "moud_kleeder_2",
+    "topic": "moud_kleeder",
+    "file": "/pictures/moud_kleeder/moud_kleeder_2.jpg",
+    "title_en": "Woman browsing jeans in a store's women's wear section",
+    "scene_tags": [
+      "clothing store",
+      "jeans rack",
+      "women's wear sign",
+      "price tags",
+      "shopping cart",
+      "hangers"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "An older woman with grey hair shopping for clothes"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a large supermarket clothing department"
+      },
+      {
+        "key": "weather",
+        "label_en": "Bright indoor fluorescent lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Jeans on racks beside and behind her, price signs above, a cart in front"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is browsing through the jeans on hangers"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be looking for her size or comparing prices"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you prefer cheap chain-store clothes or boutiques"
+      }
+    ],
+    "credit": {
+      "author": "Walmart Corporate",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/50128414@N05/5684200729"
+    }
+  },
+  {
+    "id": "moud_kleeder_3",
+    "topic": "moud_kleeder",
+    "file": "/pictures/moud_kleeder/moud_kleeder_3.jpg",
+    "title_en": "Crowded clothing market with many shoppers",
+    "scene_tags": [
+      "clothing market",
+      "crowd",
+      "t-shirts",
+      "stalls",
+      "shoppers",
+      "narrow aisle"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Many shoppers walking through the market, some carrying things"
+      },
+      {
+        "key": "setting",
+        "label_en": "A busy covered street market full of clothing stalls"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime, bright light coming through the roof opening"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Clothes hanging on both sides, people in the central aisle"
+      },
+      {
+        "key": "actions",
+        "label_en": "People stroll, browse and shop for clothes"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It may be a weekend or a busy shopping day"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you enjoy or dislike crowded open-air markets"
+      }
+    ],
+    "credit": {
+      "author": "AMagill",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/85473033@N00/2373518042"
+    }
+  },
+  {
+    "id": "moud_kleeder_4",
+    "topic": "moud_kleeder",
+    "file": "/pictures/moud_kleeder/moud_kleeder_4.jpg",
+    "title_en": "Woman in a bright yellow raincoat and rubber boots",
+    "scene_tags": [
+      "yellow raincoat",
+      "rubber boots",
+      "rain gear",
+      "purple bag",
+      "walking",
+      "outdoors"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman seen from behind in a yellow raincoat, another person seated in the background"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoors under a row of concrete columns / colonnade"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cool, rainy weather (she wears rain gear and boots)"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "She stands between the columns, a bag over her shoulder, boots on her feet"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is standing/walking, possibly talking on the phone"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be sheltering from the rain or waiting for someone"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you find a bright raincoat stylish or practical"
+      }
+    ],
+    "credit": {
+      "author": "zeesenboot",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/51142674@N00/11737465745"
+    }
+  },
+  {
+    "id": "moud_kleeder_5",
+    "topic": "moud_kleeder",
+    "file": "/pictures/moud_kleeder/moud_kleeder_5.jpg",
+    "title_en": "Woman outside a traditional menswear shop",
+    "scene_tags": [
+      "menswear shop",
+      "storefront",
+      "window display",
+      "hats",
+      "handbag",
+      "street"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman in a white outfit with a handbag, and people in the shop doorway"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outside an old-fashioned men's clothing shop on a brick street"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime, dry weather with soft evening light"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "She stands in front of the window, hats and suits displayed behind the glass"
+      },
+      {
+        "key": "actions",
+        "label_en": "She looks at the window display while others enter the shop"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She may be window-shopping or waiting for someone inside"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like classic clothing shops over modern chains"
+      }
+    ],
+    "credit": {
+      "author": "ell brown",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/39415781@N06/6062976998"
+    }
+  },
+  {
+    "id": "sproochen_1",
+    "topic": "sproochen",
+    "file": "/pictures/sproochen/sproochen_1.jpg",
+    "title_en": "Teacher explaining a lesson at the whiteboard in a language class",
+    "scene_tags": [
+      "language classroom",
+      "teacher",
+      "whiteboard",
+      "students",
+      "lesson",
+      "notes"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A male teacher standing and gesturing; a student writing in the foreground"
+      },
+      {
+        "key": "setting",
+        "label_en": "A language classroom with a large whiteboard covered in handwriting"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / indoor artificial lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The teacher stands in front of the whiteboard; students sit at the table"
+      },
+      {
+        "key": "actions",
+        "label_en": "The teacher is talking and pointing; a student is taking notes"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably a language course; the teacher seems to be explaining vocabulary"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you enjoy learning languages in a classroom like this?"
+      }
+    ],
+    "credit": {
+      "author": "Jirka Matousek",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/28415633@N00/8481220337"
+    }
+  },
+  {
+    "id": "sproochen_2",
+    "topic": "sproochen",
+    "file": "/pictures/sproochen/sproochen_2.jpg",
+    "title_en": "Student concentrating while taking notes in class",
+    "scene_tags": [
+      "student",
+      "studying",
+      "taking notes",
+      "pen",
+      "classroom",
+      "concentration"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young woman leaning over her notes, with more students seated in a row behind her"
+      },
+      {
+        "key": "setting",
+        "label_en": "A classroom with desks, papers, a coffee cup and a water bottle"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / bright indoor daylight"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "She sits at the table; the other students are behind her along the desk"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is studying and writing, holding a pen against her head in thought"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She looks tired or deep in thought, maybe during a difficult exercise or test"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you find it hard to concentrate when you study a language?"
+      }
+    ],
+    "credit": {
+      "author": "Jirka Matousek",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/28415633@N00/8482332566"
+    }
+  },
+  {
+    "id": "sproochen_3",
+    "topic": "sproochen",
+    "file": "/pictures/sproochen/sproochen_3.jpg",
+    "title_en": "Adult students taking notes during a language course",
+    "scene_tags": [
+      "language course",
+      "adult learners",
+      "row of students",
+      "taking notes",
+      "teacher",
+      "whiteboard"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A row of adult students writing at a long table, with a teacher at the whiteboard in the background"
+      },
+      {
+        "key": "setting",
+        "label_en": "A bright classroom with white pillars, a whiteboard and a flip chart"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / ceiling lights and daylight indoors"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The students sit along the table; the teacher stands at the front near the board"
+      },
+      {
+        "key": "actions",
+        "label_en": "The students are listening and writing; the teacher is pointing at the board"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It looks like an adult language course, perhaps for foreigners learning a new language"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Would you prefer to learn in a small group like this or one-to-one?"
+      }
+    ],
+    "credit": {
+      "author": "Jirka Matousek",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/28415633@N00/8482316842"
+    }
+  },
+  {
+    "id": "sproochen_4",
+    "topic": "sproochen",
+    "file": "/pictures/sproochen/sproochen_4.jpg",
+    "title_en": "Crowded language class with students reading and writing",
+    "scene_tags": [
+      "language school",
+      "many students",
+      "reading",
+      "writing",
+      "books and papers",
+      "window"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Many adult students of different ages sitting close together with books and papers"
+      },
+      {
+        "key": "setting",
+        "label_en": "A busy classroom with large windows, a clock on the wall and bags on the floor"
+      },
+      {
+        "key": "weather",
+        "label_en": "Daytime / daylight coming through the windows"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Students sit on chairs around the room; bags lie on the floor in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are reading handouts, writing and following the lesson"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It seems to be a full language class, maybe at a private language school"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you think a crowded class helps or distracts you when learning?"
+      }
+    ],
+    "credit": {
+      "author": "Shane Global Language Centres",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/55096670@N03/5192121988"
+    }
+  },
+  {
+    "id": "sproochen_5",
+    "topic": "sproochen",
+    "file": "/pictures/sproochen/sproochen_5.jpg",
+    "title_en": "Teacher using a picture chart to teach vocabulary to children",
+    "scene_tags": [
+      "vocabulary lesson",
+      "teacher and children",
+      "picture chart",
+      "toy animals",
+      "whiteboard",
+      "early learning"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A woman teaching, a young girl and a young boy at a table"
+      },
+      {
+        "key": "setting",
+        "label_en": "A simple classroom with a whiteboard with handwriting and a colourful picture chart on a pink table"
+      },
+      {
+        "key": "weather",
+        "label_en": "Time of day / bright indoor daylight"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The teacher sits between the two children at the table; the chart lies on the table in front of them"
+      },
+      {
+        "key": "actions",
+        "label_en": "The teacher holds up a toy cow; the children look and point as they learn words"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She is probably teaching animal names and vocabulary to small children"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Do you think pictures and objects make it easier to learn new words?"
+      }
+    ],
+    "credit": {
+      "author": "World Bank Photo Collection",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/10816734@N03/4886284832"
+    }
+  },
+  {
+    "id": "summer_wanter_1",
+    "topic": "summer_wanter",
+    "file": "/pictures/summer_wanter/summer_wanter_1.jpg",
+    "title_en": "Group of people walking into the surf on a sunny beach",
+    "scene_tags": [
+      "beach",
+      "sea",
+      "swimwear",
+      "summer",
+      "sunny sky",
+      "people walking"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A mixed group of adults, teenagers and children in swimsuits and shorts"
+      },
+      {
+        "key": "setting",
+        "label_en": "A sandy beach at the edge of the sea in summer"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny with a blue sky and a few white clouds; clearly warm"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the wet sand, at the water's edge, in the waves"
+      },
+      {
+        "key": "actions",
+        "label_en": "Walking towards the water, swimming, carrying a bucket / playing"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably on a family holiday or a hot summer day out"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you enjoy the beach and the sea in summer"
+      }
+    ],
+    "credit": {
+      "author": "Phillip Pessar",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/25955895@N03/5649449794"
+    }
+  },
+  {
+    "id": "summer_wanter_2",
+    "topic": "summer_wanter",
+    "file": "/pictures/summer_wanter/summer_wanter_2.jpg",
+    "title_en": "Busy summer beach with swimmers, umbrellas and a pier",
+    "scene_tags": [
+      "beach",
+      "crowd",
+      "parasols",
+      "swimming",
+      "pier / funfair",
+      "summer"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Many people, families and children, in swimwear on the beach"
+      },
+      {
+        "key": "setting",
+        "label_en": "A wide sandy beach by the sea with a pier and funfair in the background"
+      },
+      {
+        "key": "weather",
+        "label_en": "Bright sunshine, blue sky with light clouds; hot summer weather"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the beach, under the parasols, in the water, in the distance"
+      },
+      {
+        "key": "actions",
+        "label_en": "Swimming, paddling, sunbathing, playing in the sand"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably a weekend or holiday at a popular seaside resort"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like crowded beaches or prefer quieter places"
+      }
+    ],
+    "credit": {
+      "author": "SurFeRGiRL30",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/33143245@N02/15152019556"
+    }
+  },
+  {
+    "id": "summer_wanter_3",
+    "topic": "summer_wanter",
+    "file": "/pictures/summer_wanter/summer_wanter_3.jpg",
+    "title_en": "People bathing on a beach under a dramatic stormy summer sky",
+    "scene_tags": [
+      "beach",
+      "turquoise sea",
+      "stormy clouds",
+      "bathers",
+      "coast",
+      "summer"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A group of bathers standing and swimming in the shallow water"
+      },
+      {
+        "key": "setting",
+        "label_en": "A turquoise bay with a sandy shore and rocky cliff on the coast"
+      },
+      {
+        "key": "weather",
+        "label_en": "Warm but with heavy dark storm clouds and rain gathering over the sea"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "In the water, on the sand, near the rocks, under the clouds"
+      },
+      {
+        "key": "actions",
+        "label_en": "Swimming, wading and standing together as the weather changes"
+      },
+      {
+        "key": "speculation",
+        "label_en": "A storm may be coming, so they might soon have to leave the water"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you would stay or leave the beach when the sky looks like this"
+      }
+    ],
+    "credit": {
+      "author": "KrysiaB",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/9239422@N03/6943140811"
+    }
+  },
+  {
+    "id": "summer_wanter_4",
+    "topic": "summer_wanter",
+    "file": "/pictures/summer_wanter/summer_wanter_4.jpg",
+    "title_en": "Three men sitting on a sofa out in the snow on a winter day",
+    "scene_tags": [
+      "snow",
+      "winter coats",
+      "sofa outdoors",
+      "park",
+      "sledding",
+      "men"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Three men in winter jackets, hats and gloves sitting side by side"
+      },
+      {
+        "key": "setting",
+        "label_en": "A snowy park on a hillside, with people sledding in the background"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cold, grey winter day with everything covered in snow"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the sofa, in the snow, on the hill, behind them in the distance"
+      },
+      {
+        "key": "actions",
+        "label_en": "Sitting and laughing together while others sled down the slope"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They are probably friends enjoying a fun, unusual day in the snow"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like spending time outdoors in cold, snowy weather"
+      }
+    ],
+    "credit": {
+      "author": "Wonderlane",
+      "license": "CC0 1.0",
+      "source": "https://www.flickr.com/photos/71401718@N00/6723290675"
+    }
+  },
+  {
+    "id": "summer_wanter_5",
+    "topic": "summer_wanter",
+    "file": "/pictures/summer_wanter/summer_wanter_5.jpg",
+    "title_en": "Woman in a warm coat sitting on a snowy bench in winter",
+    "scene_tags": [
+      "winter",
+      "snow",
+      "woolly hat",
+      "scarf",
+      "bench",
+      "woman"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young woman wearing a thick coat, green woolly hat, scarf and gloves"
+      },
+      {
+        "key": "setting",
+        "label_en": "An outdoor wooden bench beside a snow-covered field or park"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cold and sunny winter day with bright snow all around"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the bench, in the snow, next to her bag, behind her on the field"
+      },
+      {
+        "key": "actions",
+        "label_en": "Sitting, holding a drink and looking down, taking a break"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She is probably resting outside in the cold, maybe waiting for someone"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you enjoy sitting outside in winter or prefer to stay warm indoors"
+      }
+    ],
+    "credit": {
+      "author": "Extra Zebra",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/23438569@N02/7934470828"
+    }
+  },
+  {
+    "id": "kaddoen_1",
+    "topic": "kaddoen",
+    "file": "/pictures/kaddoen/kaddoen_1.jpg",
+    "title_en": "Boy surrounded by opened birthday presents on the floor",
+    "scene_tags": [
+      "birthday",
+      "child",
+      "opened gifts",
+      "wrapping paper",
+      "toys",
+      "living room floor"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A young boy sitting on the floor"
+      },
+      {
+        "key": "setting",
+        "label_en": "A living room after a birthday, gifts and torn wrapping paper everywhere"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor daytime light from a nearby window"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The boy is in the middle of the presents; a green balloon and boxes are around and behind him"
+      },
+      {
+        "key": "actions",
+        "label_en": "He has unwrapped his gifts and is holding a book/toy"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably his birthday and he just received many presents"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether the child looks happy or overwhelmed and what you think of so many gifts"
+      }
+    ],
+    "credit": {
+      "author": "Urban Hippie Science",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/79891443@N00/2161322296"
+    }
+  },
+  {
+    "id": "kaddoen_2",
+    "topic": "kaddoen",
+    "file": "/pictures/kaddoen/kaddoen_2.jpg",
+    "title_en": "Smiling elderly woman holding a wrapped Christmas gift",
+    "scene_tags": [
+      "elderly woman",
+      "wrapped present",
+      "Christmas",
+      "indoors",
+      "smiling",
+      "armchair"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "An older woman with grey hair and glasses, smiling"
+      },
+      {
+        "key": "setting",
+        "label_en": "Sitting in a chair at home, a festive room with a fireplace in the background"
+      },
+      {
+        "key": "weather",
+        "label_en": "Warm indoor lighting, daytime"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The gift is on her lap; she is seated in front of a window"
+      },
+      {
+        "key": "actions",
+        "label_en": "She is holding/about to open a gift wrapped in holly paper"
+      },
+      {
+        "key": "speculation",
+        "label_en": "She has probably just been given a Christmas present by family"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Describe her mood and whether giving gifts to grandparents matters to you"
+      }
+    ],
+    "credit": {
+      "author": "Todd Kulesza",
+      "license": "CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/10198809@N08/3168276688"
+    }
+  },
+  {
+    "id": "kaddoen_3",
+    "topic": "kaddoen",
+    "file": "/pictures/kaddoen/kaddoen_3.jpg",
+    "title_en": "Children gathered around a new toy car gift",
+    "scene_tags": [
+      "children",
+      "group",
+      "toy car",
+      "gift",
+      "black and white",
+      "huddle"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A group of about eight children crowded together"
+      },
+      {
+        "key": "setting",
+        "label_en": "Indoors, an older black-and-white photo, looks like a children's party"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor lighting; black-and-white so hard to tell time of day"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The children are gathered around and leaning over the toy; one boy holds it at the front"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are all looking at a small toy car someone has just received"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably a birthday and the toy is a new present everyone wants to see"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say what you think the gift is and whether you liked such toys as a child"
+      }
+    ],
+    "credit": {
+      "author": "theirhistory",
+      "license": "CC BY-NC-SA 2.0",
+      "source": "https://www.flickr.com/photos/22326055@N06/2616852524"
+    }
+  },
+  {
+    "id": "kaddoen_4",
+    "topic": "kaddoen",
+    "file": "/pictures/kaddoen/kaddoen_4.jpg",
+    "title_en": "Friends at a party table opening a gift box",
+    "scene_tags": [
+      "party",
+      "friends",
+      "gift box",
+      "table with food",
+      "indoors",
+      "celebration"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several adults gathered closely around a table"
+      },
+      {
+        "key": "setting",
+        "label_en": "A small room at home, a casual party with food and drinks on the table"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor evening light, artificial lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "A man stands behind the table; a gift box and snacks are on the table in front of the guests"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are chatting and one person is opening or handling a present"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It is probably a birthday or housewarming where someone brought a gift"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Describe the atmosphere and say whether you enjoy bringing gifts to parties"
+      }
+    ],
+    "credit": {
+      "author": "Claire CJS",
+      "license": "CC BY-NC-SA 2.0",
+      "source": "https://www.flickr.com/photos/31355686@N00/5283593998"
+    }
+  },
+  {
+    "id": "kaddoen_5",
+    "topic": "kaddoen",
+    "file": "/pictures/kaddoen/kaddoen_5.jpg",
+    "title_en": "Man posing with a person dressed as Santa Claus",
+    "scene_tags": [
+      "Santa Claus",
+      "man",
+      "Christmas",
+      "indoors",
+      "costume",
+      "smiling"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A smiling man and a person dressed as Santa Claus in a red suit"
+      },
+      {
+        "key": "setting",
+        "label_en": "Indoors at home during the Christmas season"
+      },
+      {
+        "key": "weather",
+        "label_en": "Warm indoor lighting, daytime"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "The man stands next to Santa with an arm around him and points at him"
+      },
+      {
+        "key": "actions",
+        "label_en": "They are posing together; the man is pointing playfully at Santa"
+      },
+      {
+        "key": "speculation",
+        "label_en": "Santa has probably come to bring or hand out Christmas presents"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Say whether the Santa tradition of giving gifts appeals to you"
+      }
+    ],
+    "credit": {
+      "author": "Viewminder",
+      "license": "CC BY-NC-ND 2.0",
+      "source": "https://www.flickr.com/photos/27869077@N05/6567116713"
+    }
+  },
+  {
+    "id": "sozial_kontakter_1",
+    "topic": "sozial_kontakter",
+    "file": "/pictures/sozial_kontakter/sozial_kontakter_1.jpg",
+    "title_en": "Friends chatting at an outdoor street cafe",
+    "scene_tags": [
+      "outdoor cafe",
+      "old town street",
+      "young women sitting",
+      "woman standing",
+      "shops",
+      "summer"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Several young women sitting together and one woman standing with a handbag, others at tables behind"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoor terrace of a cafe on a cobbled old-town shopping street"
+      },
+      {
+        "key": "weather",
+        "label_en": "Sunny summer day, bright daylight, short sleeves"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "In front of the shops, on the bench, next to the railing, at the cafe tables"
+      },
+      {
+        "key": "actions",
+        "label_en": "Talking, smiling, sitting and chatting, one woman standing and greeting the others"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be friends meeting up in town for coffee on a day off"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you enjoy meeting friends in a busy cafe like this"
+      }
+    ],
+    "credit": {
+      "author": "Gareth1953 All Right Now",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/40837632@N05/5244570078"
+    }
+  },
+  {
+    "id": "sozial_kontakter_2",
+    "topic": "sozial_kontakter",
+    "file": "/pictures/sozial_kontakter/sozial_kontakter_2.jpg",
+    "title_en": "Two friends talking over coffee at a cafe table",
+    "scene_tags": [
+      "two women",
+      "coffee",
+      "outdoor cafe table",
+      "conversation",
+      "drinks",
+      "park terrace"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Two women sitting opposite each other at a small table, others in the background"
+      },
+      {
+        "key": "setting",
+        "label_en": "Outdoor cafe terrace, possibly in a park, with green chairs and tables"
+      },
+      {
+        "key": "weather",
+        "label_en": "Warm sunny day, light summer clothing, shade from above"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "At the table, across from each other, on the table the cups and a water bottle"
+      },
+      {
+        "key": "actions",
+        "label_en": "Talking, laughing, drinking coffee, leaning in to listen"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They could be close friends catching up or studying together over a drink"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether a quiet coffee chat is your favourite way to see friends"
+      }
+    ],
+    "credit": {
+      "author": "Sarah Ross photography",
+      "license": "CC BY-NC 2.0",
+      "source": "https://www.flickr.com/photos/23680544@N07/5255520223"
+    }
+  },
+  {
+    "id": "sozial_kontakter_3",
+    "topic": "sozial_kontakter",
+    "title_en": "Group of women out together at a bar",
+    "file": "/pictures/sozial_kontakter/sozial_kontakter_3.jpg",
+    "scene_tags": [
+      "group of women",
+      "night out",
+      "bar",
+      "smiling",
+      "friends",
+      "celebration"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "Five women of different ages posing close together, arms around each other"
+      },
+      {
+        "key": "setting",
+        "label_en": "Inside a bar or restaurant in the evening"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoor evening, warm artificial lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "Behind the table, next to one another, in a cosy corner of the bar"
+      },
+      {
+        "key": "actions",
+        "label_en": "Smiling, hugging, posing together for a photo, enjoying a night out"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be friends or family celebrating a birthday or a get-together"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you like big group nights out like this one"
+      }
+    ],
+    "credit": {
+      "author": "rkramer62",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/26503922@N08/6281459192"
+    }
+  },
+  {
+    "id": "sozial_kontakter_4",
+    "topic": "sozial_kontakter",
+    "file": "/pictures/sozial_kontakter/sozial_kontakter_4.jpg",
+    "title_en": "Large family gathering in a living room",
+    "scene_tags": [
+      "family gathering",
+      "living room",
+      "large group",
+      "guests",
+      "home",
+      "food on table"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "A large group of adults and a small child gathered together, some standing and some sitting"
+      },
+      {
+        "key": "setting",
+        "label_en": "A home living room with curtains, a chandelier and snacks laid out on a low table"
+      },
+      {
+        "key": "weather",
+        "label_en": "Indoors in the evening, warm ceiling lighting"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "In the living room, behind the sofa, around the table, next to each other"
+      },
+      {
+        "key": "actions",
+        "label_en": "Posing together, smiling, sitting and standing close, hosting guests at home"
+      },
+      {
+        "key": "speculation",
+        "label_en": "It could be a family reunion or a celebration with relatives and friends"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether you enjoy hosting or visiting large family gatherings"
+      }
+    ],
+    "credit": {
+      "author": "Hamed Saber",
+      "license": "CC BY 2.0",
+      "source": "https://www.flickr.com/photos/44124425616@N01/363297882"
+    }
+  },
+  {
+    "id": "sozial_kontakter_5",
+    "topic": "sozial_kontakter",
+    "file": "/pictures/sozial_kontakter/sozial_kontakter_5.jpg",
+    "title_en": "Helping an elderly man walk along a city street",
+    "scene_tags": [
+      "elderly man",
+      "helping",
+      "city street",
+      "walking together",
+      "traffic",
+      "winter coats"
+    ],
+    "expected_points": [
+      {
+        "key": "people",
+        "label_en": "An older man being supported by a younger man and woman, another woman walking beside them"
+      },
+      {
+        "key": "setting",
+        "label_en": "A busy city pavement with cars, buses and a taxi on the road"
+      },
+      {
+        "key": "weather",
+        "label_en": "Cold day, everyone in coats and jackets, overcast light"
+      },
+      {
+        "key": "place_prepositions",
+        "label_en": "On the pavement, next to the road, arm in arm, in front of the traffic"
+      },
+      {
+        "key": "actions",
+        "label_en": "Walking together, holding the old man's arm, helping him, laughing and talking"
+      },
+      {
+        "key": "speculation",
+        "label_en": "They may be family or carers helping an elderly relative on a walk in town"
+      },
+      {
+        "key": "opinion",
+        "label_en": "Whether helping older neighbours and relatives is important to you"
+      }
+    ],
+    "credit": {
+      "author": "Ed Yourdon",
+      "license": "CC BY-NC-SA 2.0",
+      "source": "https://www.flickr.com/photos/72098626@N00/3386629036"
+    }
+  }
+]

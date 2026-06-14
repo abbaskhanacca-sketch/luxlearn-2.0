@@ -1,0 +1,19 @@
+[
+  { "id": "first_lesson", "name": "First Steps", "desc": "Complete your first lesson", "icon": "footprints" },
+  { "id": "lessons_5", "name": "Getting Warmed Up", "desc": "Complete 5 lessons", "icon": "footprints" },
+  { "id": "lessons_25", "name": "Dedicated Learner", "desc": "Complete 25 lessons", "icon": "footprints" },
+  { "id": "streak_3", "name": "Getting Started", "desc": "Reach a 3-day streak", "icon": "flame" },
+  { "id": "streak_7", "name": "On Fire!", "desc": "Reach a 7-day streak", "icon": "flame" },
+  { "id": "streak_30", "name": "Unstoppable", "desc": "Reach a 30-day streak", "icon": "flame" },
+  { "id": "streak_100", "name": "Legendary", "desc": "Reach a 100-day streak", "icon": "flame" },
+  { "id": "words_25", "name": "Word Learner", "desc": "Master 25 words", "icon": "book" },
+  { "id": "words_50", "name": "Word Collector", "desc": "Master 50 words", "icon": "book" },
+  { "id": "words_100", "name": "Vocabulary Builder", "desc": "Master 100 words", "icon": "book" },
+  { "id": "words_250", "name": "Linguist", "desc": "Master 250 words", "icon": "book" },
+  { "id": "perfect_1", "name": "Perfectionist", "desc": "Complete a lesson with no mistakes", "icon": "star" },
+  { "id": "perfect_5", "name": "Sharp Mind", "desc": "Complete 5 perfect lessons", "icon": "star" },
+  { "id": "perfect_10", "name": "Flawless", "desc": "Complete 10 perfect lessons", "icon": "star" },
+  { "id": "xp_500", "name": "XP Hunter", "desc": "Earn 500 XP total", "icon": "trophy" },
+  { "id": "xp_2000", "name": "XP Champion", "desc": "Earn 2000 XP total", "icon": "trophy" },
+  { "id": "xp_5000", "name": "XP Legend", "desc": "Earn 5000 XP total", "icon": "trophy" }
+]

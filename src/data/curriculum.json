@@ -1,0 +1,264 @@
+{
+  "skills": [
+    {
+      "id": "greetings-basics",
+      "name": "Greetings Basics",
+      "chapter": 1,
+      "icon": "wave",
+      "color": "#58CC02",
+      "description": "Essential greetings and polite phrases",
+      "lessons": [
+        { "id": "greetings-basics-L1", "vocabIds": [1, 2, 3, 4, 5, 6, 7, 8] },
+        { "id": "greetings-basics-L2", "vocabIds": [9, 10, 11, 12, 13, 14, 15, 16] },
+        { "id": "greetings-basics-L3", "vocabIds": [17, 18, 19, 20, 21, 22, 23, 24] }
+      ],
+      "tips": "Moien is the most common greeting in Luxembourgish, used throughout the day. Äddi is used to say goodbye. When meeting someone formally, use Wéi geet et Iech? (How are you?)."
+    },
+    {
+      "id": "greetings-phrases",
+      "name": "Basic Phrases",
+      "chapter": 1,
+      "icon": "speech",
+      "color": "#58CC02",
+      "description": "Common everyday expressions",
+      "lessons": [
+        { "id": "greetings-phrases-L1", "vocabIds": [25, 26, 27, 28, 29, 30, 31, 32] },
+        { "id": "greetings-phrases-L2", "vocabIds": [33, 34, 35, 36, 37, 38, 39, 40] },
+        { "id": "greetings-phrases-L3", "vocabIds": [41, 42, 43, 44, 45, 46, 47, 48] },
+        { "id": "greetings-phrases-L4", "vocabIds": [49, 50, 51, 52, 53, 54, 55, 56, 57] }
+      ],
+      "tips": "Wann ech gelift means please and Merci means thank you. These are essential politeness words used in daily conversations."
+    },
+    {
+      "id": "countries-family",
+      "name": "Countries & Family",
+      "chapter": 2,
+      "icon": "globe",
+      "color": "#CE82FF",
+      "description": "Countries, nationalities, and family members",
+      "lessons": [
+        { "id": "countries-family-L1", "vocabIds": [58, 59, 60, 61, 62, 63, 64, 65] },
+        { "id": "countries-family-L2", "vocabIds": [66, 67, 68, 69, 70, 71, 72, 73] },
+        { "id": "countries-family-L3", "vocabIds": [74, 75, 76, 77, 78, 79, 80, 81] },
+        { "id": "countries-family-L4", "vocabIds": [82, 83, 84, 85, 86, 87, 88, 89] }
+      ],
+      "tips": "Family terms in Luxembourgish: Mamm (mother), Papp (father), Brudder (brother), Schwëster (sister). Country names often end in -land."
+    },
+    {
+      "id": "languages-intro",
+      "name": "Languages & Introductions",
+      "chapter": 2,
+      "icon": "speech",
+      "color": "#CE82FF",
+      "description": "Languages and introducing yourself",
+      "lessons": [
+        { "id": "languages-intro-L1", "vocabIds": [90, 91, 92, 93, 94, 95, 96, 97] },
+        { "id": "languages-intro-L2", "vocabIds": [98, 99, 100, 101, 102, 103, 104, 105] },
+        { "id": "languages-intro-L3", "vocabIds": [106, 107, 108, 109, 110, 111, 112, 113] },
+        { "id": "languages-intro-L4", "vocabIds": [114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135] }
+      ],
+      "tips": "Luxembourg is trilingual: Lëtzebuergesch, Franséisch (French), and Däitsch (German). Ech schwätzen Lëtzebuergesch means I speak Luxembourgish."
+    },
+    {
+      "id": "numbers-basics",
+      "name": "Numbers & Counting",
+      "chapter": 3,
+      "icon": "hash",
+      "color": "#00CD9C",
+      "description": "Essential numbers and counting",
+      "lessons": [
+        { "id": "numbers-basics-L1", "vocabIds": [136, 137, 138, 139, 140, 141, 142, 143] },
+        { "id": "numbers-basics-L2", "vocabIds": [144, 145, 146, 147, 148, 149, 150, 151] },
+        { "id": "numbers-basics-L3", "vocabIds": [152, 153, 154, 155, 156, 157, 158, 159] }
+      ],
+      "tips": "Luxembourgish numbers follow Germanic patterns. Eent (1), Zwee (2), Dräi (3). Higher numbers combine like German: 21 = eenanzwanzeg."
+    },
+    {
+      "id": "shopping-days",
+      "name": "Shopping & Days",
+      "chapter": 3,
+      "icon": "shop",
+      "color": "#00CD9C",
+      "description": "Shopping vocabulary and days of the week",
+      "lessons": [
+        { "id": "shopping-days-L1", "vocabIds": [160, 161, 162, 163, 164, 165, 166, 167] },
+        { "id": "shopping-days-L2", "vocabIds": [168, 169, 170, 171, 172, 173, 174, 175] },
+        { "id": "shopping-days-L3", "vocabIds": [176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196] }
+      ],
+      "tips": "Days of the week: Méindeg (Monday), Dënschdeg (Tuesday), Mëttwoch (Wednesday), Donneschdeg (Thursday), Freideg (Friday), Samschdeg (Saturday), Sonndeg (Sunday)."
+    },
+    {
+      "id": "months-time",
+      "name": "Months & Time",
+      "chapter": 4,
+      "icon": "calendar",
+      "color": "#FF9600",
+      "description": "Months, telling time, and temporal expressions",
+      "lessons": [
+        { "id": "months-time-L1", "vocabIds": [197, 198, 199, 200, 201, 202, 203, 204] },
+        { "id": "months-time-L2", "vocabIds": [205, 206, 207, 208, 209, 210, 211, 212] },
+        { "id": "months-time-L3", "vocabIds": [213, 214, 215, 216, 217, 218, 219, 220] },
+        { "id": "months-time-L4", "vocabIds": [221, 222, 223, 224, 225, 226, 227, 228] }
+      ],
+      "tips": "Months in Luxembourgish: Januar, Februar, Mäerz, Abrëll, Mee, Juni, Juli, August, September, Oktober, November, Dezember."
+    },
+    {
+      "id": "age-time",
+      "name": "Age & Time Expressions",
+      "chapter": 4,
+      "icon": "clock",
+      "color": "#FF9600",
+      "description": "Discussing age, dates, and time",
+      "lessons": [
+        { "id": "age-time-L1", "vocabIds": [229, 230, 231, 232, 233, 234, 235, 236] },
+        { "id": "age-time-L2", "vocabIds": [237, 238, 239, 240, 241, 242, 243, 244] },
+        { "id": "age-time-L3", "vocabIds": [245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269] }
+      ],
+      "tips": "To ask someone's age: Wéi al sidd Dir? (formal) or Wéi al bass du? (informal). Ech sinn ... Joer al = I am ... years old."
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "chapter": 5,
+      "icon": "cloud",
+      "color": "#FF4B4B",
+      "description": "Weather vocabulary and descriptions",
+      "lessons": [
+        { "id": "weather-L1", "vocabIds": [270, 271, 272, 273, 274, 275, 276, 277] },
+        { "id": "weather-L2", "vocabIds": [278, 279, 280, 281, 282, 283, 284, 285] },
+        { "id": "weather-L3", "vocabIds": [286, 287, 288, 289, 290, 291, 292, 293] }
+      ],
+      "tips": "D'Wieder ass schéin = The weather is nice. Et reent = It's raining. Et schneit = It's snowing."
+    },
+    {
+      "id": "professions",
+      "name": "Professions",
+      "chapter": 5,
+      "icon": "briefcase",
+      "color": "#FF4B4B",
+      "description": "Jobs and professional vocabulary",
+      "lessons": [
+        { "id": "professions-L1", "vocabIds": [294, 295, 296, 297, 298, 299, 300, 301] },
+        { "id": "professions-L2", "vocabIds": [302, 303, 304, 305, 306, 307, 308, 309] },
+        { "id": "professions-L3", "vocabIds": [310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346] }
+      ],
+      "tips": "To say your profession: Ech sinn... (I am a...). Example: Ech sinn Dokter (I am a doctor). Ech sinn Enseignant (I am a teacher)."
+    },
+    {
+      "id": "transport",
+      "name": "Transportation",
+      "chapter": 6,
+      "icon": "bus",
+      "color": "#1CB0F6",
+      "description": "Getting around and transportation",
+      "lessons": [
+        { "id": "transport-L1", "vocabIds": [347, 348, 349, 350, 351, 352, 353, 354] },
+        { "id": "transport-L2", "vocabIds": [355, 356, 357, 358, 359, 360, 361, 362] },
+        { "id": "transport-L3", "vocabIds": [363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382] }
+      ],
+      "tips": "Luxembourg has free public transportation! Bus (Bus), Zuch (train), Auto (car). Ech fueren mat dem Bus = I go by bus."
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies & Frequency",
+      "chapter": 7,
+      "icon": "music",
+      "color": "#FF86D0",
+      "description": "Hobbies, activities, and how often",
+      "lessons": [
+        { "id": "hobbies-L1", "vocabIds": [383, 384, 385, 386, 387, 388, 389, 390] },
+        { "id": "hobbies-L2", "vocabIds": [391, 392, 393, 394, 395, 396, 397, 398] },
+        { "id": "hobbies-L3", "vocabIds": [399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425] }
+      ],
+      "tips": "To talk about hobbies: Ech spillen gär Fussball (I like playing football). Ech liesen gär (I like reading). Gär = gladly/like to."
+    },
+    {
+      "id": "food-drinks",
+      "name": "Food & Drinks",
+      "chapter": 8,
+      "icon": "utensils",
+      "color": "#FFC800",
+      "description": "Food, drinks, and dining vocabulary",
+      "lessons": [
+        { "id": "food-drinks-L1", "vocabIds": [426, 427, 428, 429, 430, 431, 432, 433] },
+        { "id": "food-drinks-L2", "vocabIds": [434, 435, 436, 437, 438, 439, 440, 441] },
+        { "id": "food-drinks-L3", "vocabIds": [442, 443, 444, 445, 446, 447, 448, 449] },
+        { "id": "food-drinks-L4", "vocabIds": [450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475] }
+      ],
+      "tips": "Luxembourg is known for Judd mat Gaardebounen (smoked pork with broad beans). Ech hätt gär... = I would like... Eng Taass Kaffi = A cup of coffee."
+    },
+    {
+      "id": "grammar-essentials",
+      "name": "Grammar Essentials",
+      "track": "grammar",
+      "chapter": 9,
+      "icon": "lightbulb",
+      "color": "#CE82FF",
+      "description": "Core rules that make your sentences correct",
+      "lessons": [
+        { "id": "grammar-essentials-n-rule", "kind": "grammar", "grammarId": "n-rule" },
+        { "id": "grammar-essentials-adjective-agreement", "kind": "grammar", "grammarId": "adjective-agreement" }
+      ],
+      "tips": "Two rules unlock most of Luxembourgish: the Eifeler Regel (the n-rule, where final -n drops before certain sounds) and adjective agreement (endings change with the noun's gender and case)."
+    },
+    {
+      "id": "exam-everyday-life",
+      "name": "Everyday Life",
+      "track": "exam",
+      "chapter": 10,
+      "icon": "people",
+      "color": "#1CB0F6",
+      "description": "Work, family, home and social life — the core exam themes",
+      "lessons": [
+        { "id": "exam-everyday-life-meng_aarbecht", "kind": "exam_topic", "topicId": "meng_aarbecht" },
+        { "id": "exam-everyday-life-meng_famill", "kind": "exam_topic", "topicId": "meng_famill" },
+        { "id": "exam-everyday-life-wunnen", "kind": "exam_topic", "topicId": "wunnen" },
+        { "id": "exam-everyday-life-stot_akafen", "kind": "exam_topic", "topicId": "stot_akafen" },
+        { "id": "exam-everyday-life-sozial_kontakter", "kind": "exam_topic", "topicId": "sozial_kontakter" }
+      ]
+    },
+    {
+      "id": "exam-leisure",
+      "name": "Leisure & Free Time",
+      "track": "exam",
+      "chapter": 11,
+      "icon": "music",
+      "color": "#1CB0F6",
+      "description": "Hobbies, sport, travel and media",
+      "lessons": [
+        { "id": "exam-leisure-hobbyen", "kind": "exam_topic", "topicId": "hobbyen" },
+        { "id": "exam-leisure-sport", "kind": "exam_topic", "topicId": "sport" },
+        { "id": "exam-leisure-reesen", "kind": "exam_topic", "topicId": "reesen" },
+        { "id": "exam-leisure-medien", "kind": "exam_topic", "topicId": "medien" }
+      ]
+    },
+    {
+      "id": "exam-health-style",
+      "name": "Health & Style",
+      "track": "exam",
+      "chapter": 12,
+      "icon": "shop",
+      "color": "#1CB0F6",
+      "description": "Healthy living, fashion and giving gifts",
+      "lessons": [
+        { "id": "exam-health-style-gesondheet", "kind": "exam_topic", "topicId": "gesondheet" },
+        { "id": "exam-health-style-moud_kleeder", "kind": "exam_topic", "topicId": "moud_kleeder" },
+        { "id": "exam-health-style-kaddoen", "kind": "exam_topic", "topicId": "kaddoen" }
+      ]
+    },
+    {
+      "id": "exam-around-town",
+      "name": "Seasons & Getting Around",
+      "track": "exam",
+      "chapter": 13,
+      "icon": "bus",
+      "color": "#1CB0F6",
+      "description": "Seasons, transport and languages",
+      "lessons": [
+        { "id": "exam-around-town-summer_wanter", "kind": "exam_topic", "topicId": "summer_wanter" },
+        { "id": "exam-around-town-transportmettelen", "kind": "exam_topic", "topicId": "transportmettelen" },
+        { "id": "exam-around-town-sproochen", "kind": "exam_topic", "topicId": "sproochen" }
+      ]
+    }
+  ]
+}

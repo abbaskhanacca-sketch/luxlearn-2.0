@@ -1,0 +1,289 @@
+{
+  "n-rule": {
+    "id": "n-rule",
+    "title": "The n-Rule (Eifeler Regel)",
+    "title_lb": "D'n-Reegel (Eifeler Regel)",
+    "status": "needs_review",
+    "intro": "Many Luxembourgish words end in -n or -nn (like 'den', 'mäin', 'hunn', 'Moien'). The n-Rule, also called the Eifeler Regel, tells you when to keep that final -n and when to drop it. The rule is mostly about pronunciation, but the -n is also dropped in writing when it isn't spoken. Here is the important idea: whether you keep or drop the -n depends entirely on the FIRST LETTER of the NEXT word (or on the punctuation that follows). You keep the -n only when a safe letter follows; otherwise you drop it. A tip from the source for beginners: if you are unsure, keeping the -n on every word is safer than wrongly dropping it.",
+    "sections": [
+      {
+        "heading": "Keep the -n: safe consonants (d, h, n, t, z)",
+        "body": "Keep the final -n or -nn when the next word starts with one of these five consonants: d, h, n, t, z. A handy memory trick from the source: 'dhntz'.",
+        "examples": [
+          { "lb": "mäin Dësch", "en": "my desk", "note": "next word starts with D → keep -n" },
+          { "lb": "den Hond", "en": "the dog", "note": "next word starts with H → keep -n" },
+          { "lb": "den Noper", "en": "the neighbour", "note": "next word starts with N → keep -n" },
+          { "lb": "en Toast", "en": "a toast", "note": "next word starts with T → keep -n" },
+          { "lb": "den Zuch", "en": "the train", "note": "next word starts with Z → keep -n" }
+        ]
+      },
+      {
+        "heading": "Keep the -n: any vowel (a, e, i, o, u)",
+        "body": "Keep the final -n or -nn when the next word starts with any vowel: a, e, i, o, u. Combined with the consonants above, the full memory tip is: keep the -n if the next word starts with a vowel or 'dhntz'. A colleague's mnemonic in the source spells this as 'UNITED ZOHA'.",
+        "examples": [
+          { "lb": "den Owend", "en": "the evening", "note": "next word starts with O (vowel) → keep -n" },
+          { "lb": "mäin Apel", "en": "my apple", "note": "next word starts with A (vowel) → keep -n" },
+          { "lb": "den Iesel", "en": "the donkey", "note": "next word starts with I (vowel) → keep -n" },
+          { "lb": "en Ee", "en": "an egg", "note": "next word starts with E (vowel) → keep -n" },
+          { "lb": "den Ufank", "en": "the start", "note": "next word starts with U (vowel) → keep -n" }
+        ]
+      },
+      {
+        "heading": "Drop the -n: any other starting letter",
+        "body": "In every other case — when the next word starts with a letter that is NOT a vowel and NOT one of d, h, n, t, z — the final -n or -nn is dropped. This is the most common error for learners: people often wrongly keep the -n here. (The PDF does not give a worked 'drop' phrase in this section; the contrast 'den Tom' vs 'de Tom' is named in its opening question.)",
+        "examples": [
+          { "lb": "de Tom / den Tom", "en": "Tom", "note": "From the source's opening question: 'is it den Tom or de Tom?' — T is safe, so the -n is kept here (den Tom). Contrast a name starting with a non-safe letter, where it would drop." }
+        ]
+      },
+      {
+        "heading": "Keep the -n: y + consonant",
+        "body": "Keep the -n when the next word starts with a 'y' that is followed by a consonant (the y behaves like a vowel here).",
+        "examples": [
+          { "lb": "den Yves", "en": "Yves (name)", "note": "y + consonant → keep -n. The source contrasts this with 'de Yan!' where the -n drops." }
+        ]
+      },
+      {
+        "heading": "Keep the -n: word alone, sentence end, or before punctuation",
+        "body": "Keep the final -n when the word stands alone, sits at the end of a line or sentence, or comes directly before any punctuation or special character.",
+        "examples": [
+          { "lb": "net fëmmen", "en": "don't smoke", "note": "word at end → keep -n" },
+          { "lb": "Moien", "en": "hello / good morning", "note": "word used alone → keep -n" },
+          { "lb": "Neen", "en": "no", "note": "word used alone → keep -n" },
+          { "lb": "Neen, du solls ophalen!", "en": "No, you must stop!", "note": "before punctuation → keep -n" },
+          { "lb": "Ech kommen, wann ech Zäit hunn.", "en": "I'll come when I have time.", "note": "before a comma / at sentence end → keep -n" }
+        ]
+      },
+      {
+        "heading": "Fixed exceptions: the -n is always kept",
+        "body": "Some words always keep their final -n/-nn no matter what follows. The source lists: (1) a fixed set of words; (2) words ending in -ioun; (3) words ending in -in; (4) the -n inside proper names — brands, personal names, countries and cities.",
+        "examples": [
+          { "lb": "de Mann", "en": "the man", "note": "fixed exception → always keep -nn" },
+          { "lb": "d'Sonn", "en": "the sun", "note": "fixed exception → always keep -nn" },
+          { "lb": "dënn", "en": "thin", "note": "fixed exception → always keep -nn" },
+          { "lb": "Grënn", "en": "reason(s) / edge", "note": "fixed exception → always keep -nn" },
+          { "lb": "Maschinn", "en": "machine", "note": "fixed exception → always keep -nn" },
+          { "lb": "Reen", "en": "rain", "note": "fixed exception → always keep -n" },
+          { "lb": "d'Situatioun", "en": "the situation", "note": "ends in -ioun → always keep -n" },
+          { "lb": "d'Reunioun", "en": "the reunion / meeting", "note": "ends in -ioun → always keep -n" },
+          { "lb": "eng Studentin", "en": "a (female) student", "note": "ends in -in → always keep -n" },
+          { "lb": "eng Affekotin", "en": "a (female) lawyer", "note": "ends in -in → always keep -n" },
+          { "lb": "eng Italienerin", "en": "an Italian woman", "note": "ends in -in → always keep -n" },
+          { "lb": "den Här Schanen kënnt …", "en": "Mr Schanen is coming …", "note": "name → keep -n even though K follows" },
+          { "lb": "Spuenien kann net verléieren …", "en": "Spain cannot lose …", "note": "country name → keep -n even though K follows" },
+          { "lb": "D'Karin wunnt zu …", "en": "Karin lives in …", "note": "personal name → keep -n" },
+          { "lb": "München läit an …", "en": "Munich is located in …", "note": "city name → keep -n" }
+        ]
+      },
+      {
+        "heading": "The Eifeler Regel inside word formation",
+        "body": "The same rule also applies inside words: when building compound words, with separable-particle verbs, and within numbers. The internal -n drops before a non-safe letter and stays before a safe one.",
+        "examples": [
+          { "lb": "zesummen + setzen = zesummesetzen", "en": "to put together", "note": "compound: -n drops before S (non-safe)" },
+          { "lb": "Dammen + Schong = Dammeschong", "en": "women's shoes", "note": "compound: -n drops before S (non-safe)" },
+          { "lb": "Ech fänken haut um 8 Auer un.", "en": "I start today at 8 o'clock.", "note": "separable-particle verb u(n)fänken; the particle keeps its -n at the end of the sentence ('un')" },
+          { "lb": "véieravéierzeg", "en": "forty-four (44)", "note": "number: internal -n drops before V (non-safe)" },
+          { "lb": "sechsasiechzeg", "en": "sixty-six (66)", "note": "number: internal -n drops before S (non-safe)" }
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "'mäin ___ Dësch' (my desk). The next word is 'Dësch', starting with D. Keep or drop the -n?",
+        "options": [
+          { "text": "Keep: mäin Dësch", "correct": true },
+          { "text": "Drop: mäi Dësch", "correct": false }
+        ],
+        "explanation": "D is one of the safe consonants (d, h, n, t, z), so the -n is kept."
+      },
+      {
+        "prompt": "'de(n) Owend' (the evening). 'Owend' starts with O. Keep or drop the -n?",
+        "options": [
+          { "text": "Keep: den Owend", "correct": true },
+          { "text": "Drop: de Owend", "correct": false }
+        ],
+        "explanation": "O is a vowel, and the -n is always kept before a vowel. Dropping it before a vowel is the most common learner mistake."
+      },
+      {
+        "prompt": "'en Toast' (a toast). 'Toast' starts with T. Keep or drop the -n?",
+        "options": [
+          { "text": "Keep: en Toast", "correct": true },
+          { "text": "Drop: e Toast", "correct": false }
+        ],
+        "explanation": "T is one of the safe consonants (dhntz), so the -n is kept."
+      },
+      {
+        "prompt": "The word 'Moien' (hello) is said on its own, with nothing after it. Keep or drop the -n?",
+        "options": [
+          { "text": "Keep: Moien", "correct": true },
+          { "text": "Drop: Moie", "correct": false }
+        ],
+        "explanation": "When a word stands alone or sits at the end of a sentence, the -n is kept."
+      },
+      {
+        "prompt": "'d'Sonn schéngt' (the sun is shining). 'Sonn' is followed by 'schéngt', starting with S. Keep or drop the -nn?",
+        "options": [
+          { "text": "Keep: d'Sonn", "correct": true },
+          { "text": "Drop: d'So", "correct": false }
+        ],
+        "explanation": "'Sonn' is one of the fixed exceptions (de Mann, d'Sonn, dënn, Grënn, Maschinn, Reen) that always keep their -n/-nn, regardless of the following letter."
+      },
+      {
+        "prompt": "'eng Studentin' (a female student). Does this word ever drop its final -n before a non-safe letter?",
+        "options": [
+          { "text": "No — words ending in -in always keep the -n", "correct": true },
+          { "text": "Yes — it drops like any other -n", "correct": false }
+        ],
+        "explanation": "Words ending in -in (such as Studentin, Affekotin, Italienerin) are a defined exception and always keep the -n."
+      },
+      {
+        "prompt": "Building the compound 'Dammen + Schong'. The second part 'Schong' starts with S. What is the correct compound?",
+        "options": [
+          { "text": "Dammeschong (drop the -n)", "correct": true },
+          { "text": "Dammenschong (keep the -n)", "correct": false }
+        ],
+        "explanation": "Inside compounds the Eifeler Regel still applies: S is not a safe letter, so the -n drops → Dammeschong."
+      },
+      {
+        "prompt": "'den Yves' (the name Yves), where 'Yves' starts with y followed by a consonant. Keep or drop the -n?",
+        "options": [
+          { "text": "Keep: den Yves", "correct": true },
+          { "text": "Drop: de Yves", "correct": false }
+        ],
+        "explanation": "A 'y' followed by a consonant counts as a safe (vowel-like) start, so the -n is kept. The source contrasts this with 'de Yan', where the -n drops."
+      }
+    ]
+  },
+  "adjective-agreement": {
+    "id": "adjective-agreement",
+    "title": "Noun–Adjective Agreement (Adjective Endings)",
+    "title_lb": "Nominal-Adjektiv-Iwwerernstemmung",
+    "status": "needs_review",
+    "intro": "An adjective is a describing word like 'big' (grouss) or 'new' (nei). In Luxembourgish, whether an adjective changes its ending depends on WHERE it sits. If the adjective comes AFTER the noun (usually after 'ass' = is, or 'si' = are), it never changes. If the adjective comes BEFORE the noun, it takes an ending that agrees with the noun's gender (masculine, feminine, neuter) and number (singular/plural). The Module 2 material flags this agreement as an evaluation criterion of the Sproochentest, so it is worth practising. There is also a separate set of endings for the dative case; the Module 2 source notes the dative declensions are NOT part of the exam evaluation, but they are included here to round out the picture.",
+    "sections": [
+      {
+        "heading": "Adjective AFTER the noun: no ending",
+        "body": "When the adjective comes after the noun — typically after 'ass' (is) or 'si' (are) — it never changes. It stays in its base form for every gender and number. Adding an ending here is a mistake.",
+        "examples": [
+          { "lb": "Den Hond ass grouss.", "en": "The dog is big.", "note": "masculine — no ending after the noun" },
+          { "lb": "D'Kaz ass grouss.", "en": "The cat is big.", "note": "feminine — no ending after the noun" },
+          { "lb": "D'Haus ass grouss.", "en": "The house is big.", "note": "neuter — no ending after the noun" },
+          { "lb": "D'Kanner si grouss.", "en": "The children are tall.", "note": "plural — no ending after the noun" }
+        ]
+      },
+      {
+        "heading": "Adjective BEFORE the noun — Nominative & Accusative endings",
+        "body": "When the adjective comes before the noun (subject = nominative, or direct object = accusative), add: masculine → -e(n); neuter → -t; feminine and plural → no ending. The masculine -e(n) ending itself follows the n-Rule: the final -n stays or drops depending on the first letter of the noun that follows. This is the set of endings tested in the Sproochentest.",
+        "examples": [
+          { "lb": "Ech hunn e groussen Hond.", "en": "I have a big dog.", "note": "masculine → -en (n kept because Hond starts with H)" },
+          { "lb": "Meng Noperen hunn eng grouss Kaz.", "en": "My neighbours have a big cat.", "note": "feminine → no ending" },
+          { "lb": "Mir hunn e grousst Haus.", "en": "We have a big house.", "note": "neuter → -t" },
+          { "lb": "Mir hu grouss Kanner.", "en": "We have tall children.", "note": "plural → no ending" },
+          { "lb": "Ech hunn den neien Auto an d'Garage gestallt.", "en": "I put the new car in the garage.", "note": "masculine → -en" },
+          { "lb": "Mir mussen haut frëscht Uebst akafen.", "en": "We must buy fresh fruit today.", "note": "neuter → -t" },
+          { "lb": "Mir hunn eng al awer ganz léif Nopesch.", "en": "We have an old but very nice neighbour.", "note": "feminine → no ending on either adjective (al, léif)" },
+          { "lb": "Sonndes moies iesse mir gär waarm Bréidercher.", "en": "On Sunday mornings we like to eat warm buns.", "note": "plural → no ending" }
+        ]
+      },
+      {
+        "heading": "Adjective BEFORE the noun — Dative endings",
+        "body": "In the dative case the endings change: masculine, neuter and plural all take -en; only feminine differs, taking -er. The dative is triggered by certain verbs — the source names soen (to say/tell), ginn (to give) and hëllefen (to help) — and by dative prepositions. Note: the Module 2 source states the dative declensions are NOT part of the Sproochentest evaluation; they are shown here to deepen understanding.",
+        "examples": [
+          { "lb": "Hien seet dem frëndleche(n) Verkeefer Merci.", "en": "He thanks the friendly salesman.", "note": "masculine, dative → -en" },
+          { "lb": "Hien seet der frëndlecher Verkeeferin Merci.", "en": "He thanks the friendly saleswoman.", "note": "feminine, dative → -er" },
+          { "lb": "Hatt gëtt dem klenge(n) Meedchen e Croissant.", "en": "She gives the little girl a croissant.", "note": "neuter, dative → -en" },
+          { "lb": "Mir hëllefen eisen alen Noperen.", "en": "We are helping our old neighbours.", "note": "plural, dative → -en" },
+          { "lb": "Mir wunnen an engem klengen Haus.", "en": "We live in a small house.", "note": "neuter, dative → -en" },
+          { "lb": "Ech gi mat mengem alen Hond bei den Déierendokter.", "en": "I'm going to the vet with my old dog.", "note": "masculine, dative → -en" },
+          { "lb": "Ech drénken e Béier op enger gemëttlecher Terrasse.", "en": "I'm drinking a beer on a cosy terrace.", "note": "feminine, dative → -er" }
+        ]
+      },
+      {
+        "heading": "Worked exercise solutions (from the Adjective source)",
+        "body": "These are the solved fill-in items from the Adjective source, showing the correct ending in context. They mix the Nominative/Accusative rules with a few dative items.",
+        "examples": [
+          { "lb": "E räiche(n) Mann zéilt säi Geld.", "en": "A rich man is counting his money.", "note": "masculine, nominative → -e(n)" },
+          { "lb": "Eng jonk Fra klëmmt an de Bus.", "en": "A young woman is getting on the bus.", "note": "feminine → no ending" },
+          { "lb": "Ech fuere mat mengem neien Auto an d'Vakanz.", "en": "I'm driving with my new car on vacation.", "note": "masculine, dative → -en" },
+          { "lb": "Eis nei Nopere si ganz frëndlech.", "en": "Our new neighbours are very friendly.", "note": "plural → no ending" },
+          { "lb": "Ech war haut an der neier Schwämm.", "en": "I was at the new swimming pool today.", "note": "feminine, dative → -er" },
+          { "lb": "Mir hunn e schéint Haus kaaft.", "en": "We bought a beautiful house.", "note": "neuter, accusative → -t" },
+          { "lb": "Do dat blot Hiem mat denger wäisser Krawatt un.", "en": "Put on the blue shirt with your white tie.", "note": "neuter → -t (blot); feminine, dative → -er (wäisser)" },
+          { "lb": "Wa schéint Wieder ass, ginn ech an de klenge Park lafen.", "en": "When the weather is nice, I go running in the small park.", "note": "neuter → -t (schéint); masculine, accusative → -e, n dropped before P (klenge)" },
+          { "lb": "Ech schenke menger beschter Frëndin e grousse Bouquet.", "en": "I give my best friend a big bouquet.", "note": "feminine, dative → -er (beschter); masculine, accusative → -e, n dropped before B (grousse)" },
+          { "lb": "Hien huet e gréngen T-Shirt, eng rout Box a blo Schong un.", "en": "He is wearing a green T-shirt, red trousers and blue shoes.", "note": "masculine → -en (gréngen); feminine → no ending (rout); plural → no ending (blo)" }
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "'D'Haus ass ___.' (The house is big.) The adjective 'grouss' comes AFTER the noun. Which form is correct?",
+        "options": [
+          { "text": "grouss (no ending)", "correct": true },
+          { "text": "grousst", "correct": false }
+        ],
+        "explanation": "When the adjective comes after the noun it never changes — it stays in its base form. Adding -t here would be wrong."
+      },
+      {
+        "prompt": "'Ech hunn e grouss___ Hond.' (I have a big dog.) 'Hond' is masculine and the adjective comes before it. Which ending?",
+        "options": [
+          { "text": "groussen (-en)", "correct": true },
+          { "text": "grousst (-t)", "correct": false },
+          { "text": "grouss (no ending)", "correct": false }
+        ],
+        "explanation": "Before a masculine noun, the adjective takes -e(n). The -n is kept here because Hond starts with H (a safe letter)."
+      },
+      {
+        "prompt": "'Mir hunn e grouss___ Haus.' (We have a big house.) 'Haus' is neuter. Which ending?",
+        "options": [
+          { "text": "grousst (-t)", "correct": true },
+          { "text": "groussen (-en)", "correct": false },
+          { "text": "grouss (no ending)", "correct": false }
+        ],
+        "explanation": "Before a neuter noun in the nominative/accusative, the adjective takes -t → grousst Haus."
+      },
+      {
+        "prompt": "'Meng Noperen hunn eng grouss___ Kaz.' (My neighbours have a big cat.) 'Kaz' is feminine. Which ending?",
+        "options": [
+          { "text": "grouss (no ending)", "correct": true },
+          { "text": "grousse (-e)", "correct": false },
+          { "text": "grousst (-t)", "correct": false }
+        ],
+        "explanation": "Before a feminine noun in the nominative/accusative, the adjective takes no ending → eng grouss Kaz."
+      },
+      {
+        "prompt": "'Mir hu grouss___ Kanner.' (We have tall children.) 'Kanner' is plural. Which ending?",
+        "options": [
+          { "text": "grouss (no ending)", "correct": true },
+          { "text": "groussen (-en)", "correct": false }
+        ],
+        "explanation": "Before a plural noun in the nominative/accusative, the adjective takes no ending → grouss Kanner."
+      },
+      {
+        "prompt": "'Mir mussen haut frësch___ Uebst akafen.' (We must buy fresh fruit today.) 'Uebst' is neuter. Which ending?",
+        "options": [
+          { "text": "frëscht (-t)", "correct": true },
+          { "text": "frëschen (-en)", "correct": false },
+          { "text": "frësch (no ending)", "correct": false }
+        ],
+        "explanation": "A neuter noun takes -t on the preceding adjective → frëscht Uebst."
+      },
+      {
+        "prompt": "Dative: 'Ech war haut an der nei___ Schwämm.' (I was at the new swimming pool today.) 'Schwämm' is feminine, dative (after 'an der'). Which ending?",
+        "options": [
+          { "text": "neier (-er)", "correct": true },
+          { "text": "neien (-en)", "correct": false }
+        ],
+        "explanation": "In the dative, a feminine noun takes -er on the adjective → der neier Schwämm. (Masculine, neuter and plural would take -en here.)"
+      },
+      {
+        "prompt": "Dative: 'Ech fuere mat mengem nei___ Auto an d'Vakanz.' (I'm driving with my new car on vacation.) 'Auto' is masculine, dative (after 'mat'). Which ending?",
+        "options": [
+          { "text": "neien (-en)", "correct": true },
+          { "text": "neier (-er)", "correct": false },
+          { "text": "neit (-t)", "correct": false }
+        ],
+        "explanation": "In the dative, masculine (like neuter and plural) takes -en → mengem neien Auto. Only feminine would take -er."
+      }
+    ]
+  }
+}

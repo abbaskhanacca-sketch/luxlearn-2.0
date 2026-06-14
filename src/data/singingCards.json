@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "chapter": 6,
+  "note": "Singing-flashcards pilot pack (Chapter 6: Transportation & Daily Routines). Every sentence is intentionally A1, built ONLY from patterns/vocab already in data.json wherever possible; sentences marked lod=true are verbatim data.json entries with human LOD audio. ALL cards carry needs_review until a native speaker signs off. condition song|spoken implements the A/B learning-verification split (matched verbs/nouns in each arm).",
+  "cards": [
+    {
+      "id": "sing-opstoen", "cardId": 357,
+      "target_lb": "opstoen", "target_en": "to get up",
+      "sentence_lb": "Ech stinn um 7 Auer op.", "sentence_en": "I get up at 7 o'clock.",
+      "highlight": ["stinn", "op"], "lod": true,
+      "scene": "🛏️⏰", "image_alt": "A bed and a ringing alarm clock — getting up in the morning",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-duschen", "cardId": 358,
+      "target_lb": "sech duschen", "target_en": "to take a shower",
+      "sentence_lb": "Ech duschen all Dag.", "sentence_en": "I shower every day.",
+      "highlight": ["duschen"], "lod": false,
+      "scene": "🚿🧼", "image_alt": "A shower head with running water and soap — taking a shower",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-undoen", "cardId": 359,
+      "target_lb": "sech undoen", "target_en": "to get dressed",
+      "sentence_lb": "Ech doe mech moies un.", "sentence_en": "I get dressed in the morning.",
+      "highlight": ["doe", "un"], "lod": false,
+      "scene": "👕👖", "image_alt": "A shirt and trousers laid out — getting dressed",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-kaffi", "cardId": 360,
+      "target_lb": "Kaffi drénken", "target_en": "to have breakfast (drink coffee)",
+      "sentence_lb": "Moies drénken ech Kaffi.", "sentence_en": "In the morning I drink coffee.",
+      "highlight": ["drénken", "Kaffi"], "lod": false,
+      "scene": "☕🌅", "image_alt": "A steaming cup of coffee at sunrise — drinking morning coffee",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-zaenn", "cardId": 361,
+      "target_lb": "Zänn wäschen", "target_en": "to brush teeth",
+      "sentence_lb": "Ech wäsche meng Zänn.", "sentence_en": "I brush my teeth.",
+      "highlight": ["wäsche", "Zänn"], "lod": false,
+      "scene": "🪥😁", "image_alt": "A toothbrush and a smiling mouth — brushing teeth",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-schaffen", "cardId": 362,
+      "target_lb": "schaffen goen", "target_en": "to go to work",
+      "sentence_lb": "Ech gi moies schaffen.", "sentence_en": "I go to work in the morning.",
+      "highlight": ["gi", "schaffen"], "lod": false,
+      "scene": "💼🚶", "image_alt": "A person walking with a briefcase — going to work",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-heem", "cardId": 363,
+      "target_lb": "heem goen", "target_en": "to go home",
+      "sentence_lb": "Ech ginn owends heem.", "sentence_en": "I go home in the evening.",
+      "highlight": ["ginn", "heem"], "lod": false,
+      "scene": "🏠🚶", "image_alt": "A person walking toward a house — going home",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-akafen", "cardId": 364,
+      "target_lb": "akafen", "target_en": "to shop",
+      "sentence_lb": "Ech ginn haut akafen.", "sentence_en": "I am going shopping today.",
+      "highlight": ["akafen"], "lod": false,
+      "scene": "🛒💶", "image_alt": "A shopping cart and money — going shopping",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-kachen", "cardId": 365,
+      "target_lb": "kachen", "target_en": "to cook",
+      "sentence_lb": "Ech kache gären.", "sentence_en": "I like to cook.",
+      "highlight": ["kache"], "lod": true,
+      "scene": "🍳🥘", "image_alt": "A frying pan and a pot of food — cooking",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-schlofen", "cardId": 366,
+      "target_lb": "schlofen", "target_en": "to sleep",
+      "sentence_lb": "Ech schlofe gutt.", "sentence_en": "I sleep well.",
+      "highlight": ["schlofe"], "lod": false,
+      "scene": "😴🛏️", "image_alt": "A sleeping face and a bed — sleeping",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-opraumen", "cardId": 367,
+      "target_lb": "opraumen", "target_en": "to tidy up",
+      "sentence_lb": "Ech raumen owends op.", "sentence_en": "I tidy up in the evening.",
+      "highlight": ["raumen", "op"], "lod": false,
+      "scene": "🧹🧺", "image_alt": "A broom and a laundry basket — tidying up",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-fueren", "cardId": 354,
+      "target_lb": "fueren", "target_en": "to drive / go by vehicle",
+      "sentence_lb": "Ech fuere mam Auto.", "sentence_en": "I go by car.",
+      "highlight": ["fuere"], "lod": false,
+      "scene": "🚗💨", "image_alt": "A car driving fast — driving",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-goen", "cardId": 355,
+      "target_lb": "goen", "target_en": "to go (on foot)",
+      "sentence_lb": "Ech ginn an d'Schoul.", "sentence_en": "I walk to school.",
+      "highlight": ["ginn"], "lod": false,
+      "scene": "🚶🏫", "image_alt": "A person walking toward a school building — going on foot",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-huelen", "cardId": 356,
+      "target_lb": "huelen", "target_en": "to take",
+      "sentence_lb": "Ech huelen de Bus.", "sentence_en": "I take the bus.",
+      "highlight": ["huelen"], "lod": false,
+      "scene": "🚌🙋", "image_alt": "A person raising a hand at a bus — taking the bus",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-auto", "cardId": 347,
+      "target_lb": "den Auto", "target_en": "the car",
+      "sentence_lb": "Ech komme mam Auto.", "sentence_en": "I come by car.",
+      "highlight": ["Auto"], "lod": true,
+      "scene": "🚗", "image_alt": "A car seen from the side",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-bus", "cardId": 348,
+      "target_lb": "de Bus", "target_en": "the bus",
+      "sentence_lb": "Ech komme mam Bus.", "sentence_en": "I come by bus.",
+      "highlight": ["Bus"], "lod": true,
+      "scene": "🚌", "image_alt": "A city bus arriving at a stop",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-zuch", "cardId": 349,
+      "target_lb": "den Zuch", "target_en": "the train",
+      "sentence_lb": "Ech komme mam Zuch.", "sentence_en": "I come by train.",
+      "highlight": ["Zuch"], "lod": true,
+      "scene": "🚆", "image_alt": "A passenger train on the tracks",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-velo", "cardId": 350,
+      "target_lb": "de Vëlo", "target_en": "the bicycle",
+      "sentence_lb": "Ech fuere gäre Vëlo.", "sentence_en": "I like to cycle.",
+      "highlight": ["Vëlo"], "lod": false,
+      "scene": "🚴", "image_alt": "A person riding a bicycle",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-fouss", "cardId": 351,
+      "target_lb": "zu Fouss", "target_en": "on foot",
+      "sentence_lb": "Ech kommen zu Fouss.", "sentence_en": "I come on foot.",
+      "highlight": ["zu", "Fouss"], "lod": true,
+      "scene": "🚶👟", "image_alt": "A person walking and a shoe — on foot",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-aarbecht", "cardId": 352,
+      "target_lb": "d'Aarbecht", "target_en": "the work",
+      "sentence_lb": "Ech ginn op d'Aarbecht.", "sentence_en": "I go to work.",
+      "highlight": ["Aarbecht"], "lod": false,
+      "scene": "💼🏢", "image_alt": "A briefcase and an office building — work",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-schoul", "cardId": 353,
+      "target_lb": "d'Schoul", "target_en": "the school",
+      "sentence_lb": "D'Kanner ginn an d'Schoul.", "sentence_en": "The children go to school.",
+      "highlight": ["Schoul"], "lod": false,
+      "scene": "🏫🎒", "image_alt": "A school building and a backpack — school",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-moies", "cardId": 374,
+      "target_lb": "moies", "target_en": "in the morning",
+      "sentence_lb": "Ech stinn moies op.", "sentence_en": "I get up in the morning.",
+      "highlight": ["moies"], "lod": false,
+      "scene": "🌅⏰", "image_alt": "A sunrise and an alarm clock — morning",
+      "condition": "spoken", "needs_review": true
+    },
+    {
+      "id": "sing-alldag", "cardId": 373,
+      "target_lb": "all Dag", "target_en": "every day",
+      "sentence_lb": "Ech léiere all Dag Lëtzebuergesch.", "sentence_en": "I learn Luxembourgish every day.",
+      "highlight": ["all", "Dag"], "lod": false,
+      "scene": "📅🔁", "image_alt": "A calendar with a repeat arrow — every day",
+      "condition": "song", "needs_review": true
+    },
+    {
+      "id": "sing-schaff", "cardId": 377,
+      "target_lb": "Wéi kënns du op d'Schaff?", "target_en": "How do you get to work?",
+      "sentence_lb": "Wéi kënns du op d'Schaff?", "sentence_en": "How do you get to work?",
+      "highlight": ["Wéi", "kënns"], "lod": true,
+      "scene": "🚌🚗❓", "image_alt": "A bus, a car and a question mark — how do you get to work?",
+      "condition": "spoken", "needs_review": true
+    }
+  ]
+}

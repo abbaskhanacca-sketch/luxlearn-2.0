@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "luxlearn-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "luxlearn-app",
+      "runtimeExecutable": "poc/.venv/bin/python",
+      "runtimeArgs": ["-m", "uvicorn", "app.backend.main:app", "--host", "0.0.0.0", "--port", "8010"],
+      "port": 8010
+    },
+    {
+      "name": "youtube-learning",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8077", "--directory", "youtube-learning"],
+      "port": 8077
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+/* Tailwind v4: enable class-based dark mode (useAppStore toggles `.dark` on <html>).
+   Without this, every `dark:` utility in the app is inert. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   DESIGN TOKENS — single source of truth (Tailwind v4 @theme)
+   ----------------------------------------------------------------------------
+   One intentional, green-forward Duolingo-style palette. Replaces the three
+   clashing palettes (#007AFF iOS, #3B82F6 blue/indigo, #58CC02 curriculum).
+   Every token here generates Tailwind utilities, e.g. `--color-primary` →
+   `bg-primary` / `text-primary` / `border-primary`; `--radius-card` →
+   `rounded-card`; `--text-title` → `text-title`; `--shadow-pop` → `shadow-pop`.
+   ============================================================================ */
+@theme {
+  /* ---- Fonts ---------------------------------------------------------- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* ---- Brand / primary scale (Duolingo green, built around #58CC02) ---- */
+  --color-primary-50:  #f2fce3;
+  --color-primary-100: #e3f8c4;
+  --color-primary-200: #c8f08c;
+  --color-primary-300: #a6e34f;
+  --color-primary-400: #84d827;
+  --color-primary-500: #58cc02;  /* brand anchor */
+  --color-primary-600: #46a302;  /* pressed / bottom-border shade */
+  --color-primary-700: #3a8503;
+  --color-primary-800: #2f6804;
+  --color-primary-900: #285405;
+  --color-primary: #58cc02;
+  --color-primary-press: #46a302;   /* the chunky bottom-border / active shade */
+  --color-on-primary: #ffffff;      /* text/icon color that sits ON primary */
+
+  /* ---- Secondary (complementary friendly blue — used for info/links) --- */
+  --color-secondary-50:  #e9f7ff;
+  --color-secondary-100: #cfeefe;
+  --color-secondary-200: #a3ddfd;
+  --color-secondary-300: #6fc7fb;
+  --color-secondary-400: #38aef6;
+  --color-secondary-500: #1cb0f6;  /* Duolingo "owl" blue */
+  --color-secondary-600: #1390d4;
+  --color-secondary-700: #1372a8;
+  --color-secondary-800: #155d87;
+  --color-secondary-900: #164d6f;
+  --color-secondary: #1cb0f6;
+  --color-secondary-press: #1390d4;
+  --color-on-secondary: #ffffff;
+  --color-secondary-soft: #cfeefe;      /* light tint bg (matches secondary-100) */
+  --color-secondary-soft-dark: #11364a; /* dark tint bg */
+
+  /* ---- Accent (playful purple — achievements, premium moments) --------- */
+  --color-accent: #ce82ff;
+  --color-accent-press: #a855e0;
+  --color-on-accent: #ffffff;
+
+  /* ---- Semantic colors ------------------------------------------------- */
+  --color-success: #58cc02;
+  --color-success-press: #46a302;
+  --color-on-success: #ffffff;
+  --color-success-soft: #e3f8c4;        /* light tint bg */
+  --color-success-soft-dark: #1f3a05;   /* dark tint bg */
+
+  --color-warning: #ffc800;             /* Duolingo gold */
+  --color-warning-press: #e0ae00;
+  --color-on-warning: #5a3e00;
+  --color-warning-soft: #fff4cc;
+  --color-warning-soft-dark: #3d2f00;
+
+  --color-danger: #ff4b4b;              /* hearts / errors */
+  --color-danger-press: #e23b3b;
+  --color-on-danger: #ffffff;
+  --color-danger-soft: #ffe0e0;
+  --color-danger-soft-dark: #3d1414;
+
+  --color-info: #1cb0f6;
+  --color-info-press: #1390d4;
+  --color-on-info: #ffffff;
+  --color-info-soft: #cfeefe;
+  --color-info-soft-dark: #11364a;
+
+  /* ---- Game HUD accents (streak / gems / xp) --------------------------- */
+  --color-streak: #ff9600;              /* flame orange */
+  --color-gem: #1cb0f6;                 /* gem blue */
+  --color-xp: #ffc800;                  /* xp gold */
+  --color-heart: #ff4b4b;
+
+  /* ---- Neutral ramp ---------------------------------------------------- */
+  --color-gray-50:  #f7f9fb;
+  --color-gray-100: #eef1f5;
+  --color-gray-200: #e3e8ef;
+  --color-gray-300: #cbd3df;
+  --color-gray-400: #9aa6b6;
+  --color-gray-500: #6b7685;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  --color-gray-950: #0a0f1a;
+
+  /* ---- Semantic surface / background / border (light defaults) --------
+     Dark overrides live in the `.dark` block below via the SAME variable
+     names, so utilities like `bg-surface` / `text-content` flip with theme. */
+  --color-background: #f7f9fb;          /* app canvas */
+  --color-surface: #ffffff;             /* cards, sheets, headers */
+  --color-surface-raised: #ffffff;      /* elevated cards */
+  --color-surface-sunken: #eef1f5;      /* wells, track backgrounds */
+  --color-border: #e3e8ef;              /* hairline borders */
+  --color-border-strong: #cbd3df;
+  --color-content: #111827;             /* primary text */
+  --color-content-muted: #4b5563;       /* secondary text */
+  --color-content-subtle: #6b7685;      /* captions / hints */
+  --color-content-faint: #9aa6b6;       /* disabled / placeholder */
+  --color-overlay: rgba(10, 15, 26, 0.55);
+
+  /* ---- TYPE SCALE (named steps; replaces text-[15px]/[11px] one-offs) --
+     Each `--text-*` generates a `text-*` utility carrying size + line-height. */
+  --text-caption: 0.6875rem;            /* 11px — pill labels, tab labels */
+  --text-caption--line-height: 1rem;
+  --text-overline: 0.75rem;             /* 12px — small meta, badges */
+  --text-overline--line-height: 1rem;
+  --text-footnote: 0.8125rem;           /* 13px — dense secondary text */
+  --text-footnote--line-height: 1.125rem;
+  --text-body: 0.9375rem;               /* 15px — default body / chat bubbles */
+  --text-body--line-height: 1.4rem;
+  --text-callout: 1rem;                 /* 16px — emphasized body */
+  --text-callout--line-height: 1.5rem;
+  --text-subtitle: 1.125rem;            /* 18px — section headings */
+  --text-subtitle--line-height: 1.6rem;
+  --text-title: 1.375rem;               /* 22px — page titles */
+  --text-title--line-height: 1.75rem;
+  --text-headline: 1.75rem;             /* 28px — hero numbers */
+  --text-headline--line-height: 2rem;
+  --text-display: 2.5rem;               /* 40px — big celebration numbers */
+  --text-display--line-height: 2.75rem;
+
+  /* ---- Spacing extensions (Tailwind 4px base kept; add safe-area aliases) */
+  --spacing-tab: 4rem;                  /* 64px — BottomTabBar height (h-tab) */
+  --spacing-header: 3.5rem;             /* 56px — ScreenHeader row height */
+
+  /* ---- Radius (generous / rounded, Duolingo-chunky) -------------------- */
+  --radius-xs: 0.375rem;   /* 6px  */
+  --radius-sm: 0.625rem;   /* 10px */
+  --radius-md: 0.875rem;   /* 14px — rounded-md override */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-xl: 1.25rem;    /* 20px */
+  --radius-2xl: 1.5rem;    /* 24px */
+  --radius-btn: 1rem;      /* buttons — rounded-btn */
+  --radius-card: 1.25rem;  /* cards — rounded-card */
+  --radius-pill: 9999px;   /* pills / icon buttons — rounded-pill */
+
+  /* ---- Shadows (soft, friendly) --------------------------------------- */
+  --shadow-soft: 0 1px 3px 0 rgba(17, 24, 39, 0.08), 0 1px 2px 0 rgba(17, 24, 39, 0.05);
+  --shadow-card: 0 2px 8px -1px rgba(17, 24, 39, 0.08), 0 1px 3px -1px rgba(17, 24, 39, 0.06);
+  --shadow-pop: 0 12px 28px -8px rgba(17, 24, 39, 0.18), 0 4px 10px -4px rgba(17, 24, 39, 0.10);
+  --shadow-pressable: 0 4px 0 0 var(--color-gray-200);   /* chunky resting depth */
+
+  /* ---- Motion timing --------------------------------------------------- */
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================================
+   DARK MODE TOKEN OVERRIDES
+   Re-point the SAME semantic variable names so `bg-surface`, `text-content`,
+   `border-border`, semantic-soft bgs, etc. all flip automatically.
+   ============================================================================ */
+.dark {
+  --color-background: #0a0f1a;
+  --color-surface: #111827;
+  --color-surface-raised: #1a2030;
+  --color-surface-sunken: #1f2937;
+  --color-border: #273142;
+  --color-border-strong: #374151;
+  --color-content: #f7f9fb;
+  --color-content-muted: #cbd3df;
+  --color-content-subtle: #9aa6b6;
+  --color-content-faint: #6b7685;
+  --color-overlay: rgba(0, 0, 0, 0.6);
+
+  --color-success-soft: #1f3a05;
+  --color-warning-soft: #3d2f00;
+  --color-danger-soft: #3d1414;
+  --color-info-soft: #11364a;
+  --color-secondary-soft: #11364a;
+
+  --color-on-warning: #ffe9a6;
+
+  --shadow-pressable: 0 4px 0 0 #060a12;
+}
+
+/* Accessibility: a visible keyboard focus indicator. */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Respect the OS "reduce motion" setting. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-content);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Card flip animation */
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Recording pulse animation */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.recording-pulse::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: rgba(255, 75, 75, 0.4);
+  animation: pulse-ring 1s ease-out infinite;
+}
+
+/* Safe area padding for mobile */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 16px);
+}
+
+.safe-area-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-400);
+}
+
+/* ============================================================================
+   COMPONENT CLASSES — consumed by the ui/ primitives.
+   The chunky "pressed bottom-border" Duolingo feel lives in `.btn-pressable`.
+   ============================================================================ */
+
+/* Base button: layout + typography + press feel. Variants add color. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-btn);
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+  transition: transform 0.06s var(--ease-standard),
+              background-color 0.15s var(--ease-standard),
+              box-shadow 0.15s var(--ease-standard),
+              filter 0.15s var(--ease-standard);
+}
+
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+/* Chunky tactile variant: solid bottom "ledge" that compresses on press. */
+.btn-pressable {
+  border-bottom-width: 4px;
+  border-bottom-style: solid;
+  transform: translateY(0);
+}
+
+.btn-pressable:not(:disabled):not([aria-disabled='true']):active {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+/* --- Button color variants (used by Button.jsx) --- */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  border-bottom-color: var(--color-primary-press);
+}
+.btn-primary:not(:disabled):hover {
+  filter: brightness(1.04);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-on-secondary);
+  border-bottom-color: var(--color-secondary-press);
+}
+.btn-secondary:not(:disabled):hover {
+  filter: brightness(1.04);
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: var(--color-on-danger);
+  border-bottom-color: var(--color-danger-press);
+}
+.btn-danger:not(:disabled):hover {
+  filter: brightness(1.04);
+}
+
+/* Ghost: quiet, no ledge; subtle fill on hover/press. */
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-content-muted);
+  border: 2px solid var(--color-border);
+}
+.btn-ghost:not(:disabled):hover {
+  background-color: var(--color-surface-sunken);
+}
+.btn-ghost:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+/* Icon button — round, soft surface. */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface-sunken);
+  color: var(--color-content-muted);
+  cursor: pointer;
+  transition: background-color 0.15s var(--ease-standard),
+              transform 0.06s var(--ease-standard);
+}
+.btn-icon:not(:disabled):hover {
+  background-color: var(--color-border);
+}
+.btn-icon:not(:disabled):active {
+  transform: scale(0.92);
+}
+.btn-icon:disabled,
+.btn-icon[aria-disabled='true'] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* --- Card --- */
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border);
+}
+
+.card-elevated {
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-pop);
+  border: 1px solid var(--color-border);
+}
+
+/* Pressable card: lifts on hover, depresses on tap. */
+.card-pressable {
+  cursor: pointer;
+  transition: transform 0.12s var(--ease-standard),
+              box-shadow 0.15s var(--ease-standard);
+}
+.card-pressable:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-pop);
+}
+.card-pressable:active {
+  transform: translateY(0) scale(0.99);
+  box-shadow: var(--shadow-soft);
+}
+
+/* --- Frosted sticky header surface (ScreenHeader.jsx) --- */
+.frosted {
+  background-color: color-mix(in srgb, var(--color-surface) 80%, transparent);
+  backdrop-filter: saturate(1.5) blur(16px);
+  -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* --- TutorAvatar (components/avatar/TutorAvatar.jsx) ---------------------
+   Subtle idle bob + blink only; fully disabled under reduced motion. */
+@keyframes avatar-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+@keyframes avatar-blink-k {
+  0%, 91%, 100% { transform: scaleY(1); }
+  94% { transform: scaleY(0.12); }
+}
+.avatar-idle { animation: avatar-bob 3.2s ease-in-out infinite; }
+.avatar-blink {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: avatar-blink-k 4.6s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .avatar-idle, .avatar-blink { animation: none; }
+}
+
+/* --- Flashcard list tiles (pages/CardListPage.jsx) -----------------------
+   Tap-to-flip mini cards: front shows the Luxembourgish word, back the
+   English meaning. Faces are absolutely stacked, so each tile needs a fixed
+   height (set in JSX). Reduced motion swaps faces instantly. */
+.minicard { perspective: 700px; }
+.minicard-inner {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.4s var(--ease-standard);
+  transform-style: preserve-3d;
+}
+.minicard[aria-pressed='true'] .minicard-inner { transform: rotateY(180deg); }
+.minicard-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.minicard-back { transform: rotateY(180deg); }
+@media (prefers-reduced-motion: reduce) {
+  .minicard-inner { transition: none; }
+}

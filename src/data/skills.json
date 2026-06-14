@@ -1,0 +1,241 @@
+{
+  "_meta": {
+    "description": "Weak-Spots taxonomy — a FIXED, closed list of ~20 skills the Sproochentest A2 SPEAKING exam rewards. Every tracked mistake is tagged to exactly one skill_id from this list (decisions #1, #2 in HANDOFF.md §6). Deterministic sources (lessons, picture-coverage, German/French intrusion) tag directly; spoken/exam errors are mapped onto this CLOSED list by the LLM, verified-only.",
+    "sources": [
+      "docs/knowledge/grammar.md (the 10 grammar sections)",
+      "brain.py exam_grade RUBRIC (A2 criteria: fluency, vocabulary, grammar, interaction, pronunciation)",
+      "app/data/pictures.json expected_points (7 fixed coverage keys: people, setting, weather, place_prepositions, actions, speculation, opinion)",
+      "docs/knowledge/exam-strategy.md (answer→why→example, connector bank, register, question types)"
+    ],
+    "field_notes": {
+      "category": "grammar | discourse | vocabulary | picture",
+      "exam_weight": "1 (minor) .. 5 (decisive for an A2 pass) — the impact term in the priority ranking",
+      "rubric": "which A2 RUBRIC criteria this skill feeds (the exam grader's keys)",
+      "detect": "how a mistake on this skill is detected: lesson (deterministic, the exercise knows its skill) | picture (deterministic, from the coverage map) | intrusion (deterministic, grounding blocklist) | llm (LLM maps a spoken/exam error onto the closed list, verified-only)",
+      "teaches": "a pointer the UI resolves to a remediation route (Phase 2 builds the targeted drill; for Phase 1 this routes to the best existing practice)",
+      "coverage_keys": "picture skills only — which pictures.json expected_point keys map onto this skill",
+      "content_gap": "true = no dedicated lesson exists yet (only n-rule + adjective-agreement have grammar lessons today); remediation falls back to live tutor/exam practice"
+    },
+    "scoring": {
+      "priority": "exam_weight * decayed_mistakes * recency_factor - improvement; ranks the Weak-Spots summary (decision #4)",
+      "recency_factor": "0.5 ** (days_since_last_mistake / 14) — a stale skill sinks down the list",
+      "lifecycle": "conservative + self-healing (decision #6): >=2 verified/deterministic misses -> 'weak'; >=3 consecutive correct reps -> 'resolved'; dismissible; only VERIFIED corrections enter from speech",
+      "note": "Pronunciation is deliberately NOT a skill: it cannot be judged reliably from ASR text, and the codebase already treats odd tokens as mishearings, not errors."
+    },
+    "status": "DRAFT for owner review — the engine is taxonomy-driven, so adding/removing/re-weighting a skill is a JSON edit with no code change."
+  },
+  "skills": [
+    {
+      "id": "elaboration",
+      "label": "Elaborate (answer → why → example)",
+      "category": "discourse",
+      "exam_weight": 5,
+      "rubric": ["interaction", "fluency"],
+      "detect": ["llm"],
+      "summary": "Never a one-word answer. Give the answer, a reason, then an example — the single biggest A2 lever; examiners fail bare replies.",
+      "teaches": { "type": "exam" }
+    },
+    {
+      "id": "responding-to-question",
+      "label": "Answer the actual question",
+      "category": "discourse",
+      "exam_weight": 4,
+      "rubric": ["interaction"],
+      "detect": ["llm"],
+      "summary": "Address what was asked (gär / léiwer / säit wéini / wéi oft / wéi) instead of drifting; ask for a repeat rather than going silent.",
+      "teaches": { "type": "exam" }
+    },
+    {
+      "id": "connectors",
+      "label": "Connectors & linking words",
+      "category": "discourse",
+      "exam_weight": 3,
+      "rubric": ["fluency"],
+      "detect": ["llm"],
+      "summary": "Chain clauses with an / oder / mee / awer / dofir / zum Beispill — and remember: no inversion after an, oder, mee, awer.",
+      "teaches": { "type": "exam" }
+    },
+    {
+      "id": "register",
+      "label": "Formal vs informal register",
+      "category": "discourse",
+      "exam_weight": 2,
+      "rubric": ["interaction"],
+      "detect": ["llm"],
+      "summary": "Use the formal Dir / Iech / Är with an examiner or official; informal du with friends/family. Mixing them reads as a register slip.",
+      "teaches": { "type": "exam" }
+    },
+    {
+      "id": "verb-conjugation",
+      "label": "Verb conjugation (present)",
+      "category": "grammar",
+      "exam_weight": 4,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "Present-tense endings -en/-s/-t and the irregulars sinn, hunn, and the modals (kann, muss, wëll, soll, däerf).",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "noun-gender",
+      "label": "Noun gender & articles",
+      "category": "grammar",
+      "exam_weight": 4,
+      "rubric": ["grammar", "vocabulary"],
+      "detect": ["llm"],
+      "summary": "Pick the right article — de(n) / d' / eng — for a noun's gender; learn each noun with its article. Neuter takes d' but indefinite e(n).",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "adjective-agreement",
+      "label": "Adjective agreement (endings)",
+      "category": "grammar",
+      "exam_weight": 4,
+      "rubric": ["grammar"],
+      "detect": ["lesson", "llm"],
+      "summary": "Adjectives after the noun take no ending; before the noun they agree (masc -en, neut -t, fem/plural none; dative shifts). A named Sproochentest criterion.",
+      "teaches": { "type": "lesson", "grammarId": "adjective-agreement" }
+    },
+    {
+      "id": "cases-prepositions",
+      "label": "Cases & prepositions",
+      "category": "grammar",
+      "exam_weight": 3,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "Dative vs accusative, two-way prepositions (position = dative, movement = accusative), and contractions am / beim / mam / um / zum.",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "possessives",
+      "label": "Possessive pronouns",
+      "category": "grammar",
+      "exam_weight": 2,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "mäi / meng / mäin agree with the possessed noun's gender (not English logic), and shift in the dative (mat menger …).",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "pronouns",
+      "label": "Pronouns (du/Dir, en/se/et)",
+      "category": "grammar",
+      "exam_weight": 2,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "Subject pronouns (du vs Dir, si vs hatt) and object 'it/them' — en (masc), se (fem/plural), et (neut).",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "n-rule",
+      "label": "The n-rule (Eifeler Regel)",
+      "category": "grammar",
+      "exam_weight": 2,
+      "rubric": ["grammar"],
+      "detect": ["lesson", "llm"],
+      "summary": "Keep final -n only before a vowel or d, h, n, t, z; drop it otherwise. The source says over-keeping is the safer beginner default.",
+      "teaches": { "type": "lesson", "grammarId": "n-rule" }
+    },
+    {
+      "id": "negation",
+      "label": "Negation (net vs kee/keng)",
+      "category": "grammar",
+      "exam_weight": 2,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "Negate a noun with kee / keng (Ech hu kee Kand), not net; net negates the verb/whole clause.",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "plurals",
+      "label": "Noun plurals",
+      "category": "grammar",
+      "exam_weight": 1,
+      "rubric": ["grammar"],
+      "detect": ["llm"],
+      "summary": "Most A2 plurals add -en or -er (often with a vowel change); the article becomes d' and the indefinite article is dropped.",
+      "teaches": { "type": "tutor", "mode": "interview" },
+      "content_gap": true
+    },
+    {
+      "id": "vocabulary-range",
+      "label": "Vocabulary range & word choice",
+      "category": "vocabulary",
+      "exam_weight": 3,
+      "rubric": ["vocabulary"],
+      "detect": ["lesson", "llm"],
+      "summary": "Reaching for the right word, recalling everyday vocabulary, and not repeating the same few words. Where vocab-lesson misses land.",
+      "teaches": { "type": "review" }
+    },
+    {
+      "id": "language-intrusion",
+      "label": "German / French intrusion",
+      "category": "vocabulary",
+      "exam_weight": 3,
+      "rubric": ["vocabulary"],
+      "detect": ["intrusion", "llm"],
+      "summary": "Falling back to a German or French word that has a different Luxembourgish form (Fahrrad → Vélo, voiture → Auto). Detected deterministically by the grounding blocklist.",
+      "teaches": { "type": "tutor", "mode": "interview" }
+    },
+    {
+      "id": "picture-people",
+      "label": "Picture: people & appearance",
+      "category": "picture",
+      "exam_weight": 2,
+      "rubric": ["vocabulary", "fluency"],
+      "detect": ["picture"],
+      "summary": "Describing who is in the photo — number, age, role, clothing, appearance.",
+      "teaches": { "type": "picture" },
+      "coverage_keys": ["people"]
+    },
+    {
+      "id": "picture-place",
+      "label": "Picture: setting & place",
+      "category": "picture",
+      "exam_weight": 2,
+      "rubric": ["vocabulary"],
+      "detect": ["picture"],
+      "summary": "Naming the setting and placing things spatially with prepositions of place (an der Mëtt, lénks, am Hannergrond, virun, hannert).",
+      "teaches": { "type": "picture" },
+      "coverage_keys": ["setting", "place_prepositions"]
+    },
+    {
+      "id": "picture-actions",
+      "label": "Picture: actions",
+      "category": "picture",
+      "exam_weight": 2,
+      "rubric": ["vocabulary", "interaction"],
+      "detect": ["picture"],
+      "summary": "Saying what the people are doing (si schwätzen, si trëppelen, si iessen) — Wat maachen d'Persounen?",
+      "teaches": { "type": "picture" },
+      "coverage_keys": ["actions"]
+    },
+    {
+      "id": "picture-inference",
+      "label": "Picture: speculation & opinion",
+      "category": "picture",
+      "exam_weight": 2,
+      "rubric": ["interaction", "fluency"],
+      "detect": ["picture"],
+      "summary": "Going beyond literal description — speculate (Ech mengen…, Vläicht…) and give an opinion (Ech fannen d'Bild…).",
+      "teaches": { "type": "picture" },
+      "coverage_keys": ["speculation", "opinion"]
+    },
+    {
+      "id": "picture-weather-time",
+      "label": "Picture: weather & time",
+      "category": "picture",
+      "exam_weight": 1,
+      "rubric": ["vocabulary"],
+      "detect": ["picture"],
+      "summary": "Describing the weather, season and time of day (d'Sonn schéngt, et ass waarm, am Summer, moies).",
+      "teaches": { "type": "picture" },
+      "coverage_keys": ["weather"]
+    }
+  ]
+}

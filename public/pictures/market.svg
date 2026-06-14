@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="An outdoor farmers market with stalls of fruit and vegetables on a sunny morning">
+  <!-- sky -->
+  <rect width="800" height="600" fill="#d6f0ff"/>
+  <rect x="0" y="0" width="800" height="280" fill="#bfe6fb"/>
+  <!-- morning sun top-left + clouds -->
+  <circle cx="110" cy="80" r="40" fill="#ffc800"/>
+  <g stroke="#ffc800" stroke-width="6" stroke-linecap="round">
+    <line x1="110" y1="18" x2="110" y2="4"/><line x1="44" y1="80" x2="28" y2="80"/>
+    <line x1="62" y1="32" x2="50" y2="20"/><line x1="158" y1="32" x2="170" y2="20"/>
+  </g>
+  <g fill="#ffffff">
+    <ellipse cx="480" cy="70" rx="52" ry="24"/><ellipse cx="520" cy="58" rx="36" ry="22"/>
+    <ellipse cx="660" cy="100" rx="44" ry="20"/>
+  </g>
+  <!-- old town buildings behind the market -->
+  <g>
+    <rect x="0" y="150" width="130" height="160" fill="#e0c9a8"/>
+    <rect x="130" y="120" width="120" height="190" fill="#d4b890"/>
+    <rect x="600" y="140" width="120" height="170" fill="#e0c9a8"/>
+    <rect x="720" y="170" width="80" height="140" fill="#d4b890"/>
+    <!-- roofs -->
+    <path d="M0 150 l65 -34 65 34 z" fill="#a3582e"/>
+    <path d="M130 120 l60 -34 60 34 z" fill="#a3582e"/>
+    <path d="M600 140 l60 -34 60 34 z" fill="#a3582e"/>
+    <g fill="#bfe6fb">
+      <rect x="30" y="180" width="24" height="30"/><rect x="76" y="180" width="24" height="30"/>
+      <rect x="160" y="160" width="24" height="30"/><rect x="206" y="160" width="24" height="30"/>
+      <rect x="630" y="175" width="24" height="30"/><rect x="676" y="175" width="24" height="30"/>
+    </g>
+  </g>
+  <!-- cobbled ground -->
+  <rect x="0" y="310" width="800" height="290" fill="#cbc2b4"/>
+  <g stroke="#b3a896" stroke-width="2">
+    <line x1="0" y1="370" x2="800" y2="370"/><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="510" x2="800" y2="510"/>
+  </g>
+  <!-- MARKET STALL 1 (left) with striped awning + fruit crates -->
+  <g>
+    <rect x="40" y="250" width="250" height="14" fill="#7a5230"/>
+    <rect x="48" y="200" width="10" height="60" fill="#7a5230"/><rect x="272" y="200" width="10" height="60" fill="#7a5230"/>
+    <!-- green & white striped awning -->
+    <g>
+      <rect x="40" y="210" width="250" height="40" fill="#58cc02"/>
+      <rect x="70" y="210" width="30" height="40" fill="#ffffff"/><rect x="130" y="210" width="30" height="40" fill="#ffffff"/>
+      <rect x="190" y="210" width="30" height="40" fill="#ffffff"/><rect x="250" y="210" width="30" height="40" fill="#ffffff"/>
+      <path d="M40 250 l250 0 -12 20 -226 0 z" fill="#46a302"/>
+    </g>
+    <!-- table with crates of fruit -->
+    <rect x="48" y="320" width="234" height="60" rx="4" fill="#8a5f38"/>
+    <g>
+      <rect x="58" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <circle cx="72" cy="300" r="11" fill="#ff4b4b"/><circle cx="92" cy="300" r="11" fill="#ff4b4b"/><circle cx="110" cy="300" r="11" fill="#ff4b4b"/> <!-- apples -->
+      <rect x="130" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <circle cx="144" cy="300" r="11" fill="#ff9600"/><circle cx="164" cy="300" r="11" fill="#ff9600"/><circle cx="182" cy="300" r="11" fill="#ff9600"/> <!-- oranges -->
+      <rect x="202" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <path d="M212 300 q12 -16 24 -4 q-6 12 -24 4z" fill="#ffc800"/><path d="M232 300 q12 -16 24 -4 q-6 12 -24 4z" fill="#ffc800"/> <!-- bananas -->
+    </g>
+  </g>
+  <!-- MARKET STALL 2 (right) with red/white awning + vegetables -->
+  <g>
+    <rect x="510" y="250" width="250" height="14" fill="#7a5230"/>
+    <rect x="518" y="200" width="10" height="60" fill="#7a5230"/><rect x="742" y="200" width="10" height="60" fill="#7a5230"/>
+    <g>
+      <rect x="510" y="210" width="250" height="40" fill="#ff4b4b"/>
+      <rect x="540" y="210" width="30" height="40" fill="#ffffff"/><rect x="600" y="210" width="30" height="40" fill="#ffffff"/>
+      <rect x="660" y="210" width="30" height="40" fill="#ffffff"/><rect x="720" y="210" width="30" height="40" fill="#ffffff"/>
+      <path d="M510 250 l250 0 -12 20 -226 0 z" fill="#d63a3a"/>
+    </g>
+    <rect x="518" y="320" width="234" height="60" rx="4" fill="#8a5f38"/>
+    <g>
+      <rect x="528" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <ellipse cx="542" cy="300" rx="13" ry="9" fill="#58cc02"/><ellipse cx="568" cy="300" rx="13" ry="9" fill="#58cc02"/> <!-- lettuce/cabbage -->
+      <rect x="600" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <ellipse cx="614" cy="298" rx="8" ry="14" fill="#ff9600"/><ellipse cx="632" cy="298" rx="8" ry="14" fill="#ff9600"/><ellipse cx="650" cy="298" rx="8" ry="14" fill="#ff9600"/> <!-- carrots -->
+      <rect x="672" y="300" width="60" height="24" rx="3" fill="#5e3f22"/>
+      <circle cx="686" cy="300" r="11" fill="#ff4b4b"/><circle cx="706" cy="300" r="11" fill="#ff4b4b"/><circle cx="724" cy="300" r="11" fill="#ce82ff"/> <!-- tomatoes/aubergine -->
+    </g>
+  </g>
+  <!-- PERSON 1: market seller behind the left stall, apron, dark hair (the vendor) -->
+  <g>
+    <ellipse cx="165" cy="420" rx="26" ry="7" fill="#000000" opacity="0.10"/>
+    <rect x="150" y="386" width="30" height="60" rx="8" fill="#ffffff"/>
+    <rect x="150" y="410" width="30" height="36" fill="#46a302"/> <!-- green apron -->
+    <circle cx="165" cy="368" r="18" fill="#e8b58a"/>
+    <path d="M147 366 a18 18 0 0 1 36 0 q-18 -12 -36 0" fill="#1f2937"/>
+  </g>
+  <!-- PERSON 2: woman customer with a shopping bag, purple coat, blond hair, in the middle -->
+  <g>
+    <ellipse cx="380" cy="556" rx="30" ry="8" fill="#000000" opacity="0.12"/>
+    <rect x="364" y="438" width="34" height="118" rx="12" fill="#ce82ff"/>
+    <circle cx="381" cy="420" r="19" fill="#f0c9a0"/>
+    <path d="M362 418 q19 -26 38 0 q2 24 -4 36 l-3 -28 -24 0 -3 28 q-6 -12 -4 -36z" fill="#ffc800"/>
+    <rect x="396" y="470" width="40" height="9" rx="4" fill="#f0c9a0"/> <!-- arm holding bag -->
+    <rect x="430" y="478" width="34" height="40" rx="4" fill="#ff9600"/> <!-- shopping bag -->
+    <path d="M436 478 q11 -16 22 0" fill="none" stroke="#7a5230" stroke-width="3"/>
+  </g>
+  <!-- PERSON 3: a child next to the woman, red shirt, holding an apple (next to her) -->
+  <g>
+    <ellipse cx="450" cy="556" rx="22" ry="7" fill="#000000" opacity="0.12"/>
+    <rect x="438" y="490" width="24" height="66" rx="9" fill="#ff4b4b"/>
+    <circle cx="450" cy="476" r="15" fill="#e8b58a"/>
+    <path d="M435 474 a15 15 0 0 1 30 0 q-15 -10 -30 0" fill="#7a4a1e"/>
+    <rect x="426" y="510" width="14" height="8" rx="4" fill="#e8b58a"/> <!-- arm -->
+    <circle cx="422" cy="514" r="8" fill="#58cc02"/> <!-- green apple -->
+  </g>
+</svg>
