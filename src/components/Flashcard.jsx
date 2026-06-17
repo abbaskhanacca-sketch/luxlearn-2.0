@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useCallback } from 'react';
 import { AudioPlayer } from './AudioPlayer';
 import { VoiceRecorder } from './VoiceRecorder';
 import { playPhraseAudio } from '../utils/audioUtils';
@@ -27,17 +27,13 @@ function CardImage({ image }) {
  * Flashcard component with flip animation
  */
 export function Flashcard({ card, autoPlayAudio = true, onFlip }) {
-    const [isFlipped, setIsFlipped] = useState(false);
+    const [flipState, setFlipState] = useState({ cardId: card.id, isFlipped: false });
+    const isFlipped = flipState.cardId === card.id ? flipState.isFlipped : false;
     const image = cardImages.cards[String(card.id)];
-
-    // Reset flip state when card changes
-    useEffect(() => {
-        setIsFlipped(false);
-    }, [card.id]);
 
     const handleFlip = useCallback(() => {
         const newFlipped = !isFlipped;
-        setIsFlipped(newFlipped);
+        setFlipState({ cardId: card.id, isFlipped: newFlipped });
 
         if (onFlip) {
             onFlip(newFlipped);
@@ -50,7 +46,7 @@ export function Flashcard({ card, autoPlayAudio = true, onFlip }) {
                 playPhraseAudio(card.luxembourgish);
             }, 300);
         }
-    }, [isFlipped, autoPlayAudio, card.luxembourgish, onFlip]);
+    }, [isFlipped, autoPlayAudio, card.id, card.luxembourgish, onFlip]);
 
     return (
         <div
@@ -88,9 +84,20 @@ export function Flashcard({ card, autoPlayAudio = true, onFlip }) {
                         <span className="text-xs font-medium text-blue-200 uppercase tracking-wider mb-4">
                             Lëtzebuergesch
                         </span>
-                        <h2 className="text-2xl md:text-3xl font-semibold text-white text-center leading-relaxed mb-8">
+                        <h2 className={`text-2xl md:text-3xl font-semibold text-white text-center leading-relaxed ${card.sentence ? 'mb-4' : 'mb-8'}`}>
                             {card.luxembourgish}
                         </h2>
+
+                        {card.sentence && (
+                            <div className="mb-7 max-w-[18rem] text-center">
+                                <p className="text-base md:text-lg font-semibold text-white leading-snug">
+                                    {card.sentence.lb}
+                                </p>
+                                <p className="mt-2 text-sm text-blue-100 leading-snug">
+                                    {card.sentence.en}
+                                </p>
+                            </div>
+                        )}
 
                         {/* Audio and Voice Controls */}
                         <div className="flex items-center gap-6" onClick={(e) => e.stopPropagation()}>

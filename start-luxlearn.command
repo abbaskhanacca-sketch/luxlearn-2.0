@@ -9,6 +9,7 @@
 #  double-click this again any time it's not responding (it's safe to re-run).
 #
 #  Use http://localhost:8010 — NOT 5173 (that was the old dev server).
+#  Source of truth: https://github.com/abbaskhanacca-sketch/luxlearn-2.0
 #
 set -e
 cd "$(dirname "$0")"
@@ -21,11 +22,17 @@ echo "────────────────────────�
 echo "  Starting LuxLearn …"
 echo "──────────────────────────────────────────────"
 
-# 1) Build the app if it hasn't been built yet.
-if [ ! -f dist/index.html ]; then
-  echo "→ building the app for the first time (about a minute) …"
-  npm run build
+# 1) Pull latest code from GitHub.
+if git rev-parse --git-dir > /dev/null 2>&1; then
+  echo "→ pulling latest from GitHub …"
+  git pull --ff-only origin main 2>&1 || echo "  (git pull skipped — local changes present or no network)"
+else
+  echo "  (not a git repo — skipping pull)"
 fi
+
+# 2) Rebuild the app to pick up any changes.
+echo "→ building app …"
+npm run build
 
 # 2) Start the Luxembourgish voice worker unless it's already up.
 if curl -s -m 2 "http://127.0.0.1:${WORKER_PORT}/health" >/dev/null 2>&1; then

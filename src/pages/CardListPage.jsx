@@ -1,24 +1,22 @@
-import { useState, useMemo, useCallback } from 'react';
+import { useCallback, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { ChevronLeft, CheckCircle2, Play } from 'lucide-react';
+import { ChevronLeft, Play } from 'lucide-react';
 import { useProgressStore } from '../stores/useProgressStore';
+import { progressStateForCard } from '../utils/flashcardNavigation';
 import data from '../data/data.json';
 
-/**
- * Chapter card-list (browse) screen — the layer between the chapter grid and
- * the swipe-through study deck. Shows every card in the chapter with a
- * "mastered" tick, and each tile flips in place to reveal its English meaning.
- * "Study all" launches the existing study deck.
- */
+const progressStyles = {
+  new: 'bg-blue-50 text-blue-600 border-blue-100',
+  learning: 'bg-orange-50 text-orange-600 border-orange-100',
+  mastered: 'bg-green-50 text-green-600 border-green-100',
+};
+
 export function CardListPage() {
   const { chapter } = useParams();
   const navigate = useNavigate();
-  const chapterId = chapter ? parseInt(chapter) : null;
+  const chapterId = chapter ? parseInt(chapter, 10) : null;
 
   const cardProgress = useProgressStore((s) => s.cardProgress);
-
-  // Which tiles are currently flipped to their English side.
-  const [flipped, setFlipped] = useState(() => new Set());
 
   const chapterCards = useMemo(
     () => data.vocabulary.filter((v) => v.chapter === chapterId),
@@ -33,28 +31,21 @@ export function CardListPage() {
   const total = chapterCards.length;
   const pct = total > 0 ? Math.round((masteredCount / total) * 100) : 0;
 
-  const toggleFlip = useCallback((id) => {
-    setFlipped((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
-  }, []);
-
   const handleBack = useCallback(() => navigate('/flashcards'), [navigate]);
-  const handleStudy = useCallback(
-    () => navigate(`/flashcards/${chapterId}/study`),
+
+  const handleStudyFrom = useCallback(
+    (cardIndex) => {
+      navigate(`/flashcards/${chapterId}/study?start=${cardIndex}`);
+    },
     [navigate, chapterId]
   );
 
-  // Guard against a bad/empty chapter id in the URL.
   if (!chapterMeta || total === 0) {
     return (
       <div className="max-w-2xl mx-auto px-4 py-16 text-center">
         <p className="text-content-muted mb-6">That chapter has no cards.</p>
         <button onClick={handleBack} className="btn-primary px-5 py-3 rounded-btn">
-          Back to chapters
+          Back chapters
         </button>
       </div>
     );
@@ -65,7 +56,7 @@ export function CardListPage() {
       <header className="sticky top-0 z-10 bg-surface/80 backdrop-blur-lg border-b border-border">
         <div className="max-w-2xl mx-auto px-4 py-3">
           <div className="flex items-center gap-3">
-            <button onClick={handleBack} className="btn-icon" aria-label="Back to chapters">
+            <button onClick={handleBack} className="btn-icon" aria-label="Back chapters">
               <ChevronLeft size={20} />
             </button>
             <div className="min-w-0">
@@ -88,59 +79,38 @@ export function CardListPage() {
 
       <main className="flex-1 max-w-2xl w-full mx-auto px-4 py-5">
         <button
-          onClick={handleStudy}
+          onClick={() => handleStudyFrom(0)}
           className="btn-primary w-full py-3.5 rounded-btn flex items-center justify-center gap-2 mb-5"
         >
           <Play size={18} fill="currentColor" />
-          Study all {total} cards
+          Study from beginning
         </button>
 
         <p className="text-xs text-content-subtle mb-3 px-0.5">
-          Tap a card to flip it. The green check marks words you&apos;ve mastered.
+          Choose the card you want to start from. Answers stay hidden until review.
         </p>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-          {chapterCards.map((card) => {
-            const isMastered = !!cardProgress[card.id]?.mastered;
-            const isFlipped = flipped.has(card.id);
+        <div className="space-y-2">
+          {chapterCards.map((card, index) => {
+            const state = progressStateForCard(cardProgress[card.id]);
             return (
               <button
                 key={card.id}
-                onClick={() => toggleFlip(card.id)}
-                aria-pressed={isFlipped}
-                aria-label={`${card.luxembourgish} — ${card.english}${
-                  isMastered ? ', mastered' : ''
-                }`}
-                className={`minicard card relative h-24 px-2 text-center active:scale-[0.98] transition-transform ${
-                  isMastered ? 'ring-1 ring-primary/30' : ''
-                }`}
+                onClick={() => handleStudyFrom(index)}
+                className="card w-full px-4 py-3 flex items-center gap-3 text-left active:scale-[0.99] transition-transform"
+                aria-label={`Start at card ${index + 1}, ${card.english}, ${state}`}
               >
-                {isMastered && (
-                  <CheckCircle2
-                    size={16}
-                    className="text-primary absolute top-1.5 right-1.5 z-10"
-                    aria-hidden="true"
-                  />
-                )}
-                <span
-                  className={`absolute top-1.5 left-2 text-[9px] font-semibold uppercase tracking-wide ${
-                    isFlipped ? 'text-secondary' : 'text-content-faint'
-                  }`}
-                >
-                  {isFlipped ? 'EN' : 'LB'}
+                <span className="w-8 shrink-0 text-sm font-semibold text-content-faint tabular-nums">
+                  {index + 1}
                 </span>
-                <div className="minicard-inner">
-                  <div className="minicard-face">
-                    <span className="text-[15px] font-semibold text-content leading-tight break-words px-1">
-                      {card.luxembourgish}
-                    </span>
-                  </div>
-                  <div className="minicard-face minicard-back">
-                    <span className="text-[14px] text-content-muted leading-tight break-words px-1">
-                      {card.english}
-                    </span>
-                  </div>
-                </div>
+                <span className="min-w-0 flex-1 text-base font-semibold text-content truncate">
+                  {card.english}
+                </span>
+                <span
+                  className={`shrink-0 rounded-full border px-2.5 py-1 text-[11px] font-semibold capitalize ${progressStyles[state]}`}
+                >
+                  {state}
+                </span>
               </button>
             );
           })}
