@@ -8,10 +8,8 @@ Critical exam fact: **Sproochentest speaking is A2 and listening is B1**. Do not
 ## Primary Context Files
 Read these before substantial work:
 
-- `HANDOFF.md` - latest project context, architecture, shipped features, traps.
+- `README.md` - how to set up, run, and use the app.
 - `SPEC.md` - product specification for the AI Sproochentest tutor.
-- `UPGRADE_PLAN.md` - roadmap and improvement plan.
-- `PRODUCTION_READINESS.md` - launch and quality notes.
 - `docs/knowledge/` - course, grammar, topic, picture-description, and exam-strategy knowledge.
 
 ## Tech Stack
@@ -26,9 +24,10 @@ Read these before substantial work:
 - Production frontend build: `npm run build`
 - Node tests: `npm test`
 - Lint: `npm run lint`
-- Backend-served app: `HOST=0.0.0.0 PORT=8010 ./run.sh`
+- Run the full app: `./start-luxlearn.command` (backend + voice worker on `:8010`)
+- Phone access over Tailscale HTTPS: `./phone.sh`
 
-Use the backend-served app on port `8010` for full AI/tutor behavior. The Vite dev server on `5173` is UI-only and may proxy to the wrong backend port.
+Use the backend-served app on port `8010` for full AI/tutor behavior. The Vite dev server on `5173` is UI-only (it proxies `/api` → `:8010`).
 
 ## Repository Map
 - `src/pages/` - top-level screens such as Home, Tutor, Exam, Grammar, Review, Weak Spots.
