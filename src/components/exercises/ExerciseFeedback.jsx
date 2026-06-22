@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import { playSound } from '../../utils/soundEffects';
 import { useAppStore } from '../../stores/useAppStore';

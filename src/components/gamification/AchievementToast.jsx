@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { Trophy, Footprints, Flame, BookOpen, Star } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import achievements from '../../data/achievements.json';
