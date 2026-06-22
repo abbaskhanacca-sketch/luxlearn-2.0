@@ -1,5 +1,5 @@
 import { useState, useCallback } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { useProgressStore } from '../../stores/useProgressStore';
 
 export function MatchingPairs({ exercise, onAnswer }) {

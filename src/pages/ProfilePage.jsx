@@ -10,7 +10,6 @@ import {
   Zap,
   Gem,
 } from 'lucide-react';
-import { motion } from 'framer-motion';
 import { useProgressStore } from '../stores/useProgressStore';
 import { useAppStore } from '../stores/useAppStore';
 import achievements from '../data/achievements.json';

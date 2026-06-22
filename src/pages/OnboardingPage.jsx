@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { BookOpen, Target, Sparkles, Check } from 'lucide-react';
 import { useAppStore } from '../stores/useAppStore';
 import { Button } from '../components/ui';

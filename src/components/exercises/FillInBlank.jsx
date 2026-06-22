@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
 
 export function FillInBlank({ exercise, onAnswer }) {
   const [selectedIndex, setSelectedIndex] = useState(null);
