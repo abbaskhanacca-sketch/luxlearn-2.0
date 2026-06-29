@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import { Dumbbell, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useProgressStore } from '../stores/useProgressStore';
-import { useAppStore } from '../stores/useAppStore';
 import { generateExercisesFromVocab } from '../utils/exerciseGenerator';
 import { ExerciseFeedback } from '../components/exercises/ExerciseFeedback';
 import { ExerciseRenderer } from '../components/ExerciseRenderer';
@@ -18,7 +17,6 @@ const XP_SESSION_BONUS = 30;
 export function ReviewPage() {
   const navigate = useNavigate();
   const { cardProgress, getDueCards, awardXp, updateStreak, updateCardProgress, awardGems } = useProgressStore();
-  const { soundEnabled } = useAppStore();
 
   const [sessionStarted, setSessionStarted] = useState(false);
   const [exercises, setExercises] = useState([]);
