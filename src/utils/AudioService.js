@@ -357,7 +357,7 @@ class AudioService {
     _extractWords(phrase) {
         const SKIP_WORDS = ['de', 'den', 'dem', 'der', "d'", 'eng', 'engem', 'enger', 'een', 'e', 'an', 'am', 'op', 'bei', 'zu', 'mat', 'fir', 'vun', 'vu'];
 
-        const tokens = phrase.split(/[\s,\/\(\)\?\!\.]+/).filter(w => w.length > 0);
+        const tokens = phrase.split(/[\s,/()?.!]+/).filter(w => w.length > 0);
         const words = [];
 
         for (const token of tokens) {
