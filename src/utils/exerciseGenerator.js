@@ -172,7 +172,7 @@ function createSpeakExercise(vocabItem) {
  * @param {boolean} options.reviewMode - If true, simpler mix focused on recall
  */
 export function generateExercisesFromVocab(vocabIds, allVocab, options = {}) {
-  const { maxExercises = 15, reviewMode = false } = options;
+  const { maxExercises = 15 } = options;
 
   const vocabItems = vocabIds
     .map((id) => allVocab.find((v) => v.id === id))
