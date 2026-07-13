@@ -50,8 +50,18 @@ export function Flashcard({ card, autoPlayAudio = true, onFlip }) {
 
     return (
         <div
-            className="flip-card w-full aspect-[3/4] max-w-sm mx-auto cursor-pointer"
+            className="flip-card w-full aspect-[3/4] max-w-sm mx-auto cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 rounded-3xl"
             onClick={handleFlip}
+            role="button"
+            tabIndex={0}
+            aria-pressed={isFlipped}
+            aria-label={isFlipped ? 'Flashcard, showing Luxembourgish. Press to flip back.' : 'Flashcard, showing English. Press to flip and reveal the Luxembourgish.'}
+            onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleFlip();
+                }
+            }}
         >
             <div className={`flip-card-inner w-full h-full ${isFlipped ? 'flipped' : ''}`}>
                 {/* Front - English */}
@@ -84,13 +94,13 @@ export function Flashcard({ card, autoPlayAudio = true, onFlip }) {
                         <span className="text-xs font-medium text-blue-200 uppercase tracking-wider mb-4">
                             Lëtzebuergesch
                         </span>
-                        <h2 className={`text-2xl md:text-3xl font-semibold text-white text-center leading-relaxed ${card.sentence ? 'mb-4' : 'mb-8'}`}>
+                        <h2 lang="lb" className={`text-2xl md:text-3xl font-semibold text-white text-center leading-relaxed ${card.sentence ? 'mb-4' : 'mb-8'}`}>
                             {card.luxembourgish}
                         </h2>
 
                         {card.sentence && (
                             <div className="mb-7 max-w-[18rem] text-center">
-                                <p className="text-base md:text-lg font-semibold text-white leading-snug">
+                                <p lang="lb" className="text-base md:text-lg font-semibold text-white leading-snug">
                                     {card.sentence.lb}
                                 </p>
                                 <p className="mt-2 text-sm text-blue-100 leading-snug">
