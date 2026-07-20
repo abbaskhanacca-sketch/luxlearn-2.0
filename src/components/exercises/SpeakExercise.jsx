@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
 import { Volume2, Loader2, CheckCircle2, Ear, WifiOff } from 'lucide-react';
 import { VoiceRecorder } from '../VoiceRecorder';
 import { checkAnswer } from '../../utils/fuzzyMatch';

@@ -1,5 +1,4 @@
 import { useState, useRef, useEffect } from 'react';
-import { motion } from 'framer-motion';
 import { Send, Volume2 } from 'lucide-react';
 import { checkAnswer } from '../../utils/fuzzyMatch';
 import { playPhraseAudio } from '../../utils/audioUtils';

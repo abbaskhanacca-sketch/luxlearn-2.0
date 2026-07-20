@@ -1,5 +1,4 @@
 import { NavLink } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { Home, Dumbbell, Layers, Sparkles, User } from 'lucide-react';
 
 const tabs = [

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { Flame, Zap, Target, Star, Trophy, PartyPopper } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useLessonStore } from '../stores/useLessonStore';
