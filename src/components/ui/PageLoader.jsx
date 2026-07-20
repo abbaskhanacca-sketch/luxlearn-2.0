@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion';
 
 /**
  * PageLoader — a friendly, animated full-bleed loading state. Three bouncing

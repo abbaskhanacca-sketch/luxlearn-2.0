@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
 import { Volume2 } from 'lucide-react';
 import { playPhraseAudio } from '../../utils/audioUtils';
 

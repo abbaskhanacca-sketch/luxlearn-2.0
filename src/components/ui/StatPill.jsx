@@ -1,5 +1,5 @@
 import { forwardRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 
 /**
  * StatPill — the streak / hearts / gems / XP HUD chip: an icon + value in a
